@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-28T11:49:49+09:00",
-  "today_kst": "2026-11-28",
+  "fetched_at": "2026-11-29T10:26:37+09:00",
+  "today_kst": "2026-11-29",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
     "국내": [
@@ -16,11 +16,11 @@
     "종목": 18,
     "기사": 18,
     "교차확인": 3,
-    "본문확보": 12,
+    "본문확보": 13,
     "하단이탈": 0
   },
   "errors": [
-    "델/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "델/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "컨스텔레이션 브랜즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "퍼스트솔라/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "컨스텔레이션 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
@@ -30,7 +30,7 @@
     "크레도 테크놀로지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "알파벳 A/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "시스코 시스템즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "버티브 홀딩스/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 1965 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "버티브 홀딩스/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "록히드마틴/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "마이크로소프트/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "나이키 B/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
@@ -41,29 +41,29 @@
       "ticker": "000660",
       "market": "국내",
       "candidates": 90,
-      "today_count": 58,
+      "today_count": 46,
       "stories": [
         {
-          "title": "한국서 5% 뛴 SK하이닉스, 미국선 7%대 급등…나스닥도 2.31%↑",
-          "published_kst": "2026-11-28T06:58+09:00",
+          "title": "“삼성전자 14만원·하이닉스 75만원” 피켓 주인공...‘여의도 현인’에 듣는 투자는",
+          "published_kst": "2026-11-29T07:39+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "매일경제",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yYkhsNjlWWkNOWThfbi1vSWl2S3A3VlR0SXlkeGp2djJZaFB2Uk1OSWloWU5QcVFrcHpBYlBZZGdCUXZYS0UxVGNpdVBZSWdfYXc?oc=5",
-              "published_kst": "2026-11-28T06:58+09:00"
+              "publisher": "경기일보",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91cWpiZUl4YjAwbVFKMkg5TUgwa0V1dnlQNGFuU3RGSDFOYUZucHhzYUhrQ2JoX09YUG11N3lPQXpOMFExTUJuSGZrT2hTaEluR3FUSkhmVEJndE0?oc=5",
+              "published_kst": "2026-11-29T07:39+09:00"
             },
             "네이버 금융": {
-              "publisher": "매일경제",
-              "url": "https://n.news.naver.com/mnews/article/009/0005770181",
-              "published_kst": "2026-11-28T06:59+09:00"
+              "publisher": "경기일보",
+              "url": "https://n.news.naver.com/mnews/article/666/0000134190",
+              "published_kst": "2026-11-29T07:40+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 11.5,
-          "body": "뉴욕증권거래소. [로이터연합뉴스] 27일(현지시간) 뉴욕증시에서 마이크론과 SK하이닉스 미국주식예탁증서(ADR)가 나란히 7% 넘게 뛰었다. 추수감사절 휴장 이후 첫 거래일에 메모리 반도체주로 매수세가 몰리면서 필라델피아 반도체지수는 4.69% 급등했다. 나스닥도 2.31% 올라 3대 지수 가운데 상승폭이 가장 컸다.\n\n이날 나스닥종합지수는 전 거래일보다 543.70포인트 오른 2만4129.50에 마감했다. 다우존스30산업평균지수는 591.99포인트(1.18%) 상승한 5만774.94에, 스탠더드앤드푸어스(S&P)500지수는 114.71포인트(1.60%) 오른 7297.49에 거래를 마쳤다. 뉴욕증시는 추수감사절 다음 날인 이날 오후 1시에 조기 폐장했다.\n\n국내 정규장에서 5.41% 오른 111만원에 마감한 SK하이닉스는 미국에서도 강세를 이어갔다. SK하이닉스 ADR은 7.38%, 미국 메모리 반도체 업체 마이크론은 7.34% 상승했다. AMD(4.89%)와 브로드컴(3.81%)도 올랐다. 엔비디아의 상승률은 0.88%에 그쳤다.\n\n이번 주 인공지능(AI) 관련주는 젠슨 황 엔비디아 최고경영자(CEO)의 복귀 소식에 급등했다가 대규모 설비투자가 이익으로 이어질지에 대한 의구심이 다시 불거지며 급락했다. 이날은 연휴로 거래가 한산한 가운데 기술주 매물이 줄면서 반등폭이 커졌다.\n\n제리 파울러 UBS 주식 전략가는 “거래량이 적을 땐 소규모 매수 주문으로도 주가가 크게 움직일 수 있다”고 분석했다. AI 개발사 앤트로픽도 이날 11% 가까이 뛰어 공모가인 83달러를 다시 넘어섰다.\n\n주간 기준으로 나스닥은 6% 넘게 올라 지난 4월 이후 가장 큰 상승폭을 기록했다. 다우와 S&P500도 한 주간 각각 5% 넘게 상승했다. 다우의 주간 상승률은 2022년 10월 이후 가장 높았다.",
+          "body": "7월부터 반도체주 하락 경고 피켓 활동…주식 커뮤니티서 주목 받아\n30년 투자 경험에 ‘깡통’도 겪어…“종목 집착·무리한 투자 경계해야” \n\n 여의도의 현인으로 불리는 이상준씨(70)가 자신이 만든 피켓을 보여주는 모습. 손종욱 기자 \n “실시간 재평가되는 여의도의 현인”, “올해 6월부터 주식 대폭락을 예언한 미래에서 온 사람.” \n\n 최근 주식 관련 온라인 커뮤니티에서 주목받는 노인(老人)이 있다. 서울 도심 곳곳에서 주가 하락을 경고하는 피켓을 들고 다니던 이 노인의 사진이 최근 증시 급락과 맞물려 다시 화제가 되면서다. \n\n 그가 들었던 피켓에는 삼성전자 주가가 1차 19만원, 2차 14만원까지 떨어지고 SK하이닉스도 114만원을 거쳐 75만원까지 하락할 수 있다는 주장이 담겨 있었다. 지난 6월 삼성전자와 SK하이닉스 주가가 각각 37만4천500원, 298만7천원까지 올랐던 당시로서는 상상할 수 없는 예측으로 지나는 행인들의 관심 밖에 있었다. \n\n 당시에는 비현실적이라는 비웃음을 받기도 했으나, 최근 두 종목의 주가가 급락하자 ‘피켓 사진’이 다시 확산했다. 온라인에서는 그를 ‘여의도의 현인’, ‘코스피 4400좌’ 등으로 부르며 주가 하락을 예견한 것 아니냐는 반응이 잇따르고 있다. \n\n 주식 커뮤니티 등에서 화제가 된 이상준씨의 모습. 온라인 커뮤니티 \n 화제의 주인공은 개인투자자 이상준씨(70). 경기일보가 28일 직접 만난 이씨는 자신이 인터넷에서 화제가 된 사실을 이미 알고 있었다. \n\n 이씨는 이달 6일께 누군가 촬영한 피켓 사진이 인터넷에 올라오면서 자신이 운영하는 주식 카페에 사람들이 몰려오기 시작했다고 설명했다. 이후 잠잠해졌던 가입 움직임은 최근 사진이 다시 확산하면서 또 한 번 늘었다고 전했다. \n\n 온라인에서는 지난 6월부터 활동한 것으로 알려졌지만, ",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -72,29 +72,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 72,
+      "today_count": 73,
       "stories": [
         {
-          "title": "삼성전자, 30조 역대급 배당… 개미들에 5조, 회장님엔 4500억",
-          "published_kst": "2026-11-28T00:34+09:00",
+          "title": "“삼성전자 14만원·하이닉스 75만원” 피켓 주인공...‘여의도 현인’에 듣는 투자는",
+          "published_kst": "2026-11-29T07:39+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "조선일보",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkhreDk2eDZGc1plUVVUdnhHUXBNTmRqMDZLZG9ySjZPbkpBQXlIcUFsZjNSd1hxakR1Y1BDMTd3aXlwdzNPNFdjNHEyVW1EVElPY05pN0JjSGI1MkRTRDRzNmNlNVA2MUJFSnA4NTlrVW5YckM2d3p4dFQ4aDl3cFVmSQ?oc=5",
-              "published_kst": "2026-11-28T00:34+09:00"
+              "publisher": "경기일보",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91cWpiZUl4YjAwbVFKMkg5TUgwa0V1dnlQNGFuU3RGSDFOYUZucHhzYUhrQ2JoX09YUG11N3lPQXpOMFExTUJuSGZrT2hTaEluR3FUSkhmVEJndE0?oc=5",
+              "published_kst": "2026-11-29T07:39+09:00"
             },
             "네이버 금융": {
-              "publisher": "조선일보",
-              "url": "https://n.news.naver.com/mnews/article/023/0004012212",
-              "published_kst": "2026-11-28T00:35+09:00"
+              "publisher": "경기일보",
+              "url": "https://n.news.naver.com/mnews/article/666/0000134190",
+              "published_kst": "2026-11-29T07:40+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 11.5,
-          "body": "100주 가진 투자자, 39만원 받아\nSK하이닉스도 내달 14조 풀어 \n\n 서울 삼성전자 서초사옥. /뉴스1 \n 삼성전자가 27일 국내 기업 사상 최대 규모인 30조원의 현금 배당금을 주주들에게 지급했다. SK하이닉스도 다음 달 14조원 규모의 배당을 하면서, 얼어붙은 반도체주 투자 심리를 되살리는 계기가 될 수 있을지 주목된다.\n\n삼성전자의 올해 3분기 배당금은 보통주와 우선주 모두 주당 4601원으로, 직전 분기(374원)의 12.3배에 달한다. 국내 개인 투자자들에게 돌아가는 배당금만 5조원이 넘을 것으로 추산된다. 삼성전자에 따르면 배당 기준일인 9월 30일 국내 개인 투자자들은 보통주 17%, 우선주 22%를 보유하고 있다. 삼성전자 주식 100주를 가진 투자자는 배당소득세(15.4%) 등을 제외하고 약 38만9200원, 1000주를 보유한 투자자는 약 389만2000원을 받았다.\n\n이재용 삼성전자 회장은 약 4488억원(세전)의 배당금을 받았다. 이 회장은 삼성전자 보통주 9741만4196주와 우선주 13만7757주를 보유하고 있었다. 이 회장이 지난달 모친인 홍라희 리움미술관 명예관장으로부터 사들이거나 증여받은 삼성전자 주식 1882만여 주는 이번 배당 대상에 포함되지 않았다.\n\n삼성전자는 올해 90조~110조원 규모의 주주 환원을 예고했다. 이번 배당 등을 제외하고도 55조~75조원의 추가 주주 환원 재원이 남아 있다. 삼성전자는 내년 1월 말 추가 현금 배당과 자사주 매입·소각 규모, 2027년부터 적용할 새로운 주주 환원 정책을 발표할 예정이다.\n\nSK하이닉스도 다음 달 29일 14조원 규모의 배당금을 지급할 예정이다. 국내 반도체 양사가 한 달여간 주주들에게 지급하는 현금만 44조원에 달한다.\n\n사상 최대 실적과 대규모 주주 환원 계획에도 국내 반도체 양사의 주가는",
+          "body": "7월부터 반도체주 하락 경고 피켓 활동…주식 커뮤니티서 주목 받아\n30년 투자 경험에 ‘깡통’도 겪어…“종목 집착·무리한 투자 경계해야” \n\n 여의도의 현인으로 불리는 이상준씨(70)가 자신이 만든 피켓을 보여주는 모습. 손종욱 기자 \n “실시간 재평가되는 여의도의 현인”, “올해 6월부터 주식 대폭락을 예언한 미래에서 온 사람.” \n\n 최근 주식 관련 온라인 커뮤니티에서 주목받는 노인(老人)이 있다. 서울 도심 곳곳에서 주가 하락을 경고하는 피켓을 들고 다니던 이 노인의 사진이 최근 증시 급락과 맞물려 다시 화제가 되면서다. \n\n 그가 들었던 피켓에는 삼성전자 주가가 1차 19만원, 2차 14만원까지 떨어지고 SK하이닉스도 114만원을 거쳐 75만원까지 하락할 수 있다는 주장이 담겨 있었다. 지난 6월 삼성전자와 SK하이닉스 주가가 각각 37만4천500원, 298만7천원까지 올랐던 당시로서는 상상할 수 없는 예측으로 지나는 행인들의 관심 밖에 있었다. \n\n 당시에는 비현실적이라는 비웃음을 받기도 했으나, 최근 두 종목의 주가가 급락하자 ‘피켓 사진’이 다시 확산했다. 온라인에서는 그를 ‘여의도의 현인’, ‘코스피 4400좌’ 등으로 부르며 주가 하락을 예견한 것 아니냐는 반응이 잇따르고 있다. \n\n 주식 커뮤니티 등에서 화제가 된 이상준씨의 모습. 온라인 커뮤니티 \n 화제의 주인공은 개인투자자 이상준씨(70). 경기일보가 28일 직접 만난 이씨는 자신이 인터넷에서 화제가 된 사실을 이미 알고 있었다. \n\n 이씨는 이달 6일께 누군가 촬영한 피켓 사진이 인터넷에 올라오면서 자신이 운영하는 주식 카페에 사람들이 몰려오기 시작했다고 설명했다. 이후 잠잠해졌던 가입 움직임은 최근 사진이 다시 확산하면서 또 한 번 늘었다고 전했다. \n\n 온라인에서는 지난 6월부터 활동한 것으로 알려졌지만, ",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -102,30 +102,30 @@
     "HD현대중공업": {
       "ticker": "329180",
       "market": "국내",
-      "candidates": 90,
-      "today_count": 3,
+      "candidates": 71,
+      "today_count": 7,
       "stories": [
         {
-          "title": "50년 쌓은 HD현대 해양방산 '풀라인업' 전세계 누빈다[K방산 체크리스...",
-          "published_kst": "2026-11-28T07:30+09:00",
-          "relevance": "direct",
+          "title": "정주영 손자가 사막에 심은 조선소…정기선의 10년 베팅 결과는 [백서원의 나우앤덴]",
+          "published_kst": "2026-11-29T07:00+09:00",
+          "relevance": "tagged",
           "sources": {
-            "네이버 금융": {
-              "publisher": "머니투데이",
-              "url": "https://n.news.naver.com/mnews/article/008/0005447657",
-              "published_kst": "2026-11-28T07:30+09:00"
-            },
             "구글 뉴스 RSS": {
-              "publisher": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Jb2syRktBa1pHOTJiVk9jODdpdk45T18xQ3lIbzBUR1Q5YXFjMmgwMDVnS3ZZZUNXM3FEcWVNeVZYaHJkY3NEREJpUGZvbEJoLXRCSlpmeHJHTEt0N0xQMElHbUhKX0xueG1JbmtfN2V4UdIBckFVX3lxTE1Jb2syRktBa1pHOTJiVk9jODdpdk45T18xQ3lIbzBUR1Q5YXFjMmgwMDVnS3ZZZUNXM3FEcWVNeVZYaHJkY3NEREJpUGZvbEJoLXRCSlpmeHJHTEt0N0xQMElHbUhKX0xueG1JbmtfN2V4UQ?oc=5",
-              "published_kst": "2026-11-28T07:30+09:00"
+              "publisher": "데일리안",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14OHVnNFdfclJxOHkyZUVIOGFBc3hzc1l5SThWNnB2d1M3b2xMcUFMMzRYalBvM2U1TnFRRjV5T05jbHU0S2xPa3ZWeGg3WGtuTVYtQw?oc=5",
+              "published_kst": "2026-11-29T07:00+09:00"
+            },
+            "네이버 금융": {
+              "publisher": "데일리안",
+              "url": "https://n.news.naver.com/mnews/article/119/0003160544",
+              "published_kst": "2026-11-29T07:01+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
-          "importance": 9.5,
-          "body": "⑩HD현대 함정 제품 [편집자주] K방산이 대한민국의 대표 수출 산업으로 자리잡고 있다. 지정학적 리스크가 갈수록 커지는 가운데 뛰어난 성능과 완벽한 납기 준수 등의 강점을 앞세운 '메이드 인 코리아' 무기에 대한 러브콜이 쇄도하는 중이다. 한국을 넘어 글로벌 안보를 책임지고 있는 K방산의 핵심 제품들을 차례로 소개해본다.\n\n 지난 2월 HD현대중공업 울산 조선소에 집결한 최신예 이지스 구축함 1~3번함 '정조대왕함·다산정약용함·대호김종서함'의 모습/사진제공=HD현대중공업 지난 2월 HD현대중공업의 울산조선소에서는 거대한 이지스구축함 3척이 한자리에 모여 장관을 연출했다. 바로 대한민국 해군의 차세대 이지스구축함 '정조대왕함'과 '다산정약용함', '대호김종서함'이다. 국내 최대 규모이자 최고 수준의 전투 능력을 갖춘 이들 함정은 모두 HD현대중공업의 손에서 탄생했다. 대한민국 해군의 미래 전력을 책임질 3척의 이지스함이 자신들을 탄생시킨 조선소에 집결한 것이다.\n\n1976년 대한민국 최초의 국산 전투함인 울산함 연구개발로 시작된 HD현대의 함정 사업은 이제 세계로 향하고 있다. 각국의 해군 현대화와 노후 함정 교체 수요가 맞물리면서 글로벌 해양방산 시장이 확대되고 있어서다. HD현대는 지난 50년간 축적한 함정 설계·건조 기술력을 바탕으로 필리핀과 페루를 넘어 사우디아라비아, 미국 등으로 사업 영토를 넓히고 있다.\n 8200톤 '바다 위 방패'…50년 쌓은 기술력\n\n 정조대왕급 이지스구축함/그래픽=이지혜 HD현대중공업의 함정 기술력이 집약된 무기체계는 정조대왕급 이지스구축함이다. 길이 170m, 폭 21m, 경하톤수 8200톤에 달하는 거대한 전투함이지만 최대 30노트(약 55㎞/h)의 속력을 낼 수 있다. 덩치만 커진 것이 아니다. 기존 세종대왕급 대비 표적 탐지·추적 능력이 두배 ",
+          "importance": 5.5,
+          "body": "34세 전무가 주도한 사우디 합작조선소\nIMI 지분 두 배…현지 건조 선박 9척 수주\n2028년부터 '사우디산' 상선 인도 예정 \n\n 지난 2016년 11월 사우디아라비아 방문 당시 정기선 현대중공업 전무(앞줄 왼쪽 두 번째)가 아민 알나세르 아람코 사장 등 관계자들과 기념촬영을 하고 있다. ⓒHD현대 [데일리안 = 백서원 기자] 10년 전 오늘인 2016년 11월 29일 사우디아라비아 동부 라스 알 헤어. 살만 빈 압둘아지즈 국왕이 조선소가 들어설 부지를 찾았다. 왕족과 정부 인사 등 600여명이 모인 'King Salman 조선산업단지 선포 행사'였다. 현대중공업은 이를 살만 국왕의 이름을 딴 첫 국가 사업이라고 설명했다.\n\n이 자리에는 최길선 현대중공업 회장과 당시 34세의 정기선 전무(현 HD현대 회장)도 있었다. 정 전무는 \"40년 전 현대그룹이 사우디 국가적 사업으로 킹 파드 국왕의 이름을 딴 주베일항만공사를 성공적으로 수행하며 그룹 성장은 물론 사우디 산업발전에 기여한 것을 본보기로 삼겠다\"고 강조했다.\n\n40년 전 사업은 정 전무의 할아버지 정주영 창업회장이 1976년 따낸 주베일 산업항 공사다. 당시 한 업체가 맡은 단일 공사로는 세계 최대 규모였고 오일쇼크로 흔들리던 시기 현대의 중동 건설 붐을 절정으로 끌어올렸다. 올해 주베일 수주는 50년, 손자의 사우디 조선소 사업은 10년을 맞았다.\n\n그 조선소는 이제 사우디 현지에서 지을 선박 9척의 일감을 확보했다. 첫 벌크선은 2028년 인도될 예정이다. Then: 수주절벽 속 3세의 첫 작품\n당시 현대중공업은 어려운 시기를 지나고 있었다. 조선업 불황에 해양플랜트 부실까지 겹쳐 자산을 팔고 인력을 줄이던 때였다. 사우디 프로젝트는 이런 상황에서 정기선이 주도한 첫 해외 사업이었다.\n\n시작은 2015년 봄이었다. 그해 3",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -133,24 +133,24 @@
     "델": {
       "ticker": "DELL",
       "market": "해외",
-      "candidates": 30,
-      "today_count": 16,
+      "candidates": 20,
+      "today_count": 7,
       "stories": [
         {
-          "title": "UBS cuts Dell price target to $365 amid AI spen...",
-          "published_kst": "2026-11-28T02:30+09:00",
+          "title": "Weekly Equities Outlook: Dell, Tyson Foods, Coinbase",
+          "published_kst": "2026-11-29T09:03+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Pluang",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDU4bnB0WlY1YlRXeVNld1ZtWVdfREFvSC1yZWViYUsteXBPamNEVnhMaHJPUTBIMHVsV3lqcHQ2SUt4enFPdExCV2ROeHcteUNVY2xtSWhIOW44TjRFX3Etc0xKN2xNRE9HSlc0WmtqZXRWZlZ1MmRISjFXdWtySGxQUFlvZDdkVjJN?oc=5",
-              "published_kst": "2026-11-28T02:30+09:00"
+              "publisher": "FOREX.com",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazdkZ01GVGV4NlVBa3UxN0pGSHFJQ3NBUmZKQjJ0aU1MSWNORXdyU25OaHFIQWE3MnJMWWhMX0hxTEw5LXBwdW9jRW93TkUwNHo4OHpBd2FhNXlmUTNGSWhzNkhrWnRUbFJ1YzNvWVNnV2N3R2lKSDF0X3VFTGt4NDk3TktKY2x6YzBzTjBJVk5zT0ZFSXNhMzNtWTE?oc=5",
+              "published_kst": "2026-11-29T09:03+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
+          "importance": 6.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -158,209 +158,211 @@
     "컨스텔레이션 브랜즈": {
       "ticker": "STZ",
       "market": "해외",
-      "candidates": 9,
-      "today_count": 5,
+      "candidates": 3,
+      "today_count": 2,
       "stories": [
         {
-          "title": "IDC considers US$259.5M investment in Tongaat Hulett rescue deal",
-          "published_kst": "2026-11-28T02:05+09:00",
-          "relevance": "tagged",
+          "title": "Constellation Brands (STZ) Stock Could Be Undervalued On Its 38% Slide",
+          "published_kst": "2026-11-29T05:08+09:00",
+          "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Food Business Middle East & Africa",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHVlazRPOGtvaUsyTmRLSWVQVG8xc1UzMmcxVkhUZlpLX3RvajZTdHNXQ2EwS3ZuRkdXTUdjS3VWSXdYaTl0U0poQl9DWVU2aU1fazB4dTQzMnFfUGZ5ZmlkYkRFM2dUZkdjc2Y5ZE9BX1V0Q29PVWNzUmg4WEpobVpDdVVjM3ZSQWxsUUpXNUZUcmNSbXpzZlBaTmE?oc=5",
-              "published_kst": "2026-11-28T02:05+09:00"
+              "publisher": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObTU3Yk9tcjdmQVVGOVcwRU9KbzIzS003Z1RDMlhqVEZQTGw0RUtRU3g0Zjl1bG9YWFR0QnBra1ZnYTV3ei1tR3NDX3owdnM0OVY5VlZQaDNnSnJyMFJ0eDFQZ3dpb3JJRGNBT1ladE1PSy11T1JJT3NiSVVMQ3RjXzRlTEdieEhLa0w1cnpKbGRNejJQWXNlc1ZzZlljc1VZbndIWlpKWkV2VnhTX0pUVnZ6TVdMMzU3UzRzMm1Mc3Vfd3Flc0pETFd2SUdOX0VMZGlCRkZ0NjNVcjdzMkZWbzZfbU1fcUZa0gHoAUFVX3lxTE5tNTdiT21yN2ZBVUY5VzBFT0pvMjNLTTdnVEMyWGpURlBMbDRFS1FTeDRmOXVsb1hYVHRCcGtrVmdhNXd6LW1Hc0NfejB2czQ5VjlWVlBoM2dKcnIwUnR4MVBnd2lvcklEY0FPWVp0TU9LLXVPUklPc2JJVUxDdGNfNGVMR2J4SEtrTDVyekpsZE16MlBZc2VzVnNmWWNzVVlud0haWkpaRXZWeFNfSlRWdnpNV0wzNTdTNHMybUxzdV93cWVzSkRMV3ZJR05fRUxkaUJGRnQ2M1VyN3MyRlZvNl9tTV9xRlo?oc=5",
+              "published_kst": "2026-11-29T05:08+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 2.0,
-          "body": "Tongaat Hulett faces continued funding pressure as Vision Group works to fulfil conditions attached to its acquisition, with the IDC approving additional financial support.\nSOUTH AFRICA – The Industrial Development Corporation (IDC) is reportedly considering a R4.5 billion (US$259.5M) investment in Tongaat Hulett as the South African sugar producer seeks to stabilise its finances and secure the future of its operations.\nBloomberg reported that the IDC approved a plan in August to acquire a 27.78% stake in an acquisition vehicle owned by Vision Group, which is purchasing an interest in Tongaat Hulett.\nThe transactions remain subject to terms and conditions that Vision has yet to fulfil. Failure to meet them could put the company’s operations at risk.\nTongaat has faced pressure from sugar imports from major producers such as Brazil, lower labour costs in neighbouring Eswatini and delays in",
-          "body_source": "원문 본문 · www.foodbusinessmea.com",
-          "article_url": "https://www.foodbusinessmea.com/idc-considers-us259-5m-investment-in-tongaat-hulett-rescue-deal/"
+          "importance": 4.0,
+          "body": "Constellation Brands (STZ) Stock Could Be Undervalued On Its 38% Slide \n November 28, 2026, 20:08 UTC \n Al Bentley \n Constellation Brands has seen its share price drift over mixed time frames, and that uneven path raises a simple question for you as an investor: Is the current valuation of the stock actually supported by the earnings the business is generating today?\n The share price has fallen about 37.5% over the past 3 years, which puts the focus squarely on whether the earnings record justifies where the stock now trades. The business relies heavily on converting brand strength into consistent profit margins and cash generation, which can shape how much investors are willing to pay for each dollar of earnings. There is a second opinion on Constellation Brands worth weighing. See what analysts think Constellation Brands's shares could be worth . The stock's next move may depend on whe",
+          "body_source": "원문 본문 · simplywall.st",
+          "article_url": "https://simplywall.st/stocks/us/food-beverage-tobacco/nyse-stz/constellation-brands/news/constellation-brands-stz-stock-could-be-undervalued-on-its-3/amp"
         }
       ]
     },
     "퍼스트솔라": {
       "ticker": "FSLR",
       "market": "해외",
-      "candidates": 5,
-      "today_count": 3,
+      "candidates": 8,
+      "today_count": 4,
       "stories": [
         {
-          "title": "OUKITEL RG14-P Powers a New Future: The World's First Solar-Powered Rugged Laptop",
-          "published_kst": "2026-11-28T00:00+09:00",
-          "relevance": "direct",
+          "title": "Today I learned that one of the first solar-powered houses from 1948 stored its heat in salt",
+          "published_kst": "2026-11-29T08:00+09:00",
+          "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "GlobeNewswire",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS2QtS29OTGNnejhpM3RPYVAzX2MyLUpCODRNNXp3TV9ndnhseFN0cWw5UXY2YzBCS25ieHppYWtHTHhqbmNVUHBrb1RZdEFORU5aRHZvLVpCQ1U0aTZlZ0ZjNlFJYnV5bS1reHpCR0dPaHBhaEFPd0pZcWpZS0pZekwxZkF3M2V0Mjk3Z2tPOGlGSmtTYktEMld3djZHWHNqMV9EZ0pYdVVENnNxc0M5TXVkTk1HVG9oWlFZYVY5clBIdjJKMUtMNVNON1ZPYW9vMTdQc3JxRDVzcXh2a0stNmlLUUdIZWc?oc=5",
-              "published_kst": "2026-11-28T00:00+09:00"
+              "publisher": "TechRadar",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWJpR3dOX0VhandkdVl3YzVZOXNray1GN2FzSGJsY25OY3NtbEpwVFdnZ05fa2lKb2lpamtVRExiVGQtMnA3dGhUR3UyazhTLU5NSnhFRHBqRTVFZ0IwQlp4QTFySm01STdQV1F2T3dFMExXNHJZMHBCT1lSampOYThkaTgybkFKRXJybzFrVFZMWkQtMHBUb1Etc1JZRFppSXowYlZvMXVyNVNMVGdjaWVKbHpULW9Bd01pQVNiQQ?oc=5",
+              "published_kst": "2026-11-29T08:00+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "HONG KONG, Nov. 27, 2026 (GLOBE NEWSWIRE) -- OUKITEL , a global innovator in rugged technology, officially launches the RG14-P , the world's first solar-powered rugged laptop. Its solar charging capability helps professionals stay powered in remote and demanding environments, enabling greater independence in off-grid operations. This innovation represents a bold leap forward in rugged laptop engineering, reshaping the future of mobile computing. Built to meet the toughest professional challenges, the RG14-P features a hot-swappable dual-battery system, a brilliant 1,000-nit touchscreen, and exceptional rugged durability. With reliability at the core of its design, the laptop gives users the confidence to take on whatever the job demands. Designed to address one of the biggest challenges of off-grid work, the RG14-P integrates a 15W solar panel directly into its lid, providing an addition",
-          "body_source": "원문 본문 · www.globenewswire.com",
-          "article_url": "https://www.globenewswire.com/news-release/2026/11/27/3411300/0/en/oukitel-rg14-p-powers-a-new-future-the-world-s-first-solar-powered-rugged-laptop.html"
+          "importance": 0.0,
+          "body": "Sign up with your email below to instantly access member features, newsletters and exclusive Insider perks\nBy submitting your information you agree to the\n Terms & Conditions \nand\n Privacy Policy \nand are aged 16 or over.\nKeep exploring and earning more as a member.\nNews, deals, reviews, guides and more on the newest computing gadgets\nStart exploring exclusive deals, expert advice and more\nUnlock and manage exclusive Techradar member rewards.\nOur readers' most-wanted products, with the price and the saving at a glance.\nPrices were correct when checked but can change. We may earn a commission when you buy through these links.\n. */\nhtml.pcgamer .bf-name { font-family: var(--font-ui-heading, \"Roboto Condensed\", Arial, sans-serif); }\n.bf-price { margin-top: 8px; font-weight: 800; }\n.bf-price del { margin-left: 4px; color: var(--bf-ink-2); font-size: 12px; font-weight: 400; }\n.bf-merchant { m",
+          "body_source": "원문 본문 · www.techradar.com",
+          "article_url": "https://www.techradar.com/pro/today-i-learned-that-one-of-the-first-solar-powered-houses-from-1948-stored-its-heat-in-salt"
         }
       ]
     },
     "컨스텔레이션 에너지": {
       "ticker": "CEG",
       "market": "해외",
-      "candidates": 22,
-      "today_count": 11,
+      "candidates": 10,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Constellation Energy raises 2026 earnings guida...",
-          "published_kst": "2026-11-28T05:32+09:00",
-          "relevance": "direct",
+          "title": "Japan's JERA Targets Meta and Anthropic With AI Data Centers",
+          "published_kst": "2026-11-29T06:17+09:00",
+          "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Pluang",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlNtcW9ndHFLbjdqRVI4T2pnMER1Y3duVFZQY3BlX3ZTNlBSa2xTNnV1LUQ1Zk5JdVdOTjMwSm1paEljSDhISXBXZG95TVJ4bndkWU5aTFRNTXEtYVhlbUp4QkRTS1hwemROWllxQ29uNjhBRXN5aXNvM2MwTUk3UTdITUdJZnVBZG43YktUakxtYXF4eEp5ZG5ybHlidw?oc=5",
-              "published_kst": "2026-11-28T05:32+09:00"
+              "publisher": "Coinpaper",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmc2LV9HeWFEN0h6bW1USk9kdVBrZ3VYWTBVbm00a1I0dy1xMFM2N1VSdHNWeWtBbXdrM1VyUmtZbmdwSGZxcVZvNFVYUmhEVS0tYkpPcnRGOHUzLVpwTW5MenVfR2ZNcDVDS3hqdmpqS3d0eGRMTkZxdTlYM05zZjZCOFZZMS1ueldNMEhFckt6YzIwZ3Voa2tCc0FTLXk3UnlRTQ?oc=5",
+              "published_kst": "2026-11-29T06:17+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "importance": 0.0,
+          "body": "Key takeaways JERA reportedly enters data center talks with US technology giants Japan's $15 billion Chiba project targets 400 MW Direct electricity access could accelerate AI infrastructure deployment \n Japan's largest electricity producer, JERA, is looking to capitalize on the global artificial intelligence boom by developing data centers alongside its existing power generation facilities.\n\n According to a November 27 Nikkei interview with JERA Global CEO and Chair Yukio Kani, the company has entered discussions with Anthropic, Meta and other major US technology companies concerning potential data center projects near Tokyo.\n Japan Wants to Bring AI Data Centers Directly to Power Plants JERA, which generates approximately one-third of Japan's electricity, is exploring an infrastructure model that could reduce developers' dependence on conventional grid connection schedules.\n\n In Octobe",
+          "body_source": "원문 본문 · coinpaper.com",
+          "article_url": "https://coinpaper.com/39571/japan-s-largest-power-producer-targets-big-tech-as-ai-energy-demand-surges"
         }
       ]
     },
     "비스트라 에너지": {
       "ticker": "VST",
       "market": "해외",
-      "candidates": 8,
-      "today_count": 4,
+      "candidates": 5,
+      "today_count": 1,
       "stories": [
         {
-          "title": "Vistra (NYSE:VST) Shares Up 1.2% - What's Next?",
-          "published_kst": "2026-11-28T07:34+09:00",
+          "title": "Vistra (VST) Q3 2026 Earnings Call Transcript",
+          "published_kst": "2026-11-29T02:11+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "MarketBeat",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTlpbExqanFPWGxoZTVTYTJUN2ZZZ21McDVRcnBiV2hCN3ZyT2NGMEZhejhtR3NyZWk4WnNBTTg5d3h4VExhNGdHNjY5QWlfTE9vSUtDOXVPTVNtV1g0SFFhZEtBVFp0VkIxcGd0OG52NFV5VFBYdEQ0WTlXQ1ppM0p2N0xrUXpoellJRW05U1JhRFgzcDl1aU1peGVZTWs1?oc=5",
-              "published_kst": "2026-11-28T07:34+09:00"
+              "publisher": "Fortune",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nenhrNmVSTWtubUY5ZVc0bEZqR1ZWSmoxc3gyWWJJSHR2ZW85TlF0bGVFaUpKZ29ndU44Y3RpNC1ZVC1iekVmcTNrdGhiVVlxWnhNUS1iM0JXRGE2WGRXSDRYYWxGZTc1OEs0?oc=5",
+              "published_kst": "2026-11-29T02:11+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Vistra (NYSE:VST) Shares Up 1.2% - What's Next? \r\n\n Written by MarketBeat\n November 27, 2026\n\n Add As Preferred Source \n Share \n Share \n\n Share This Article\n Link copied to clipboard.\n\n Close \n\n Key Points \n Vistra shares rose 1.2% to about $122.72, while trading volume was 69% below its average. \n Analysts maintain a “Moderate Buy” consensus with an average price target of $200.38; recent ratings include Buy, Outperform, and Overweight. \n Vistra beat quarterly earnings and revenue estimates, raised its quarterly dividend slightly to $0.231 per share, and authorized a $1.5 billion share buyback . \n MarketBeat previews top five stocks to own in December . \n\n Vistra Corp. ( NYSE:VST - Get Free Report )'s stock price rose 1.2% during trading on Friday. The stock traded as high as $124.30 and last traded at $122.7160. 1,657,012 shares were traded during trading, a decline of 69% from the ave",
-          "body_source": "원문 본문 · www.marketbeat.com",
-          "article_url": "https://www.marketbeat.com/instant-alerts/price-vistra-nyse-vst-shares-up-12-whats-next-2026-11-27/"
+          "importance": 6.0,
+          "body": "© 2026 Fortune Media IP Limited. All Rights Reserved. Use of this site constitutes acceptance of our Terms of Use and Privacy Policy | CA Notice at Collection and Privacy Notice | Do Not Sell/Share My Personal Information \n\nFORTUNE is a trademark of Fortune Media IP Limited, registered in the U.S. and other countries. FORTUNE may receive compensation for some links to products and services on this website. Offers may be subject to change without notice.",
+          "body_source": "원문 본문 · fortune.com",
+          "article_url": "https://fortune.com/company/vistra-energy/earnings/q3-2026/"
         }
       ]
     },
     "이오스 에너지": {
       "ticker": "EOSE",
       "market": "해외",
-      "candidates": 4,
+      "candidates": 2,
       "today_count": 1,
       "stories": [
         {
-          "title": "Encompass Health (EHC) Up 4.7% Since Last Earnings Report: Can It Continue?",
-          "published_kst": "2026-11-28T00:30+09:00",
+          "title": "Acorn Energy boosts cash flow with $1M Gen-Trac...",
+          "published_kst": "2026-11-29T06:15+09:00",
           "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance Australia",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wWWJLUy1UTEVZWEpzNUw5c05vTVFqdEEyXzlxMGdYZTcwblk3Nk44ckg0YnZYbFBTOVVFeUNkRU12TE9icmpiV3YtTHVid2pDVEQzV3BEaldzUi03S3VLM3kwb3psWmZVUTZoVWtXS1JxN1ItbzRfdWQtclFtdw?oc=5",
-              "published_kst": "2026-11-28T00:30+09:00"
+              "publisher": "Pluang",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOFpGdWR3elNJT25remtRakUxdlNqSXJ2OGhwQW5mUWpKMzFMRGMyR0VqZld3OUhzd1laNUczTm01ZXd4VjdRNmN5Rm1zUkZmU2FoYldCTHhpV1lqZ1U5NzNnek1pbDVkOFdRUTVIUVYxbXp4ZWM0UnpGZ3g0OWdwX1lRMTFkZGYwbWwyTg?oc=5",
+              "published_kst": "2026-11-29T06:15+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 2.0,
-          "body": "Encompass Health (EHC) Up 4.7% Since Last Earnings Report: Can It Continue? \n\n Zacks Equity Research \n Fri 27 November 2026 at 7:30 am GMT-8 6 min read \n\n EHC \n\n ^GSPC \n\n CHE \n\n A month has gone by since the last earnings report for Encompass Health (EHC). Shares have added about 4.7% in that time frame, outperforming the S&P 500. \n Will the recent positive trend continue leading up to its next earnings release, or is Encompass Health due for a pullback? Well, first let's take a quick look at its latest earnings report in order to get a better handle on the recent drivers for Encompass Health Corporation before we dive into how investors and analysts have reacted as of late. \n\n EHC Q3 Earnings Beat Estimates on Higher Patient Revenues \n Encompass Health reported third-quarter 2026 adjusted earnings per share (EPS) of $1.52, which beat the Zacks Consensus Estimate by 10.1%. The bottom lin",
-          "body_source": "원문 본문 · au.finance.yahoo.com",
-          "article_url": "https://au.finance.yahoo.com/news/encompass-health-ehc-4-7-153014673.html"
+          "importance": 0.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "알먼티": {
       "ticker": "ALM",
       "market": "해외",
-      "candidates": 6,
+      "candidates": 5,
       "today_count": 2,
       "stories": [
         {
-          "title": "Almonty Industries stock: BofA cuts price target to USD 15",
-          "published_kst": "2026-11-28T06:42+09:00",
+          "title": "Almonty's Boardroom Shuffle and Korea Ambitions Play Second Fiddle to Tungsten's Price Signal",
+          "published_kst": "2026-11-29T04:43+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "ad-hoc-news.de",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONW5fYjVKNWVHS04zOXdvU0s1Z1lCM0ttTHU5YUdhZmk1S0ZEVHllREZwSDRERmVrQ1VCTXJTLW8wWjd6dExKR0htcEFFV1RfbFRnbXZ2MExPMDJpS1FtT2xsX0ZDalNQTFY5d09kRGR6ZlJTamRkZTR5WVRlWFZvaUE4a3d4NFI0WENFZjR1VWNrMzVzVndSVUdzMmticGxsZndvNnpwYkEtblRaVTdXTE41Z0dzQ2N5QVFVRQ?oc=5",
-              "published_kst": "2026-11-28T06:42+09:00"
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT0RTb1pYMGlCc253X3BDd1lpVThVYkRTTktPSHhDSHQxMXBGUGZMdm9DaXlmc0VnOEFWY0kxcFZ6NC05NVY3ejBGZ3Z2WWl2cGVSYXNYMzdCTGI4ZG5aQUZSQ0I5encyQnZTN3FsUEpQZHJ1ZW1ycWYxbmF1YVdrRER2d3VFeXpxT3FFWC1VbGg1LWFIV2JxUVBjenNRSEVDOENQcUVsV2FrNFJUaDBOM1NQRTVya3Zmd2MtN3loX0Q4N3NJb3h2dmNuem9MTHBMZEpBOFUzQTAyV0c1M2xPYXc5enBDM1FmYzF0RzItTmc5eXVBZTMwVw?oc=5",
+              "published_kst": "2026-11-29T04:43+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body": "Bank of America cut its price target for Almonty Industries to USD 15 from USD 24 on Tuesday, November 24, while retaining a Buy rating. Markets Insider reported that the bank revised its commodity forecasts and valuation multiples across the metals and mining sector.\nFor Almonty, the lower target adds to a series of analyst revisions following delays in the ramp-up of the Sangdong tungsten operation in South Korea. The target change affects valuation rather than the company's reported revenue or production figures.\nMarkets Insider said BofA remained constructive on copper and uranium but adopted a more cautious near-term view on gold. The bank lowered most targets in its metals and mining coverage, citing revised commodity assumptions and lower multiples.\nThe Sangdong ramp-up remains a central operating consideration for Almonty. A slower path to planned output can shift expected sales ",
+          "importance": 4.0,
+          "body": "Almonty Industries handed investors two distinct storylines this month, and they pull in opposite directions. On one side sits a governance change already signed, sealed and delivered. On the other sits a Korean trading venue that remains, for now, nothing more than an intention. Between them, the tungsten price — and whether its recent rebound has legs — may be the variable that actually matters.\nThe boardroom transition was confirmed on 17 November, when Almonty disclosed that David Hanick and Andrew Frazer will step down from the supervisory board at the end of the year. Eugene Bae and Jim Rudyk were appointed as independent members with immediate effect, so that piece of the puzzle is complete. Hanick and Frazer are scheduled to leave on 31 December 2026.\nContrast that with the Korea Exchange project. Almonty has stated its intent to pursue a secondary listing, but the company still ",
           "body_source": "원문 본문 · www.ad-hoc-news.de",
-          "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/almonty-industries-stock-bofa-cuts-price-target-to-usd-15/70563093"
+          "article_url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/almonty-s-boardroom-shuffle-and-korea-ambitions-play-second-fiddle-to-tungsten-s-price-signal/70565989"
         }
       ]
     },
     "크레도 테크놀로지": {
       "ticker": "CRDO",
       "market": "해외",
-      "candidates": 8,
-      "today_count": 4,
+      "candidates": 2,
+      "today_count": 1,
       "stories": [
         {
-          "title": "Marvell and Credo: Which AI Stock Has More Upside Ahead of Earnings? Top Stifel Analyst Weighs In",
-          "published_kst": "2026-11-28T01:41+09:00",
-          "relevance": "direct",
+          "title": "After U.S. Stocks Surge 5.6% in a Single Week, Nonfarm Payrolls and Jensen Huang's Congressional Testimony Take Center Stage",
+          "published_kst": "2026-11-29T06:35+09:00",
+          "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TipRanks",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcXBNd0VVM3hRWEJIMGJJVHNFQk5HMzM0M2xKcWZzdkxmbU1LQ01LOEE5LV90alBvY1lUV0MzYTlfSnZQcUw3NkZHcGhDRWtFVFRsclFBekRMNmtUcXlNVU00dDZ0Ui02NUN3UGRGRVBDTVotb2lUMGI1N2UyUWNrTEV1Vl92MFE1RWczWk5yLTRuZUFzX3k3M010NEJoM0ZtRTdNd2p6NHhFbkxnd0k5czZvQnhESGlsRmpPUjl2RjIwVUpSTGR6TnFoZEZBQQ?oc=5",
-              "published_kst": "2026-11-28T01:41+09:00"
+              "publisher": "BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11VTBvRWtXQldSZm5EVlAzdWNUY0VrTDE0NzE5ZjJfcnN6WUxucjcxM2xuWks1RFp1bEo4Wi1xTDJiaG83R1dISGlGd2ZpOWVxOEhuWWh0c0V5bnYzaUR6UDlxZ2JmYVFzNU9MTldOU19QYVlWMFE?oc=5",
+              "published_kst": "2026-11-29T06:35+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "importance": 2.0,
+          "body": "U.S. stocks rebounded strongly after a ferocious selloff the prior week, with the S&P 500 Index surging 5.60% for the week—its biggest weekly gain since April 2025. The Nasdaq Composite and Dow Jones Industrial Average jumped 6.68% and 5.46%, respectively. However, the VIX—Wall Street's \"fear gauge\"—was still hovering near 24 as of Friday, well above its long-term median of 17.6, and some near-month futures contracts were even priced above far-month contracts, indicating that investors' caution about the near-term outlook has not dissipated with the index rebound.\n\n Instrument Nov. 27 Single Day Week-to-Date S&P 500 Index +1.60% +5.60% Nasdaq Composite +2.31% +6.68% Dow Jones Industrial Average +591.99 points (+1.18%) +5.46% Philadelphia Semiconductor Index +4.69% — Nvidia +0.80% +20% TSMC ADR +3.21% — \n Notably, semiconductors led the gains on the 27th. The Philadelphia Semiconductor In",
+          "body_source": "원문 본문 · finance.biggo.com",
+          "article_url": "https://finance.biggo.com/news/5701d7a5-20c1-40b7-980d-5c2a49a3ab15"
         }
       ]
     },
     "알파벳 A": {
       "ticker": "GOOGL",
       "market": "해외",
-      "candidates": 30,
-      "today_count": 17,
+      "candidates": 17,
+      "today_count": 5,
       "stories": [
         {
-          "title": "Class action lawsuit filed against Alphabet ove...",
-          "published_kst": "2026-11-28T09:54+09:00",
+          "title": "Elon Musk Hints Google Could Become a Bigger SpaceX Compute Client Than Anthropic",
+          "published_kst": "2026-11-29T07:01+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Pluang",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2ZkaW1jdzdhVkVBQ2taZXVnWEVyWUY1a2hOX0t1WEUwZDNvV2U4cXhvdTlfeGdLZWdyc1dyXzlDTl90ZHY4dXhGempxM3dMLTk4RlAyaVFJckRyOXBNdGU4NnZBZFFqMjFIeWxfYWFRdEp3UHdpZFFWQkdLVXJWcXVXSkd4ZUg0NmlpVnlMS1ZoSzBNTVZPbQ?oc=5",
-              "published_kst": "2026-11-28T09:54+09:00"
+              "publisher": "Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU3EyQXlSZUxZWnhJZHY5NWlvWmJUSFdILTMwTkN2QkkwWHB5VGdiZ0VQdEllVHhib2xNN0JZWFFxV3J5VnljWXkxZjFZZC1LMklETk1EbkEtdWg2eFJuZm5zN3o5b05yZ1dtUFZMOFZJRHhWZEwxSkdDTHd2cUJRd2xjYnlYdnlSc0p3ZnJyOGtzY19FQThpeDZFYXoyMmh4NEQ1eXFCUzNtSWdRSUhhbEF5WHJlZU1UMGNKV0duNkQtSDVU?oc=5",
+              "published_kst": "2026-11-29T07:01+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
+          "importance": 4.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -368,79 +370,81 @@
     "시스코 시스템즈": {
       "ticker": "CSCO",
       "market": "해외",
-      "candidates": 27,
-      "today_count": 14,
-      "stories": [
-        {
-          "title": "Cisco Systems Inc (CSCO) Shares Surge 3.0% -- What GF Score of 9",
-          "published_kst": "2026-11-28T07:23+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0lfeGFGZVBUNWE0MzlhSjR1NXhwV25uTEZuRHZSSS1HU1NWU29aMmZMNEZ5WmlnenF3bzE0QlNkOVowaE9odWJwNGdNUy13bDZzMVVwR1RneDFzVzdQeEJDUlJfa2ptWURsQ1dpUUhyeDBnR0RQNkZTMzVMS1hEdzZqeHExaTBuT2QzVC0wX2VjTzBLWC03UEdsSzU3OXBoRU9SY0J0Q1ExdFVOd0pKQ0pqbw?oc=5",
-              "published_kst": "2026-11-28T07:23+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
-        }
-      ]
-    },
-    "버티브 홀딩스": {
-      "ticker": "VRT",
-      "market": "해외",
       "candidates": 12,
-      "today_count": 5,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Vertiv (VRT) Down 29.5% Since Last Earnings Report: Can It Rebound?",
-          "published_kst": "2026-11-28T00:30+09:00",
+          "title": "Football Recap: Cisco Falls to Muenster",
+          "published_kst": "2026-11-29T09:19+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZV81Rm1YaFhOZ1c4TVotMXRqSTBqMm1rT2M2aUcyb2ZnazNoOWE5cXZDNW80ejVHQXpndENBeEx0b0xpRkM1c0Z1WW5WV2w5WUxKamdNTUFFWDJyS29MVG9tMFlidW43MS05Y2hmTk9iZWhQLVVKdlNJTHdqSFE0YnktNmg4d2s0c1h3ZVZ3?oc=5",
-              "published_kst": "2026-11-28T00:30+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body": "Vertiv (VRT) Down 29.5% Since Last Earnings Report: Can It Rebound? \n\n Zacks Equity Research \n Fri, November 27, 2026 at 7:30 AM PST 5 min read \n\n VRT +2.92% \n\n ^GSPC +1.60% \n\n CSGP +2.88% \n\n A month has gone by since the last earnings report for Vertiv Holdings Co. (VRT). Shares have lost about 29.5% in that time frame, underperforming the S&P 500. \n Will the recent negative trend continue leading up to its next earnings release, or is Vertiv due for a breakout? Well, first let's take a quick look at the latest earnings report in order to get a better handle on the recent catalysts for Vertiv Holdings Co. before we dive into how investors and analysts have reacted as of late. \n\n Vertiv Q3 Earnings Beat on Robust Sales Growth and Strong AI Demand Vertiv reported third-quarter 2026 adjusted earnings of $2.21 per share, up 78% year over year. The figure beat the Zacks Consensus Estimate by",
-          "body_source": "원문 본문 · finance.yahoo.com",
-          "article_url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-down-29-5-153020649.html"
-        }
-      ]
-    },
-    "록히드마틴": {
-      "ticker": "LMT",
-      "market": "해외",
-      "candidates": 28,
-      "today_count": 12,
-      "stories": [
-        {
-          "title": "What Lockheed Martin Holders Got Right",
-          "published_kst": "2026-11-28T11:12+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVlURDU1c1k4MGlpMmVDQW9tbkJ5aHptSXdvNGVwaTA3bWNfQjF2MVZ5Y2MwbldTZEVBSG9XZDAzWktrY3dnNmRDaWRPdnpMRmdqMUVsN3Z4NzN2eFZ1c2lWOXNLc0wyUnFPQVh4aDdlNlpMSmdXbVF2bGZwNHptWlhPSHhyd1M5ejdrMUNGZFY5LUZLUVltdm11el84OEwxWXd4b3BuMzlveXZTaEx1TmNieTLSAboBQVVfeXFMTjBhb29GVEV1T2QtT3dhYjRlaUsxU1Ixb05YcWxzMFR0SDlVVndENk9CdzIwckFyVzBvWEE2ZnozMG1OSGJvcmQ3dHBMbWsxZ1A4bXNIQklHN3huTTRiUmhFb2h4MVJySjhWMTNsNWpBZEs2WGgxOWMtOVVLMFFYWEdqOTdDSzJuOUxzdmpsc29UVl9FaWw3LTU0N0YxM1JpRXcwSFRleTBLNlkzWTd0MlB0NmpVN1VoVFp3?oc=5",
-              "published_kst": "2026-11-28T11:12+09:00"
+              "publisher": "MaxPreps",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2tma0ZOaU5vRWQ5cjBKaXFDRWtITHR5Z2xZU2ppYU5XU25QbmhnMjlTckEtQTZvU2xEOXl1UkV2UnNqZGlCb0R6MzJ4c1pyV3dLa01saXlXeGJLVTY3SWVuRExrMkhWdlVPd0RlMkNZRW9wdUlQeFh3TDZ2YjN2NWZ1YXZqSXJoMWw4ZjJMM1R5NzQwM2pFenY3OA?oc=5",
+              "published_kst": "2026-11-29T09:19+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "United States / Aerospace & Defense / NYSE:LMT What Lockheed Martin Holders Got Right \n MI\n\n Mitch Lawler \n November 28, 2026, 02:12 UTC \n\n Share \n\n If Lockheed Martin sat on your watchlist instead of in your portfolio, the past year may feel like a missed call. For Lockheed Martin shareholders, the return over the past year was 35.7%, including dividends. The question now is not who guessed right, but what business clue could have helped you judge that surge in missile defense contracts and hypersonic programs was more than hype. Was the key assumption simply that record-long munitions agreements would actually translate into durable earnings power?\n The move put Lockheed Martin in the middle of this trade. Scan 29 best rare earth metal stocks for other companies exposed to it.\n Advertisement\n\n The Argument You Would Have Been Weighing Up On Lockheed Martin The shares cost US$454 at the",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/capital-goods/nyse-lmt/lockheed-martin/news/what-lockheed-martin-holders-got-right"
+          "body": "Suggested Video \r\n\n Preview: Muenster @ Cisco | Boys Varsity Football 11/27 \r\n\n 1:12 \r\n\n Cisco and Muenster squared off in some playoff action on Friday, but Cisco had to settle for second. They took a 45-35 hit to the loss column at the hands of the Hornets. That makes it the first time this season the Loboes have let down their home crowd. Over their last two games they have allowed 79 points, more than the 40 that came over the four games before that.\n Muenster had a senior duo take command as Carter Heller rushed for 141 yards and 3 TDs while picking up 8.3 yards per carry and Maverick Bayer rushed for 161 yards and a pair of scores on only 14 carries. The 141 yards were his most since October 9th, when he rushed for 272 vs. Tioga.\n As of now, neither Cisco nor Muenster have any future games scheduled.\n\n Article generated by infoSentience based on data entered on MaxPreps\n\n 45\n\n Muen",
+          "body_source": "원문 본문 · www.maxpreps.com",
+          "article_url": "https://www.maxpreps.com/news/JQh4PZh-7Eu9ozIIl5vVhQ/football-recap-cisco-falls-to-muenster.htm"
+        }
+      ]
+    },
+    "버티브 홀딩스": {
+      "ticker": "VRT",
+      "market": "해외",
+      "candidates": 6,
+      "today_count": 2,
+      "stories": [
+        {
+          "title": "Vertiv Expands 800 VDC Power Portfolio for AI Data Centers - News and Statistics",
+          "published_kst": "2026-11-29T06:00+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "IndexBox",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOExleFBRN0hCa3EtMUM0SzY5WDA0ZHlvZmJtNjZHUG1iQll6NS00U2Izay1vT2htUndjak4zM1hzUnRSZXJBSEdBWDJwZG1SS01ZS0s3WngyRXlVNlJOWGZMMi1iSzNQcE00VkpRRU45RU5GU1c2U0FuSUZCN0YxLWd1WXhqbHRDd1k2bU5hU1hLWEFiV192cUpVQnZBNG5xb1pQSE95R0YtQQ?oc=5",
+              "published_kst": "2026-11-29T06:00+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 4.0,
+          "body": "We use cookies to improve your experience and for marketing. Read our cookie policy \n Manage cookies\nSearch across reports, market insights, and blog stories.\nVertiv Holdings Company has expanded its 800 VDC power portfolio to cover three deployment levels: rack, compute pod and data hall, according to TradeArabia News Service. The company, which describes itself as a global leader in critical digital infrastructure, began the portfolio with the May 2026 introduction of the Vertiv PowerDirect 5000 Power Rack.\nThe expanded offering is intended to help operators address rising power demands in next-generation AI data centers and to scale infrastructure as compute requirements change, the company said in a statement.\nAs AI workloads push power requirements higher across data centers, operators are assessing 800 VDC as a possible route to support denser computing environments, though adoptio",
+          "body_source": "원문 본문 · www.indexbox.io",
+          "article_url": "https://www.indexbox.io/blog/vertiv-expands-800-vdc-power-portfolio-across-rack-compute-pod-and-data-hall/"
+        }
+      ]
+    },
+    "록히드마틴": {
+      "ticker": "LMT",
+      "market": "해외",
+      "candidates": 10,
+      "today_count": 3,
+      "stories": [
+        {
+          "title": "How Many Shares of Lockheed Martin or General Dynamics Pay $1,000 a Month in Dividends?",
+          "published_kst": "2026-11-29T03:56+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFNPZEFrTXZ5ZGFyNk50MHFkZnBxNkZCVThGckdWSHVkMnA4enlQcTEzLXdrcFFzN0NodloxX2FydVdFZ0VhY3pNRVJZMWl5TEx6N0ZZOHpFcmh6cmx1ZmJRZXA1LU9ZdnE2UU9IUWlRVF9kX0tadW9aVW1kcDRtUklCeUJPMnBZNE9pdDdXZUdoTXozMmJCaG0wbVgwdUlhSWNBdTY2MUxnd00yRWc0?oc=5",
+              "published_kst": "2026-11-29T03:56+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body": "Key Takeaways \n\n At today’s prices, $1,000 a month in dividends takes 834 shares of Lockheed Martin, about $505,300, or 1,887 shares of General Dynamics, about $685,700. \n\n Lockheed Martin’s 2.4% yield saves about $180,400 against General Dynamics’ 1.8%, and its dividend took 38% of free cash flow over the last twelve months. \n\n General Dynamics has the better-covered dividend, at 29% of free cash flow, and less debt. \n\n Lockheed Martin’s check looks like the better deal for a retiree, and its unsettled F-35 Lot 20 contract is the risk to watch. \n\n Lockheed Martin ( LMT ) and General Dynamics ( GD ) both raised their 2026 outlooks in October, and both are sitting on backlogs above $200 billion. That’s a good start for anyone who wants a dividend check they can count on.\n\n So let’s take a hypothetical retiree who wants $1,000 a month, or $12,000 a year, from just one of them.\n\n At today’s",
+          "body_source": "원문 본문 · www.tikr.com",
+          "article_url": "https://www.tikr.com/blog/how-many-shares-of-lockheed-martin-or-general-dynamics-pay-1000-a-month-in-dividends"
         }
       ]
     },
@@ -448,23 +452,23 @@
       "ticker": "MSFT",
       "market": "해외",
       "candidates": 30,
-      "today_count": 16,
+      "today_count": 8,
       "stories": [
         {
-          "title": "Microsoft's strong quarter and steady outlook m...",
-          "published_kst": "2026-11-28T02:44+09:00",
+          "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days (MSFT:NASDAQ)",
+          "published_kst": "2026-11-29T09:05+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Pluang",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3B2OTFDdGZkWDhjT25HZFZGZDEzZ1pZTG5OeDFnb0hDWFFod183YmEyZjVyTU81cFlqNTQ0V2pnWUd4MFIyQWhLa0RsM2tVUzhDc2tfYld4NndSWVFsaXJTM2tvRzdoUDczM1lWeXFoN012a3o0eXEzR3VhMXdVZWUtLTE0bzZTR3I1S3hQQUNtUUF6X1R4Qg?oc=5",
-              "published_kst": "2026-11-28T02:44+09:00"
+              "publisher": "Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDBxY2gyV1RHR284b2RYQnJvT2JkTWFqWktLQ3hYSWw4VjlsRElFUUlDLUZJdWEzNmZnVzRHbXpkeHk5V1hiUmFqckdwQWYySk1IZFBkNFR6VnlOMjdFVkxncDlpNVJNb1J0eUtKcnVjQW5nSGdxZWh3ZURBNDZXTVYya3ZiTkZ6VUJfaFV0cUMtYVJ2SEV2bi02NjBVUDZLTHktXw?oc=5",
+              "published_kst": "2026-11-29T09:05+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
+          "importance": 4.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -472,54 +476,52 @@
     "나이키 B": {
       "ticker": "NKE",
       "market": "해외",
-      "candidates": 10,
-      "today_count": 5,
+      "candidates": 22,
+      "today_count": 9,
       "stories": [
         {
-          "title": "Nike Vapor Lite 3 \"White/Volt\" FZ2155-125",
-          "published_kst": "2026-11-28T09:19+09:00",
+          "title": "Nike Soars 13% in a Week as Dick’s Sporting Goods’ Chairman Calls Its Jordan Reset “Really the Right Decision”",
+          "published_kst": "2026-11-29T08:47+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "SNKRDUNK",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VUnFGWjJpSzgwQzhQQ3JLelRUMXVfMV9WVWdENUpuQWJhQXRRZHFIVWJPNUhxdmdFMk1wUmxwM3YzbzE2bkRrMlhpQnRsU3JPLTRfeFZn?oc=5",
-              "published_kst": "2026-11-28T09:19+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "Download our app for the best experience.\nPurchase fee, tax & duty calculated at checkout.\nItems are shipped from the seller to SNKRDUNK for professional authentication before being sent to you. Delivery times vary depending on your location and the seller's shipping speed.\nOnce an order is placed, we're unable to accept cancellations or returns for personal reasons. Refunds are issued only when an item doesn't meet our authentication standards.\nWe ship only items that pass our strict authentication and inspection process. If any concerns arise within 7 days of delivery, we will review the item against our standards and issue a full refund if it falls short, provided it remains unused with the Authentication Badge/Sticker intact.\nSign up for free to view recent sales data",
-          "body_source": "원문 본문 · snkrdunk.com",
-          "article_url": "https://snkrdunk.com/en/sneakers/FZ2155-125"
-        }
-      ]
-    },
-    "노보노디스크 ADR": {
-      "ticker": "NVO",
-      "market": "해외",
-      "candidates": 23,
-      "today_count": 3,
-      "stories": [
-        {
-          "title": "Novo Nordisk stock: Wegovy pill launch set for Sweden",
-          "published_kst": "2026-11-28T01:50+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "ad-hoc-news.de",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbTVGeWpTNUNCXzlocFp4LUg5bTA0d3dtZ2hyd3Y1U2d2UTBaR0loOVl4VTY5aFV5ZmJTVDBxd1NsV3NkaFA3R2szWVF4Y0pSdGwtTUhVUDM4SWl0TEJnbEdCVFZpejhiV2xtUVVFNjBSeWNsVnZuNFVQOFFaV050WW1QN3dhNmxveUJSZFVtLXYzU01oT0huaFdoenV2RWt3X1I4X1NQdFhoY3kycFlPS1ZsODFjQQ?oc=5",
-              "published_kst": "2026-11-28T01:50+09:00"
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ0Y3dk9fTEFielB5Zl9ZaHJJMDNNY1ViRkVETHA4MjZRTEhvMTRrOEV2OEd3cXpQbk00ZVlKaFBraEc1MUwySlRLQS01c1lCRjIxZHRwbEd4a002akwzTC0ydHo1LTh6MXZvOWp1Ym5IVkNSRk5jd0REUEVEeVVkMEgzWmoxQkhPYWVyN2dJNEpmeFBHcWZLTkNhM2JXSUxGWkZZY0ZlaGpNZzFwTDVIRGM3RDRvVURvRmM1S01jeGVzMXVJQTg2SjV4aFMtVFNfc213OUdwaHdYOXl5?oc=5",
+              "published_kst": "2026-11-29T08:47+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "Novo Nordisk will launch its once-daily Wegovy weight-loss pill in Sweden on December 24, the Danish drugmaker said Friday, November 27. The announcement adds a new European market for the company's oral obesity treatment.\nMorningstar reported that the tablet had already launched in the United States and expanded into markets including the United Kingdom, Germany, Spain, France and Poland. Novo Nordisk has said it expects the tablet to reach more than 20 markets in 2027.\nThe Swedish launch gives patients another administration option in the obesity-treatment market. Jorgen Kronborg Jungersen, chief executive of Novo Nordisk Sweden, said the tablet could attract more people to treatment by offering an alternative to injections.\nPrices for the tablet will be comparable to current prices for injectable Wegovy, according to Novo Nordisk. Swedish pharmacies will set their own retail prices, s",
-          "body_source": "원문 본문 · www.ad-hoc-news.de",
-          "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-wegovy-pill-launch-set-for-sweden/70562751"
+          "body": "Key Takeaways \n\n Nike stock is up 13% in the past week, led by the day Dick’s Sporting Goods raised its 2026 outlook. \n\n Dick’s chairman Ed Stack called Nike’s Jordan reset the right decision, a sign its new product is selling. \n\n Nike’s own plan puts the earnings turn in fiscal 2029, and the stock trades just above analysts’ average target. \n\n Second-quarter results on Dec. 17 are the next test, and a 4.4% yield pays patient investors to wait. \n\n Nike ( NKE ) stock is up 13% in the past week. Its biggest gain came when Dick’s Sporting Goods ( DKS ) raised its 2026 outlook on Nov. 24.\n\n On the call, executive chairman Ed Stack backed Nike’s Jordan supply cuts: “The decision Nike’s made is, although a bit painful right now, is really the right decision for the Jordan brand, for Nike, and for Nike’s partners.”\n\n Dick’s gave Nike the outside proof it needed \n\n Nike makes up about 31% of wha",
+          "body_source": "원문 본문 · www.tikr.com",
+          "article_url": "https://www.tikr.com/blog/nike-soars-13-in-a-week-as-dicks-sporting-goods-chairman-calls-its-jordan-reset-really-the-right-decision?ref=tikrblog"
+        }
+      ]
+    },
+    "노보노디스크 ADR": {
+      "ticker": "NVO",
+      "market": "해외",
+      "candidates": 14,
+      "today_count": 6,
+      "stories": [
+        {
+          "title": "Novo Nordisk revises 2026 earnings outlook to n...",
+          "published_kst": "2026-11-29T07:24+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "Pluang",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzdzOHd6VHd0UXlhR2dGRDlrMG5qUlNybnFjVDYtVDdTcS0yRDJ6X2RIM1RhdEhfYVNQX1NUOFBXMnRxN1c3WXg1MGVEd1FjaFdtVXVPa2dSQ3NfZDllZHN6dDRJV0VYQkdkLUoxbVN0eEdKMkFuUWNrYk04UTRLVXFUZHZQaVFKa0JJNU4xYm5OZC1Cc3BJZFplcEQ?oc=5",
+              "published_kst": "2026-11-29T07:24+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 8.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     }
