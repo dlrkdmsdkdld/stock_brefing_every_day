@@ -1,17 +1,97 @@
 {
-  "generated_at": "2026-11-30T11:04:12+09:00",
+  "generated_at": "2026-12-05T11:59:39+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 5065,
-    "output_tokens": 2798
+    "input_tokens": 3768,
+    "output_tokens": 1809
   },
   "skipped": {
-    "본문없음": 2,
+    "본문없음": 8,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "sk하이닉스뉴욕공장철회설에확정된바없어": {
+      "title": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\"",
+      "holding": "SK하이닉스",
+      "stance": "약한 악재",
+      "summary": "SK하이닉스가 자회사 솔리다임의 450억달러 규모 뉴욕주 반도체 공장 건설 철회설에 대해 확정된 바 없다고 밝혔다. 외신은 대중국 반도체 장비 수출 통제 지연과 낸드플래시 시장 둔화 등이 배경으로 작용했다고 전했다.",
+      "impact": "투자 규모가 큰 공장 건설의 불확실성이 커지면서 중장기 낸드플래시 생산 능력 확장과 투자 심리에 부정적인 영향을 줄 수 있다.",
+      "caution": "회사가 공식적으로 확정된 바 없다고 부인했으나, 시장 환경 둔화에 대한 우려는 여전히 존재한다."
+    },
+    "삼성전자데이터센터냉각업체인수막바지협상역대최대빅딜": {
+      "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
+      "holding": "삼성전자",
+      "stance": "호재",
+      "summary": "삼성전자가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션스 인수를 위한 막바지 협상을 진행 중이다. 거래가 성사될 경우 2017년 하만 인수 규모를 뛰어넘는 삼성전자의 역대 최대 M&A가 될 전망이다.",
+      "impact": "급성장하는 데이터센터 냉각 및 AI 인프라 시장에서 사업 경쟁력을 크게 강화하는 계기가 될 수 있다.",
+      "caution": "아직 최종 결정이 내려지지 않아 협상이 결렬되거나 발표 시기가 변경될 가능성이 남아 있다."
+    },
+    "hd현대중공업수주목표초과전망연간달성률97넘어": {
+      "title": "HD현대중공업 수주 목표 초과 전망, 연간 달성률 97% 넘어",
+      "holding": "HD현대중공업",
+      "stance": "호재",
+      "summary": "대신증권은 HD현대중공업의 올해 10월 기준 신규 수주 연간 달성률이 97.4%를 기록했으며 상선과 엔진기계 부문 호조로 연간 목표를 초과 달성할 것으로 전망했다. 올해 매출액은 24조8120억원, 영업이익은 3조8720억원으로 추산됐다.",
+      "impact": "주력 사업 부문의 탄탄한 수주 실적과 선가 반등이 실적 성장을 견인하며 기업 가치 상승에 긍정적으로 작용한다.",
+      "caution": ""
+    },
+    "vistranysevststockfalls35followinganalystdowngrade": {
+      "title": "Vistra (NYSE:VST) Stock Falls 3.5% Following Analyst Downgrade",
+      "holding": "비스트라 에너지",
+      "stance": "약한 악재",
+      "summary": "비스트라 에너지는 BMO캐피털마켓이 목표주가를 196달러에서 190달러로 내린 여파로 주가가 3.5% 하락해 약 129달러를 기록했다. 텍사스 데이터센터의 전력 수요 성장 기회가 있으나 ERCOT의 일부 전력망 승인 보류로 불확실성이 존재한다.",
+      "impact": "단기적인 애널리스트 목표가 하향 조정과 전력망 승인 지연 우려가 투자 심리를 위축시켜 주가 하락 압력으로 작용했다.",
+      "caution": "전체 애널리스트 컨센서스는 'Moderate Buy'와 평균 목표가 200.10달러로 여전히 긍정적 시각이 우세하다."
+    },
+    "pricetosalesforwardofalmontyindustriesincbxalm": {
+      "title": "Price to sales forward of Almonty Industries Inc. – BX:ALM",
+      "holding": "알먼티",
+      "stance": "중립",
+      "summary": "알먼티 인더스트리즈(Almonty Industries Inc.) 관련 기사이나 본문에 광고 및 시장 데이터 제공사 안내 문구만 있고 구체적인 기사 내용이 없다.",
+      "impact": "본문 내용이 없어 주가나 기업 펀더멘털에 미치는 직접적인 영향이 없다.",
+      "caution": "사이트 안내문만 있고 기사 본문이 없어 중립으로 처리했다."
+    },
+    "alphabetsspacexstakeshrinksasteslamergertalksloom": {
+      "title": "Alphabet’s SpaceX stake shrinks as Tesla merger talks loom",
+      "holding": "알파벳 A",
+      "stance": "약한 악재",
+      "summary": "알파벳의 모회사 구글은 스페이스X 지분 가치 하락으로 지난 분기 87억달러의 미실현 손실을 기록했다. 여기에 스페이스X와 테슬라 간의 합병 논의 가능성이 더해지면서 불확실성이 커지고 있다.",
+      "impact": "대규모 비상장 지분에서 발생한 미실현 손실과 잠재적 합병 이슈가 단기적으로 투자 심리에 부담을 줄 수 있다.",
+      "caution": ""
+    },
+    "learnwhythebullcaseforciscostockcouldchangefollowingearningsestimateupgrades": {
+      "title": "Learn Why The Bull Case For Cisco Stock Could Change Following Earnings Estimate Upgrades",
+      "holding": "시스코 시스템즈",
+      "stance": "호재",
+      "summary": "시스코 시스템즈는 아마존웹서비스(AWS)와 협력하여 Splunk SecOps on AWS를 베타 출시하고 Quali Stack Automation 도입을 추진하는 등 AI 중심의 보안 및 네트워킹 포트폴리오를 강화하고 있다.",
+      "impact": "AI 기반 보안 및 인프라 자동화 솔루션 확장을 통해 대기업 대상 AI 생태계에서의 사업 경쟁력과 수익 창출 기회가 확대된다.",
+      "caution": ""
+    },
+    "vertivnysevrtstockpricetargetloweredatbmocapitalmarkets": {
+      "title": "Vertiv (NYSE:VRT) Stock Price Target Lowered at BMO Capital Markets",
+      "holding": "버티브 홀딩스",
+      "stance": "약한 악재",
+      "summary": "버티브 홀딩스는 BMO캐피털마켓이 목표주가를 331달러에서 279달러로 하향 조정한 후 주가가 6.7% 하락해 191.72달러를 기록했다. 다만 최근 발표된 분기 실적은 주당순이익(EPS) 2.21달러와 매출액 43억 1000만달러로 시장 예상을 상회했다.",
+      "impact": "견조한 실적에도 불구하고 애널리스트의 목표가 하향 조정 여파로 단기 주가 하락세가 나타났다.",
+      "caution": "회사의 실적 자체는 전년 동기 대비 61.2% 증가하는 등 견고하다."
+    },
+    "lockheedmartinamentumlandedmultibilliondollarcontractsthisweekbutonestockoutshonethemalookatthelatestdefensedeals": {
+      "title": "Lockheed Martin, Amentum Landed Multi-Billion-Dollar Contracts This Week, But One Stock Outshone Them – A Look At The Latest Defense Deals",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "록히드마틴의 자회사 시코르스키가 미국 해안경비대를 위해 25대의 헬리콥터를 제조하는 18억 달러 규모의 계약을 체결했다. 이번 주는 군용기 현대화와 우주 기술이 미국 국방 지출의 중심에 있었으며, 록히드마틴 등 방위산업체들이 수십억 달러 규모의 계약을 따냈다.",
+      "impact": "대규모 신규 계약 체결은 회사의 수주 잔고를 늘리고 안정적인 매출 성장에 직접적으로 기여하므로 보유 종목에 긍정적이다.",
+      "caution": "경쟁사인 아멘툼이나 에어로바이런먼트도 각각 대형 계약을 체결하여 상대적인 주가 상승률에는 차이가 있을 수 있다."
+    },
+    "microsoftstocksfall29asopenairevenuereportcloudsits27stake": {
+      "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+      "holding": "마이크로소프트",
+      "stance": "약한 악재",
+      "summary": "오픈에이아이의 4분기 내부 매출 목표 달성 실패 보도가 나온 후 마이크로소프트 주가가 금요일 정규 세션 오전 9시 40분 기준 2.9% 하락했다. 마이크로소프트는 오픈에이아이 지분 27%를 보유하고 있으며 거대 규모의 애저 클라우드 구매 계약을 맺고 있어 관련 실적 우려가 주가에 부정적인 영향을 미쳤다.",
+      "impact": "핵심 파트너사인 오픈에이아이의 매출 성장 둔화 우려는 마이크로소프트의 지분 가치 평가 및 향후 클라우드 서비스 매출 지속성에 대한 불확실성을 높여 주가 하락으로 이어졌다.",
+      "caution": "주가 하락폭은 일부 반도체주의 8폭 낙폭에 비해서는 완만한 수준이었으며 지분 가치와 클라우드 계약의 장기적 영향은 추가적인 모니터링이 필요하다."
+    },
     "코스피2대올라5000선회복sk하이닉스5대급등": {
       "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
       "holding": "SK하이닉스",
