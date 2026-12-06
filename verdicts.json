@@ -1,17 +1,121 @@
 {
-  "generated_at": "2026-12-05T11:59:39+09:00",
+  "generated_at": "2026-12-06T10:49:48+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 3768,
-    "output_tokens": 1809
+    "input_tokens": 4794,
+    "output_tokens": 2405
   },
   "skipped": {
-    "본문없음": 8,
+    "본문없음": 4,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "sk하이닉스일본조직도격상메모리개발부터현지밀착": {
+      "title": "SK하이닉스, 일본 조직도 격상…메모리 개발부터 현지 밀착",
+      "holding": "SK하이닉스",
+      "stance": "호재",
+      "summary": "SK하이닉스가 일본 조직을 부문장급으로 격상하고 고위 임원을 배치해 소재 선행연구와 산학협력을 확대한다. 미국 미주총괄 신설에 이어 해외 고객사 및 소재 업체와의 협력 체계를 강화하고 있다.",
+      "impact": "AI 메모리 맞춤형 제품 개발 경쟁이 치열해지는 가운데, 일본의 우수 소부장 업체들과의 협력이 강화되어 차세대 반도체 원가 절감 및 품질 경쟁력에 긍정적인 영향을 미친다.",
+      "caution": ""
+    },
+    "단독삼성전자로직개발팀장에박진표커스텀hbm승부수": {
+      "title": "[단독] 삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
+      "holding": "삼성전자",
+      "stance": "호재",
+      "summary": "삼성전자가 메모리사업부 솔루션개발실 산하에 차세대 메모리용 로직개발팀을 신설하고 박진표 부사장을 팀장으로 임명했다. 시스템반도체 설계 및 커스텀 SoC 개발 경험을 바탕으로 커스텀 HBM 및 zHBM 개발을 정조준한다.",
+      "impact": "AI 반도체 시장에서 고객 맞춤형 커스텀 HBM(cHBM)의 설계 주도권을 확보하고 제품 다변화를 이끌어냄으로써 메모리 기술 경쟁력을 크게 강화할 수 있다.",
+      "caution": ""
+    },
+    "삼성은자사주소각현대은배당조선3사주주환원방식다른": {
+      "title": "삼성重은 자사주 소각, 현대重은 배당… 조선 3사 주주 환원 방식 다른...",
+      "holding": "HD현대중공업",
+      "stance": "중립",
+      "summary": "국내 조선 3사 중 삼성중공업은 자사주 전량 소각을 결정했고, HD현대중공업은 결손금을 해소하며 배당을 확대하고 있다. HD현대중공업은 최근 배당 재개 및 확대로 주주 환원을 강화하고 있다.",
+      "impact": "보유 종목인 HD현대중공업이 결손금을 해소하고 배당을 확대하는 흐름은 주주 환원 측면에서 긍정적이나, 기사의 주된 내용은 조선 3사 간의 환원 방식 비교에 집중되어 있다.",
+      "caution": "경쟁사인 삼성중공업과 한화오션의 상황이 함께 다뤄졌으나 HD현대중공업의 배당 확대 기조를 재확인하는 내용이다."
+    },
+    "isconstellationbrandsstztradingatadiscounttoearnings": {
+      "title": "Is Constellation Brands (STZ) Trading At A Discount To Earnings?",
+      "holding": "컨스텔레이션 브랜즈",
+      "stance": "중립",
+      "summary": "컨스텔레이션 브랜즈(STZ)의 주가는 최근 3년간 32.6% 하락했으며, 최근 종가 기준 주당 147.31달러에서 현재 밸류에이션이 이익 창출력을 정당화할 수 있는지에 대한 논점이 조명되고 있다. 브랜드 음료 제조사로서 이익 품질과 가격 결정력이 중요한 평가 요소로 꼽힌다.",
+      "impact": "주가 하락에 따른 밸류에이션 매력과 이익 지속 가능성에 대한 분석이 제기되고 있으나, 구체적인 실적 호재나 악재가 확정된 것은 아니다.",
+      "caution": "단순 주가 흐름과 밸류에이션 의문을 다룬 분석 기사로 향후 실적 발표에 따라 방향성이 달라질 수 있다."
+    },
+    "firstsolarfslrstockralliesasaidatacenterpowerdemanddrawsfocus": {
+      "title": "First Solar (FSLR) Stock Rallies As AI Data Center Power Demand Draws Focus",
+      "holding": "퍼스트솔라",
+      "stance": "호재",
+      "summary": "퍼스트솔라(FSLR) 주가가 AI 데이터센터의 전력 수요 급증과 연동되며 S&P 500 상승 종목 중 강세를 보이고 있다. 대규모 AI 컴퓨팅 사이트는 상당한 수준의 새로운 태양광 및 그리드 용량을 필요로 하고 있다.",
+      "impact": "AI 데이터센터 구동을 위한 전력 인프라 수요가 태양광 발전 기업인 퍼스트솔라의 유틸리티 규모 태양광 프로젝트 수주 증가와 실적 성장에 직접적인 호재로 작용한다.",
+      "caution": ""
+    },
+    "howtariffscouldrepricevistrastockandotherusutilitynames": {
+      "title": "How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names",
+      "holding": "비스트라 에너지",
+      "stance": "약한 악재",
+      "summary": "수입산 태양광 소재에 대한 관세 부과로 미국 전력 부문의 프로젝트 비용이 상승하고 전통적 발전이나 하이브리드 함대를 보유한 유틸리티 기업들이 주목받고 있다. 비스트라 에너지를 포함한 미국 유틸리티 종목들이 정책 변화에 노출되어 있다.",
+      "impact": "태양광 소재 관세로 인한 비용 부담과 전력 부문 비용 구조 변화는 관련 유틸리티 기업들의 단기적인 비용 증가 압박이나 주가 변동성 확대 요인이 될 수 있다.",
+      "caution": "비스트라 에너지는 가스, 원자력 등 전통 및 하이브리드 발전 비중도 커서 태양광 관세의 직접적 타격 외에 반사이익 요소도 공존한다."
+    },
+    "credotradesat12xforwardearningsitslowestsinceatleast2022itsaveragesince2022is85x": {
+      "title": "Credo Trades at 12x Forward Earnings, Its Lowest Since at Least 2022. Its Average Since 2022 Is 85x",
+      "holding": "크레도 테크놀로지",
+      "stance": "약한 악재",
+      "summary": "크레도 테크놀로지(CRDO)는 2022년 이후 최저치인 12배의 선행 주가수익비율(PER)에 거래되고 있다. 매출의 절반을 차지하는 단일 고객사(xAI) 의존도와 낮은 매출총이익 가이드라인에 대한 우려가 주가 멀티플을 낮추고 있다.",
+      "impact": "향후 정상화된 주당순이익(EPS) 성장이 예상됨에도 불구하고, 주요 고객사 집중 리스크와 마진 가이드라인 하향 우려가 투자 심리를 위축시키는 요인으로 작용한다.",
+      "caution": "분석상 밸류에이션 매력이 역사적 평균 대비 매우 낮다는 평가도 함께 존재한다."
+    },
+    "uspremarketgooglemarvellbothfallover11lumentumrisesover6amazoninteltoreportearningsaftertheclose": {
+      "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close",
+      "holding": "알파벳 A",
+      "stance": "중립",
+      "summary": "알파벳(GOOGL)의 실적이 시장 예상치를 밑돌고 AI 투자 압박이 기술주 전반에 부담을 주면서 개장 전 거래에서 하락세를 기록했다. 시장은 미국 3분기 GDP 및 인플레이션 지표를 대기하고 있다.",
+      "impact": "알파벳 자체의 실적 부진과 AI 투자 비용 우려가 주가에 단기적인 하방 압력을 가하고 있으나, 거시경제 지표와 기술주 전반의 흐름에 연동되어 있다.",
+      "caution": "보유 종목인 알파벳 A가 언급되었으나 기사 내용은 미국 증시 전반의 프리마켓 동향과 매크로 이슈를 다룬 종합 기사이다."
+    },
+    "1000inciscowhenchatgptlaunchedisworth2202today": {
+      "title": "$1,000 in Cisco When ChatGPT Launched Is Worth $2,202 Today",
+      "holding": "시스코 시스템즈",
+      "stance": "중립",
+      "summary": "챗GPT 출시일인 2022년 11월 30일 시스코에 1,000달러를 투자했다면 금요일 종가 기준 약 2,202달러의 가치를 지녔을 것이라는 과거 수익률 분석 기사이다. 당시 주가 49.72달러에서 최근 종가 109.46달러까지 상승하여 초기 투자금의 2.2배가 되었다.",
+      "impact": "과거 수익률 단순 계산에 대한 정보 제공일 뿐 시스코의 현재 실적이나 향후 사업에 직접적인 영향을 주지 않는다.",
+      "caution": "단순 과거 주가 추이 비교 기사이며 미래 전망과 무관하다."
+    },
+    "vertivholdingsllcvrtstockforecasts": {
+      "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts",
+      "holding": "버티브 홀딩스",
+      "stance": "중립",
+      "summary": "야후 파이낸스가 제공하는 주가 시세, 최신 뉴스, 포트폴리오 관리 등 금융 서비스에 대한 안내 문구이다.",
+      "impact": "버티브 홀딩스의 실적이나 사업과 관련된 구체적인 내용이 전혀 포함되어 있지 않아 주가에 영향을 주지 않는다.",
+      "caution": "본문이 웹사이트 안내문이며 기사 내용이 없다."
+    },
+    "natoseasternflankemergesastrainingandsupporthubforlockheedmartinsf16ineurope": {
+      "title": "NATO's eastern flank emerges as training and support hub for Lockheed Martin's F-16 in Europe",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "록히드마틴이 제조하는 F-16 전투기와 관련하여 루마니아가 미국 외 지역에서 유일하게 고급 F-16 조종사 훈련 센터를 운영하게 되었다. 미 조종사 훈련 수요를 충족하고 유럽 내 지원 허브 역할을 맡으면서 록히드마틴의 방산 장비 및 서비스 수요 증대에 기여한다.",
+      "impact": "루마니아를 중심으로 F-16 훈련 허브가 구축되면서 록히드마틴의 방산 솔루션 및 관련 후속 계약에 대한 안정적인 수요가 유지되는 긍정적 요인으로 작용한다.",
+      "caution": ""
+    },
+    "microsoftsharesfallasopenairevenuestalls": {
+      "title": "Microsoft Shares Fall as OpenAI Revenue Stalls",
+      "holding": "마이크로소프트",
+      "stance": "악재",
+      "summary": "월스트리트저널 보도에 따라 오픈AI의 연환산 매출이 500억 달러 부근에서 정체되었다는 소식이 전해지면서 2026년 12월 5일 마이크로소프트 주가가 2~4% 하락했다. 마이크로소프트는 오픈AI의 지분 24~27%를 보유하고 있어 오픈AI의 매출 부진이 마이크로소프트의 투자 가치와 AI 사업 속도에 직접적인 타격을 준다.",
+      "impact": "오픈AI의 성장 둔화와 마이크로소프트의 시가총액 감소(약 320억 달러 손실)로 인해 AI 투자 성과에 대한 우려가 커지며 주가 하락으로 이어졌다.",
+      "caution": ""
+    },
+    "nikeisdown14inamonthafterwarningofachallengingyearfinanciallytimetosellorloadup": {
+      "title": "Nike Is Down 14% in a Month After Warning of a “Challenging Year Financially.” Time to Sell, or Load Up?",
+      "holding": "나이키 B",
+      "stance": "악재",
+      "summary": "나이키는 2028 회계연도 실적 악화 경고와 함께 최근 한 달간 주가가 14% 하락했다. 11월 17일 투자자의 날 이후 배당금 동결, 무디스의 신용등급 강하, 베트남산 제품에 대한 최대 35% 관세 부과 우려 등의 악재가 겹쳤다.",
+      "impact": "재무적 어려움과 규제 리스크로 인해 수익성에 타격이 예상되며, 투자 심리 악화로 주가 하락 압력이 지속되고 있다.",
+      "caution": "12월 17일 발표될 실적 리포트에서 리셋 계획의 효과를 확인할 필요가 있다."
+    },
     "sk하이닉스뉴욕공장철회설에확정된바없어": {
       "title": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\"",
       "holding": "SK하이닉스",
@@ -5619,14 +5723,6 @@
       "summary": "시스코가 지원하는 칩렛 인터커넥트 스타트업 엘리얀(Eliyan)이 인수합병(M&A)설에 휩싸였으며, 과거 ARM 등이 인수를 검토했으나 현재 구체적인 입찰이나 확정된 바는 없다.",
       "impact": "보유 종목인 시스코가 직접 인수되거나 피인수되는 당사자가 아니라, 시스코가 지원했던 스타트업 관련 루머여서 직접적인 재무적 영향은 제한적이다.",
       "caution": "시스코가 투자한 기업의 동향일 뿐 시스코 본사의 실적이나 주가에 미치는 영향은 간접적이다."
-    },
-    "vertivholdingsllcvrtstockforecasts": {
-      "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts",
-      "holding": "버티브 홀딩스",
-      "stance": "중립",
-      "summary": "야후 파이낸스에서 버티브 홀딩스(VRT) 종목의 주가 전망 및 관련 금융 정보를 제공한다는 내용의 안내문이다.",
-      "impact": "실제 기사 내용이나 새로운 기업 실적, 사건이 포함되어 있지 않아 보유 종목 주가에 미치는 영향이 없다.",
-      "caution": "웹사이트 안내 및 광고성 페이지이므로 분석할 구체적 내용이 없다."
     },
     "veteranbankcutsintelstockpricetargetaheadofearnings": {
       "title": "Veteran Bank Cuts Intel Stock Price Target Ahead of Earnings",
