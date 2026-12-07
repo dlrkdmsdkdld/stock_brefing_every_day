@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-06T10:48:40+09:00",
-  "today_kst": "2026-12-06",
+  "fetched_at": "2026-12-07T10:57:56+09:00",
+  "today_kst": "2026-12-07",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
     "국내": [
@@ -16,7 +16,7 @@
     "종목": 18,
     "기사": 17,
     "교차확인": 3,
-    "본문확보": 13,
+    "본문확보": 11,
     "하단이탈": 0
   },
   "errors": [
@@ -27,8 +27,8 @@
     "비스트라 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "이오스 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "알먼티/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "크레도 테크놀로지/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "알파벳 A/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "크레도 테크놀로지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
+    "알파벳 A/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "시스코 시스템즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "버티브 홀딩스/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "록히드마틴/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
@@ -41,29 +41,29 @@
       "ticker": "000660",
       "market": "국내",
       "candidates": 90,
-      "today_count": 39,
+      "today_count": 85,
       "stories": [
         {
-          "title": "SK하이닉스, 일본 조직도 격상…메모리 개발부터 현지 밀착",
-          "published_kst": "2026-12-06T06:11+09:00",
+          "title": "모두가 반도체 낙관할 때 SK하이닉스 ‘목표주가↓’…“나는 나를 믿...",
+          "published_kst": "2026-12-07T08:31+09:00",
           "relevance": "direct",
           "sources": {
             "네이버 금융": {
-              "publisher": "연합뉴스",
-              "url": "https://n.news.naver.com/mnews/article/001/0016482322",
-              "published_kst": "2026-12-06T06:11+09:00"
+              "publisher": "이코노미스트",
+              "url": "https://n.news.naver.com/mnews/article/243/0000106781",
+              "published_kst": "2026-12-07T08:31+09:00"
             },
             "구글 뉴스 RSS": {
-              "publisher": "연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GYXpuQ1BUNGF4M0l5Y2VXVEh0bWJMNzZnbDNUZmZwTVhaa3JZTTRQTkxfYVVZbzRFRkpoMm5QYm9xTms2T3J4T1RNUFA3ZUItNVBHSVpnQWVaZ0tkOXpld9IBYEFVX3lxTE1GYXpuQ1BUNGF4M0l5Y2VXVEh0bWJMNzZnbDNUZmZwTVhaa3JZTTRQTkxfYVVZbzRFRkpoMm5QYm9xTms2T3J4T1RNUFA3ZUItNVBHSVpnQWVaZ0tkOXpldw?oc=5",
-              "published_kst": "2026-12-06T06:11+09:00"
+              "publisher": "이코노미스트",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbWI4Vl9zcVlhSkN5dXVPYTAwYzdIRmxvZHZvb3N3VjlhMThjMk0yTnlTMS1GS09JdzFBOVlXU0Y0MTBjdEowTTR2ZEtNX1VHRHF1WWlna3VjWnlPYUZtcUVR?oc=5",
+              "published_kst": "2026-12-07T08:37+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
-          "importance": 9.5,
-          "body": "일본에 부문장급 임원 배치…소재 선행연구·산학협력 확대 \n\n SK하이닉스\n(이천=연합뉴스) 홍기원 기자 = 사진은 28일 경기도 이천시 SK하이닉스 본사 모습. 2026.10.28 xanadu@yna.co.kr \n\n(서울=연합뉴스) 박초롱 기자 = SK하이닉스가 미국에 이어 일본 조직의 위상을 높이고 대만 내 연구개발(R&D) 기능도 강화한다.\n\n 인공지능(AI) 메모리 시장이 고객 맞춤형 제품 중심으로 진화하는 가운데 차세대 제품 개발 초기 단계부터 해외 고객사(미국), 소재 업체(일본), 파운드리(대만)와 협력할 수 있는 체계를 갖추려는 것이다.\n\n 6일 반도체 업계에 따르면 SK하이닉스는 전날 단행한 조직 개편에 따라 일본 조직을 격상해 부문장급 임원을 배치하기로 했다.\n\n 부문장은 SK하이닉스의 부사장급 임원 중에서도 고위 직책에 해당한다.\n\n SK하이닉스는 지난 10월 말 사장단 인사에서 미주총괄을 신설하고 고대역폭 메모리(HBM) 개발을 이끌어온 안현 사장을 배치한 데 이어 일본 조직에도 힘을 실었다.\n\n 일본에서는 세계적 경쟁력을 갖춘 현지 반도체 소재 업체들과의 선행 기술 협력을 확대하는 데 주력할 것으로 보인다.\n\n SK하이닉스는 그간 일본 도쿄와 오사카에 영업 거점을, 도쿄에 연구개발센터를 두고 있었다.\n\n 개회사 하는 최태원 SK그룹 회장 \n(서울=연합뉴스) 최태원 SK그룹 회장이 31일 일본 센다이 웨스틴호텔에서 열린 '제15회 한일상공회의소 회장단 회의'에서 개회사를 하고 있다. 2026.8.31 [대한상공회의소 제공. 재판매 및 DB 금지] photo@yna.co.kr \n\n 최태원 SK그룹 회장은 그간 일본 반도체 소재·장비 업체들과의 협력 필요성을 강조해왔으며 지난 10월 언론 인터뷰에선 한국 반도체의 영향력을 키우기 위한 돌파구로 일본 소부장(소재·부품·장",
+          "importance": 11.5,
+          "body": "특별상 - 이민희 BNK투자증권 애널리스트 \n6월 작성한 SK하이닉스 리포트…이코노미스트 기자들 ‘올해의 리포트’로 선정 \n\n 이민희 BNK투자증권 애널리스트. [사진 BNK투자증권] \n[이코노미스트 이병희 기자] 이민희 BNK투자증권 애널리스트는 시장의 쏠림 현상 속에서도 냉철한 시각을 유지하는 분석가로 꼽힌다. 지난 6월 그가 쓴 SK하이닉스 보고서 ‘모멘텀 둔화 중, 더 좋은 투자 기회를 기다리자’는 ‘2026 AI 애널리스트 어워즈’에서 마련한 ‘[이코노미스트] 기자들이 뽑은 올해의 리포트’로 선정됐다.\n\nSK하이닉스의 주가가 200만원을 웃돌고 많은 연구원들이 목표주가를 300만원 이상으로 전망할 때 그는 투자의견은 ‘중립’을 제시하며 목표주가를 180만원으로 낮춰 잡았다. 이후 SK하이닉스의 주가는 180만원 아래로 떨어졌다.\n\n시장의 낙관론 속에 다른 목소리를 내는 것이 부담스럽지 않았느냐는 물음에 이 연구원은 “나는 나를 믿는다”고 했다.\n\n그는 현재 메모리 반도체 시장의 가파른 주가 하락이 실적 대비 과도해 보일 수 있지만 이면의 구조적 리스크를 직시해야 한다고 진단했다. 가장 큰 우려는 과잉 투자에 따른 ‘경착륙’ 가능성이다. 전 세계 메모리 기업은 물론 대만의 중소 후발 업체들까지 80%대의 높은 영업이익률을 기록하며 공격적인 증설에 나선 탓이다.\n\n이 연구원은 “제품 가격이 50% 급락해도 20~30%의 영업이익률이 유지되는 구조인 만큼 기업들이 쉽게 감산이나 구조조정에 나서기 어렵다”며 “내년 상반기 이후 실적이 꺾이기 시작하면 후유증이 상당히 클 것”이라고 내다봤다.\n\n장기공급계약(LTA)을 통한 실적 방어 논리에 대해서도 선을 그었다. 전체 물량의 50~70% 수준인 LTA 외에 나머지는 시장 수급에 따라 가격이 결정된다는 설명이다. 그는 수급이 역전돼 시장",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -72,29 +72,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 58,
+      "today_count": 85,
       "stories": [
         {
-          "title": "[단독] 삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
-          "published_kst": "2026-12-06T10:39+09:00",
+          "title": "[삼성전자 소각의 셈법]㊤ 소각할수록 커지는 오너 측 지분…보험사는 '1주 차이' 줄타기",
+          "published_kst": "2026-12-07T09:38+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "매일경제",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZmZxUXlpMnNYYS1wUE5wV1hQWTZQNDNfM3pjY1RPeW9ZbFFabW1KU3lnQ0xTSkxHcDVYbkVNYkd4N2J1YjdpOTIwTWZjZDI5ZEdIMVBR?oc=5",
-              "published_kst": "2026-12-06T10:39+09:00"
+              "publisher": "블로터",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SeHJ1Q1JTWW5VWnZyRWZaZjJrV1ZnNFcwcmpaTm43UXJFSFp0djlTS1N5SnRoY2I0YWYyUWs1dWJ4dl9MX1pvNmlsd2FhYWtHSjltT242cTBRd3l3WHYzb1h0Snh1bG940gFsQVVfeXFMT1ZFZXRvNkxoUjNrVFZ3T1h6bkFTeF9qOTE1WEplU3RxaG5YYXNVNFI2MjQzVFRWVTZvbzAyUVIwemlJb09BSDVBM3hIOVg1RUxEY2ZCei1HTzUtSzBwV0l0VE56bXJNelBiVjB1?oc=5",
+              "published_kst": "2026-12-07T09:38+09:00"
             },
             "네이버 금융": {
-              "publisher": "매일경제",
-              "url": "https://n.news.naver.com/mnews/article/009/0005773832",
-              "published_kst": "2026-12-06T10:40+09:00"
+              "publisher": "블로터",
+              "url": "https://n.news.naver.com/mnews/article/293/0000094363",
+              "published_kst": "2026-12-07T09:39+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
-          "importance": 9.5,
-          "body": "[매경 반도체 PLUS]\n\n시스템LSI·파운드리 거친 \n‘SoC 설계 전문가’ 박진표\n\n메모리 ‘베이스 다이’ 고도화\n차세대 zHBM 개발 정조준 나서\n‘핫칩스 발표’ 한상욱 상무 합류\n\n 박진표 삼성전자 로직개발팀장(부사장) 삼성전자 메모리사업부 로직개발팀 팀장으로 박진표 부사장이 임명됐다. 테크 기업들의 맞춤형 고대역폭메모리(HBM) 수요에 대응하기 위해 시스템반도체 설계 역량을 갖춘 인사를 임명한 것으로 풀이된다.\n\n4일 반도체업계에 따르면 이번에 삼성전자 DS부문 메모리사업부 솔루션개발실 아래에 신설된 차세대 메모리용 ‘로직개발팀’ 팀장에 박진표 부사장이 임명됐다.\n\n박진표 부사장은 지난달 24일 정기 임원인사를 통해 DRAM설계2그룹 부사장으로 승진했다. 삼성전자는 당시 보도자료를 통해 박 부사장이 “로직 회로설계 전문가로 SoC(System on Chip) 설계 및 커스텀 제품 개발 경험을 바탕으로 차세대 커스텀 HBM 개발을 이끌며 HBM 제품 다변화 및 경쟁력 확보에 기여했다”고 밝힌 바 있다.\n\n박 부사장은 1997년 서울대 전자공학과 대학원을 졸업하고 2003년 서울대 전기컴퓨터공학 박사로 졸업했다. 삼성전자 DS부문 파운드리 사업부 디자인 플랫폼 개발실, 시스템 LSI사업부 커스텀 SoC개발실 근무에 이어 2023년 미주총괄(DSA) 상무, 2025년 메모리사업부 DRAM개발실 상무직을 수행했다.\n\n이번 조직 개편에서 로직개발팀이 신설된 것은 엔비디아와 TSMC 주도의 반도체 생태계 속에서 고객들의 HBM설계 고도화 요청이 늘고 있기 때문으로 풀이된다. 고객맞춤 커스텀 HBM(cHBM)과 차세대 수직적층 zHBM 등 로직 설계 과정에 메모리 쪽으로 SoC개념을 통합해 설계주도권을 확보해 보겠다는 것이다. SoC(System on Chip)는 여러 반도체 기능을 하나",
+          "importance": 11.5,
+          "body": "삼성전자 서초사옥 전경 /사진 제공=삼성전자 \n삼성생명과 삼성화재가 삼성전자 주식 700만주를 넘게 팔고도 연초 지분율을 유지했다. 4월 소각된 삼성전자 보통주의 10분의 1을 미리 처분한 결과다.\n\n삼성전자가 자사주를 없애면 전체 발행주식 수가 줄어든다. 두 보험사는 이에 맞춰 합산 지분을 10% 바로 아래로 조정했다. 보유량이 그대로였던 삼성물산과 이재용 삼성전자 회장의 비중은 커졌다. 같은 공식은 삼성전자가 내년 1월 말 이사회에서 정할 추가 소각에도 적용된다. 국내외 운용사들의 요구대로 우선주 매입 비중이 커지면 두 보험사가 내놓을 주식은 그만큼 줄어든다.\n\n 한 주만 더 보유해도 10% 넘어\n금융감독원 전자공시시스템에 따르면 두 보험사는 3월 블록딜(시간외대량매매)로 삼성전자 주식을 팔았다. 삼성생명이 624만4658주, 삼성화재가 109만1273주를 내놨다. 합산 매각 대금은 1조4304억원이었다. 거래 목적은 금융산업의 구조개선에 관한 법률 위반 위험을 미리 해소하는 것이었다.\n\n금산법 제24조에 따라 같은 그룹 금융회사들의 지분은 합쳐서 계산한다. 두 회사가 갖고 있는 삼성전자 보통주를 합쳐 10% 이상 보유하려면 금융위원회 승인을 받아야 한다.\n\n발행된 보통주가 100주라면 10%에 해당하는 수량은 10주다. 발행량이 90주로 줄면 기준도 9주로 내려간다. 삼성전자의 소각에 앞서 보험사들이 일부를 팔아 둔 이유다.\n\n삼성전자는 4월2일 보통주 7335만9314주를 소각해 발행 보통주를 58억4627만8608주로 줄였다. 소각 직후 삼성생명 일반계정과 삼성화재의 보유분을 합하면 5억8462만7860주다. 여기에 한 주만 더해도 합산 비율이 10%를 넘어선다.\n\n지난해 2월에도 두 보험사는 소각에 앞서 약 500만주를 처분했다. 삼성전자가 뒤이어 소각한 보통주의 9.96%",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -102,30 +102,30 @@
     "HD현대중공업": {
       "ticker": "329180",
       "market": "국내",
-      "candidates": 88,
-      "today_count": 10,
+      "candidates": 90,
+      "today_count": 17,
       "stories": [
         {
-          "title": "삼성重은 자사주 소각, 현대重은 배당… 조선 3사 주주 환원 방식 다른...",
-          "published_kst": "2026-12-06T06:01+09:00",
-          "relevance": "tagged",
+          "title": "\"HD현대마린솔루션, 조선업 둔화해도 성장할 것\" 삼성證",
+          "published_kst": "2026-12-07T10:35+09:00",
+          "relevance": "direct",
           "sources": {
-            "네이버 금융": {
-              "publisher": "조선비즈",
-              "url": "https://n.news.naver.com/mnews/article/366/0001209635",
-              "published_kst": "2026-12-06T06:01+09:00"
-            },
             "구글 뉴스 RSS": {
-              "publisher": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUJkWS0weHJrWU4xd2NmaXhsb0NCRkhzWWl0eUltUnFORlQteV8xTl9FRU1TVUdYVG9Xck12YUFoSHZacmZqWmxlX2pLWXgwak5DMk9kcE81TWNsZDZnWld0N2RyaGhGQ0g3QXF1VDFDck9lVElkSUp2VFExeDZtdFN4YkHSAZgBQVVfeXFMTU1GVlQ1dGR4UHNIVXB4X0ZDMXpKNkJYWFdoNnVTOGVJU2NSa1E5T0hNZmxHckJMZWpJemQ0a05hNjNUR1g4aXo4ZlhfdGlZOTc4d2V1ak1wMkNVcFBjTV9GWm5oZ3NWdXNrdmJUczZQWG5mNDlsRTRzMW8wZUppUmk2bktsNDc5TVlqLThtSldhbEk1SnYwZHY?oc=5",
-              "published_kst": "2026-12-06T06:10+09:00"
+              "publisher": "파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmMERxc0tGYTJDYzA2ZnBVOTZPWDZVYnhGWXJRRk94RHZhekg0QnJMTG5XWUdHNERFV2NoR1JhM2xqZ3V1R0Y4ODBjOVdNWm9uenB4TnptalJidw?oc=5",
+              "published_kst": "2026-12-07T10:35+09:00"
+            },
+            "네이버 금융": {
+              "publisher": "파이낸셜뉴스",
+              "url": "https://n.news.naver.com/mnews/article/014/0005615204",
+              "published_kst": "2026-12-07T10:36+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 9.5,
-          "body": "삼성重, 결손금 남아… 배당가능이익 확보 못 해\n현대重은 결손금 해소하고 배당 재개\n한화오션도 결손금 해소… 주주 환원은 검토 중\n\n 삼성중공업 거제조선소 전경. /삼성중공업 제공 \n 국내 조선 3사의 주주 환원이 제각각인 흐름을 보이고 있다. 삼성중공업은 과거 조선업 불황기에 쌓은 결손금 탓에 배당에 나서지 못한 대신 보유한 자사주를 전량 소각하기로 했다. 반면 결손금을 해소한 HD현대중공업은 최근 배당을 확대 중이다. 한화오션은 결손금을 해소했지만, 아직 배당을 재개하지 않고 있다.\n\n6일 조선업계에 따르면 삼성중공업은 지난달 30일 이사회를 개최하고 보유 중인 자기주식 2596만4429주를 전부 소각하기로 결정했다. 이는 발행 주식 총수(8억8000만주)의 3% 수준이다. 장부가 기준으로는 9703억원 규모다. 소각 예정일은 오는 14일이다.\n\n삼성중공업 관계자는 “조선업황이 개선돼 재무 안정성이 높아져 우선적으로 주주 가치 제고를 위해 자사주 전량 소각을 결정했다”고 밝혔다.\n\n삼성중공업은 최근 조선업황이 개선되며 양호한 실적을 기록하고 있다. 2023년 9년 만에 영업이익을 냈고, 2024년과 지난해 영업이익은 각각 5027억원, 8622억원으로 늘었다. 올해 3분기까지 영업이익은 작년 1년간보다 많은 9365억원이다.\n\n그러나 결손금이 남아 있어 배당은 여전히 불가능한 상황이다. 2015년부터 2022년까지 조선업 장기 불황 기간 쌓인 삼성중공업의 결손금은 2024년 2조2866억원에서 올해 9월 말 9517억원으로 줄어든 상태다.\n\n결손금은 과거 발생한 손실이 누적돼 이익잉여금이 마이너스(-) 상태가 된 금액이다. 기업이 이익을 내면 누적 결손금을 해소할 수 있다. 결손금이 남아 있으면 상법이 정한 배당가능이익을 확보하기 어렵다.\n\n삼성중공업 관계자는 “배당가능이익이 확보",
+          "body": "[파이낸셜뉴스]선박 유지·보수 사업을 영위하는 HD현대마린솔루션이 조선업황이 둔화하더라도 성장세가 이어질 것이라는 전망이 나왔다. 운항 중인 선박이 영업 대상인 데다, 선박엔진이 인공지능(AI) 데이터센터 확대에 따라 수요가 늘고 있어서다. \n\n7일 삼성증권에 따르면 내년부터 신조선 발주량이 줄어들 것으로 예상되면서 업황 악화 우려가 나오지만, HD현대마린솔루션에 미치는 영향은 제한적이다. 오히려 성장세가 커질 것이라는 관측이다. \n\nHD현대마린솔루션은 선박 유지·보수가 주력이라 신조선 시장의 흐름이 곧장 사업적인 파장을 일으키지 않는다. 오히려 운항 선박들의 선령이 늘수록 유지·보수 수요가 늘기 때문에 수익원이 확대되는 구조다. \n\n선박 외 시장도 커지고 있다. 선박엔진이 데이터센터 발전원으로 각광받아서다. 같은 HD현대 그룹사인 HD현대중공업과 HD건설기계도 엔진 매출이 크게 늘고 있다. 데이터센터 육상발전용 선박엔진이 늘어나면, 그만큼 HD현대마린솔루션의 선박 외 영업 대상이 확대되는 셈이다. \n\nHD현대마린솔루션은 데이터센터 육상발전용 선박엔진 유지·보수 수요 증가에 대비해 몸집도 불려놓은 상태다. 선박·육상 발전소 탑재 2행정·4행정 엔진 MRO(유지·보수·정비) 분야를 선도해온 글로벌 기업인 골텐스를 인수했다. 전 세계 28개 수리거점과 31개 법인, 1300여명의 숙련인력을 보유하고 2300여개 고객사와 5500여척 선박 서비스를 맡고 있다. \n\n한영수 삼성증권 센터장은 \"우수한 엔지니어링 능력과 브랜드 인지도 대비 기존 선박 사후관리 시장에서의 점유율 확보 속도가 더뎠던 것은 서비스 제공 인력과 물리적 해외거점이 부족했기 때문\"이라며 \"골텐스 인수는 기존 약점을 보완할 계기가 될 것\"이라고 내다봤다. \n\nHD현대마린솔루션의 성장세는 벌써부터 가파르다. 올해 3·4분기 누",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -133,155 +133,159 @@
     "델": {
       "ticker": "DELL",
       "market": "해외",
-      "candidates": 10,
-      "today_count": 1,
+      "candidates": 9,
+      "today_count": 6,
       "stories": [
         {
-          "title": "Wrapped Sherwin-Williams Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
-          "published_kst": "2026-12-06T04:50+09:00",
-          "relevance": "tagged",
+          "title": "Dell Technologies (DELL) Built Colossus In 122 Days And Put AI Hardware In Focus",
+          "published_kst": "2026-12-07T08:14+09:00",
+          "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "CryptoRank",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlladkdQUXZGbHdxUkE3VHQyLUNPNnJxcUdQdG1YZEtya01LbU9UMHhBTm52Sjc2SnlzUl9OelpjVjNESUN4aTBjZ3ZoaGJyVDJrYUdrdHVNZXVWa21VZGdXV2R2UjZaYmxFN0Z0NXdWdmliVzJUOG5uck9UYzBNYg?oc=5",
-              "published_kst": "2026-12-06T04:50+09:00"
+              "publisher": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzR1Z3hGR1dESXVUYm95LWpoazBFRFpzQ1Rybm9Qa0g0ay00WmFHaVd0SmJjaWo2eHk3WlJDSHRUSXlpTTd4Szltc1BYR1NKN2g4ejVTX2hqUVVwOTVnR09tSGZUREJldmNhRWZMb01CSWFUM25mVS1mSWFIRV92cDNiRDNLVE9BcFJpTzBHMDJGNGsxSEZhWmg1bDJOT3h3U1hV?oc=5",
+              "published_kst": "2026-12-07T08:14+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 0.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "importance": 4.0,
+          "body": "Dell Technologies (DELL) Built Colossus In 122 Days And Put AI Hardware In Focus \n\n Al Bentley \n Sun, December 6, 2026 at 3:14 PM PST 3 min read \n\n DELL -9.30% \n\n Dell Technologies (NYSE:DELL) built and tested the Colossus AI supercomputer for Elon Musk's xAI in 122 days. \n The Colossus system positions Dell as a key supplier for xAI's high-end generative AI infrastructure needs. \n The project underscores Dell's push into large AI compute builds that go beyond its traditional enterprise hardware work. \n The rapid Colossus build for xAI is important, but investors should weigh it alongside other signals around Dell. Ask Charlie what the 3 warning signs mean for Dell's Colossus AI role . \n For readers looking beyond this single project toward more ideas tied to AI buildout, the next step is 53 AI infrastructure stocks . \n\n Dell Technologies runs a global hardware and services operation tha",
+          "body_source": "원문 본문 · finance.yahoo.com",
+          "article_url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-built-colossus-231457326.html"
         }
       ]
     },
     "컨스텔레이션 브랜즈": {
       "ticker": "STZ",
       "market": "해외",
-      "candidates": 6,
-      "today_count": 3,
-      "stories": [
-        {
-          "title": "Is Constellation Brands (STZ) Trading At A Discount To Earnings?",
-          "published_kst": "2026-12-06T09:20+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZWZkSEJVZXFtRG5tRDAtVnpxSWlrb0pSVWkwUVF4VU1ZN0VRc1RWTkJWR3o0ZERybnhKb1k1SG5mTDRkQ1ozVVRtTjVub3JwOV84SFVtQ1ZOa3ZrUXc4WHhKeVoxcFdJMHIxYnRScUhVdVkyd3k2Q0oyNFZFd21EQWxZRkN6bGUyX3RMNDZJdjZGMWRhSEM3ZGllNklteTZhX09LMnM4VGc4Um9EZkdtR1VmcTExZHZ0TkxKSmhaWkxVOUV3WEJCWkZ1VG84cHIxRGNGWmc0UUJ1aGRWS0VDOEYzb9IB6AFBVV95cUxNU3lJUHpRU1JwdmVlMXcwMS1IWkJxOWxGUzB4b3hKWmN1Vi16LVVDOHBuNi1KVktwdFE0Z1N4ZjlmN19JbkVtMDNjUjFKODFlT3pUS2F6ZDBxUzNCZENqVEIyd0ZFVkNXOFJ2ZGRnRTJTejh6ajNtUjBqZVU1bFBaVHJFdk51UEpZSHAtWDBhSE43Mm9RTTc1MDN6OWZxOEdfcjNHbkFQVGVFR2lRNkItZkpQV0R5M0dybV9zeTN2NU43eE1JYmVSdktiT2FsNkw3TEtXN0dLblB2VDA2SWpQWHR1Y05MTUlJ?oc=5",
-              "published_kst": "2026-12-06T09:20+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body": "United States / Beverage / NYSE:STZ Is Constellation Brands (STZ) Trading At A Discount To Earnings? \n BA\n\n Bailey Pemberton \n December 6, 2026, 00:20 UTC \n\n Share \n\n Constellation Brands has seen a mixed share price story in recent years, which puts a spotlight on whether the current valuation still lines up with what its earnings can support. With the stock trading around US$147.31 at the last close, the question is how that price compares with the profit the business is generating.\n Over the past 3 years the share price has fallen 32.6%, which puts more pressure on the case that today’s valuation rests on a solid earnings base. The group’s profile as a branded beverages producer means earnings quality, pricing power and cash conversion may carry extra weight for how durable any valuation built on its profit stream can be. The analysts covering Constellation Brands have run their own n",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/food-beverage-tobacco/nyse-stz/constellation-brands/news/is-constellation-brands-stz-trading-at-a-discount-to-earning"
-        }
-      ]
-    },
-    "퍼스트솔라": {
-      "ticker": "FSLR",
-      "market": "해외",
-      "candidates": 9,
+      "candidates": 5,
       "today_count": 4,
       "stories": [
         {
-          "title": "First Solar (FSLR) Stock Rallies As AI Data Center Power Demand Draws Focus",
-          "published_kst": "2026-12-06T02:10+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdUMyWDJwLVhGYVk1NW5KeUJBMlVkQXJxeDBWV016M014R1BLVlpNR2MzVWktRkljVEZFWHZCTDZNVmM0ckZRbER5T2Fsa080R2ZvZ095a2d2WjNWNW1UNjJnY2dRNG9Uek5FT1paTkFiRG1JZ3ZMam5Rdll3ZkF4Q0IyNTk3dTdzWGJwWXJ2SGRqSUU4RExMa3RUSFRtSGI3TGtEbzU2djdtRTVCbm54bklmSy1uVC1KdHJsckpjanQ0c2cwMTJrWFZEWlpVRThieFHSAdcBQVVfeXFMTkd0OE1zTTFmZ0lOendlOG5LRV9EVXNHVVcteGtDZjlTc0NYY0Q5U3JqZFBSM3U2QURhdVpQcS1XeV9YOW9aZi0teUFER215VF9pU3hyRHpOcHBfUFhLc21fRlZBTU1lMkphdjF1V3AzOG12ZVZrMUtSQnVydnZwdGZOSFFjX0pOeElLU0t4N0tkTVNUV0J0djBuMEJoUXRPYlQ5bWdFcXpQOWhnQmVRX3FhT1VqRFFTSTNkX0UteERBN215TFdDaVc3MHI0VmJldnFGMnhxeFU?oc=5",
-              "published_kst": "2026-12-06T02:10+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "United States / Semiconductors / NasdaqGS:FSLR First Solar (FSLR) Stock Rallies As AI Data Center Power Demand Draws Focus \n SA\n\n Sasha Jovanovic \n December 5, 2026, 17:10 UTC \n\n Share \n\n First Solar (NasdaqGS:FSLR) is among the stronger S&P 500 gainers as traders link the stock to AI data center power demand. Investors are focusing on electricity needs from large AI computing sites, which require significant new solar and grid capacity. The AI related power demand story now sits alongside existing themes around utility-scale solar buildout and US energy infrastructure spending. This fresh focus on AI driven data center electricity demand for First Solar is worth weighing against the rest of our analysis. Check out 4 other big wins that First Solar investors should know about. For readers exploring more ways to play the AI buildout beyond one company, the next stop is 53 AI infrastructur",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-fslr/first-solar/news/first-solar-fslr-stock-rallies-as-ai-data-center-power-deman"
-        }
-      ]
-    },
-    "컨스텔레이션 에너지": {
-      "ticker": "CEG",
-      "market": "해외",
-      "candidates": 9,
-      "today_count": 3,
-      "stories": [
-        {
-          "title": "Oklo’s unproven small-reactor technology carries more risk than Constellation’s operating nuclear fleet, the article says.",
-          "published_kst": "2026-12-06T08:30+09:00",
+          "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
+          "published_kst": "2026-12-07T05:26+09:00",
           "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Pluang",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNU5jV2otX0Ixdlh5Z0RoQ0hKR0gwdXNsb1VuVWFFSWFqdW9kaGxTVjlGRWo3QWRuLWdyQ0kwQV82SkJVdDdtTUdxNnhQd2NaS29jcC1QLXdrNnAzazNzSUxnTVJadEdEYkw1RkU3LXFBU256R2REQU9QSVR1RWtjX2Q0MA?oc=5",
-              "published_kst": "2026-12-06T08:30+09:00"
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjRmRHY1MlJLdlFDcWlweGl4NC1jSXFEM0s3LW5EbV9sMUhJZ0I4ZzdvSWJDRXJRR0kxdnpWdHZVajltUTFpUEVTYi0zSnZMRW45LW9KaTBNRlJEanZXb1lVUGJkUW1ET0ZYZDBWZnJVN0pTX0N3cEM0STkzWDNJUUtvVzRXR0hOZjl3cFhVTllBMEV0dWRDQWlzaWwwc3FZUzZSUndwRFhjUUZEWVY2c1VUQXR3MFkzMlZsNGxXY1BqYl81TDBMYmVIRTM0QQ?oc=5",
+              "published_kst": "2026-12-07T05:26+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 0.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "body": "Key Takeaways \n\n Strategy closed at $64.40 on Friday, down 9.2% on the day and 59% this year, as quantum fears kept bitcoin under pressure. \n\n Michael Saylor said there is “no credible cryptographic threat,” and US agencies said recent AI advances don’t pose an immediate one. \n\n Strategy held about $4.5 billion in cash reserves as of Nov. 29, down from $5.07 billion in late October. \n\n Monday’s weekly 8-K will show whether Strategy kept buying bitcoin through the selloff and how much cash it spent. \n\n Strategy ( MSTR ) closed at $64.40 on Friday, down 9.2% on the day and 59% this year. The quantum scare that hit bitcoin midweek still hasn’t let go.\n\n Michael Saylor isn’t moving. “There is no credible quantum computer and there is no credible cryptographic threat,” Strategy’s executive chairman said in an interview with RiskReversal Media this week.\n\n He may be right about the code. Yet t",
+          "body_source": "원문 본문 · www.tikr.com",
+          "article_url": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=tikrblog"
+        }
+      ]
+    },
+    "퍼스트솔라": {
+      "ticker": "FSLR",
+      "market": "해외",
+      "candidates": 6,
+      "today_count": 3,
+      "stories": [
+        {
+          "title": "Invest Telangana Summit 2026: Check Session Timings, Topics and Hall Names",
+          "published_kst": "2026-12-07T10:09+09:00",
+          "relevance": "tagged",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "Hyderabad Mail",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2tDTGJHV3lVLU9hUFNveXlNLUF0MU1ySDczSS1BWHZZOC0yQkFOVWJlV3I3a1NWNWY1bDVYQWVISkNMTWRwOWozYVg0TXN5a0VaSFVYakJ1bFMtTFB6ZUpLYk5JY3lFc2M2Y0tSck56QXFLTTJLUVo4aGhodWdBUUFPYnowRUU?oc=5",
+              "published_kst": "2026-12-07T10:09+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 0.0,
+          "body": "HYDERABAD: The three-day Invest Telangana Global Summit 2026 will feature discussions on a range of sectors and subjects, with artificial intelligence (AI) taking centre stage on the opening day. Representatives of leading global technology companies are expected to participate.\n Following the inaugural session on the first day, panel discussions will begin in the afternoon at various halls set up at Bharat Future City . The sessions will cover investments, technology and international partnerships across sectors ranging from AI to agriculture. \n\n The halls have been named after Telangana’s rivers. The first day’s agenda, according to the programme provided, features 32 sessions across 12 halls.\n Nagarkurnool Excise Raids: 13 Arrested, 37 Cases Registered \n Paleru Hall Afternoon: A session will discuss how global capability centres (GCCs) in Hyderabad are evolving into AI command centres",
+          "body_source": "원문 본문 · hyderabadmail.com",
+          "article_url": "https://hyderabadmail.com/invest-telangana-global-summit-2026-day-one-ai-agenda/"
+        }
+      ]
+    },
+    "컨스텔레이션 에너지": {
+      "ticker": "CEG",
+      "market": "해외",
+      "candidates": 6,
+      "today_count": 3,
+      "stories": [
+        {
+          "title": "George Soros, Cathie Wood and Another Famous Investor Own Cameco. Here’s Who Bought Recently",
+          "published_kst": "2026-12-07T05:31+09:00",
+          "relevance": "tagged",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0h0MlgyNmtId1ZTWE1pVkNLN0VKYzZxYkVuYUhmSnRsTUhSaDZDc053T0xhWFExQk02Q1U1UFZ0aC1oZ1ZJdkROQVp6bWh4U21IeTljelpCN2hIaEZVRDlubHp5RFFzVW1MY29NNlFhU2ZzTndEOEI0RTBMWTdBZnRCLXpDSldrMEEtaHg5TkxhVzZ3cW1xelVFb2s5MVg3ZkQ5OUk4RnBMeXV6OWpka2RDa19YdjA?oc=5",
+              "published_kst": "2026-12-07T05:31+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 0.0,
+          "body": "Key Takeaways \n\n George Soros’ fund nearly quadrupled its small Cameco stake in the third quarter, while Cathie Wood’s ARK Invest and Ken Fisher’s Fisher Investments each trimmed theirs slightly. \n\n Cameco is 51% below its 52-week high after a planned mill outage pushed it to an adjusted loss in the third quarter and analysts cut their 2026 and 2027 estimates. \n\n Uranium Energy is getting high prices for its uranium and Constellation Energy is adding nuclear capacity, so Cameco’s problems look like its own contracts and mines. \n\n Soros has the better side of it: at about 50x forward earnings, Cameco trades below its three-year average while analysts still expect earnings to double in 2027. \n\n Cameco ( CCJ ) is 51% below its 52-week high, and only one of the three famous investors who held it at the end of September was adding.\n\n George Soros’ Soros Fund Management nearly quadrupled its s",
+          "body_source": "원문 본문 · www.tikr.com",
+          "article_url": "https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-cameco-heres-who-bought-recently?"
         }
       ]
     },
     "비스트라 에너지": {
       "ticker": "VST",
       "market": "해외",
-      "candidates": 11,
-      "today_count": 5,
+      "candidates": 6,
+      "today_count": 2,
       "stories": [
         {
-          "title": "How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names",
-          "published_kst": "2026-12-06T06:09+09:00",
+          "title": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
+          "published_kst": "2026-12-07T02:03+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEpicHdwdF82LVVJZXBzOW5XZVhiRVNscUg0LVc4dUpURHFMQURiOWVLbkJuRmFEQnM2dGdQN2xtTEtnYmFhVkFOaU5CMF9ybVdnWFk2R2ljNlhGbURGaFNXeWFyMkFpa0pNQTVVTmdJUWd6TWg5QTJhMWUydUppLUJZZnI1UDZZelFPaFhxWkpYMExPWk9Gc1BseXpTcGVW?oc=5",
-              "published_kst": "2026-12-06T06:09+09:00"
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFdZdVY3bms0QUdJRHljRmI0dmIyM0ZfQ1BwRjRwTFYxM3NhMHR5T2tzTG9wMXdmSWdjZGN3N1M3aFh2SE51cWdGWTlRbFhmMURFWDVvU2tBeFJkdXd2dXBHa3UtTFk4UW04M2d5RmJGRWVmRFZxX2poS2lfLUtmSnh0THpROElOZVpXVVlLS1d3TW1WeWc?oc=5",
+              "published_kst": "2026-12-07T02:03+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names \n\n Sasha Jovanovic \n Sat, December 5, 2026 at 3:09 PM CST 5 min read \n\n VST -5.08% \n\n CEG -5.88% \n\n TLN -6.79% \n\n Tariffs on imported solar materials have shaken up the U.S. power sector, pushing project costs higher and putting a spotlight on where electricity really comes from. That shift creates an opportunity for investors watching utilities that still lean on conventional generation or run hybrid fleets. This article explains how the new rules affect the grid and discusses three U.S. utilities that appear particularly exposed to this policy change. \n\n The stocks covered below are only a starter pack, and the full screen on Simply Wall St surfaced 46 more U.S. conventional and hybrid utilities with equally interesting stories tied to gas, coal, nuclear, hydro and grid reliability. To size up the broader opportunity s",
-          "body_source": "원문 본문 · finance.yahoo.com",
-          "article_url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-reprice-vistra-stock-210914021.html"
+          "body": "Key Takeaways \n\n BMO Capital cut its Vistra price target to $190 from $196 on Dec. 4 but kept its Outperform rating, leaving the target 47% above the share price. \n\n Vistra is down 27% over the past year on lower Texas power prices and Texas politics on data centers, even after a record third quarter. \n\n At $190, Vistra would trade at 17x 2028 earnings estimates, above its five-year average of 15x but well below the 21x the market pays for Constellation Energy. \n\n BMO’s earnings math holds up. The higher multiple likely needs a new nuclear contract, though, so the full $190 is a longer wait. \n\n Vistra ( VST ) is down 27% over the past year, and BMO Capital just trimmed its target again. On Dec. 4, the firm cut its price target to $190 from $196 but kept its Outperform rating. That still leaves 47% upside from the current price.\n\n Constellation Energy ( CEG ) sells into the same PJM grid,",
+          "body_source": "원문 본문 · www.tikr.com",
+          "article_url": "https://www.tikr.com/blog/bmo-cut-its-vistra-target-to-190-from-196-it-still-sees-47-upside"
         }
       ]
     },
     "이오스 에너지": {
       "ticker": "EOSE",
       "market": "해외",
-      "candidates": 6,
-      "today_count": 2,
+      "candidates": 5,
+      "today_count": 3,
       "stories": [
         {
-          "title": "Form 144 Eos Energy Enterprises For: 5 December By Investing.com",
-          "published_kst": "2026-12-06T05:18+09:00",
+          "title": "Eos Energy (NASDAQ:EOSE) Revenue Rises 171% as Zinc Battery Shipments Increase",
+          "published_kst": "2026-12-07T10:31+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Investing.com Canada",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUVBQUFlQ3FiRTYtM0h0WjV5Ymx2R0UxUVI1TjlnZjRtODRUVGlVZ2F3SEV0MTk4VXA4cF9jRlZjRXZJLW53UFBYNmtua05wZlA0QU9rSmRkbzFoQ2dFLTRFcXBwWXdCMmg2NnNMRUZBZlpYS3JId3ZFdlRlUUttR2ZpWVl2eHFoWUtya0FpZzNJUl9JbjctczdXaThBWWZLeGJndHJzTGpGWkU?oc=5",
-              "published_kst": "2026-12-06T05:18+09:00"
+              "publisher": "Kalkine",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnN6cTR4Y0VpNTFRTmt1eHVDMHNiX2VHOV9Kc3luR0FmRWZSamdFYzZ0R0FiR21pN01YdElabzlhRXo4Q25jQ2NYT21Gc0dJOTNNb0cyanZwVUQ3ZS1BYjJkT011dXRSUjB4RU1TOVFTUVJ3ZGdPZ2kzcTl2eFI5d2Z0MEYxNmc1NWtTUEx3UWt0WVFJenpaZjY2cTdMTTJVTmZ6dmJPY3ZXXzQwLVE?oc=5",
+              "published_kst": "2026-12-07T10:31+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
+          "importance": 6.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -289,221 +293,213 @@
     "알먼티": {
       "ticker": "ALM",
       "market": "해외",
-      "candidates": 0,
-      "today_count": 0,
-      "stories": []
+      "candidates": 3,
+      "today_count": 1,
+      "stories": [
+        {
+          "title": "Almonty Industries : The tungsten surge that hasn’t started yet",
+          "published_kst": "2026-12-07T10:39+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "www.marketscreener.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWENxbVl0X2dZZTlkSHlHd3dTcjJkNmNQUWdISE16enVDM21OclR5Z0RYcEJaTTJTN3A1Vlc5cFZjdDhQNURGakdHNHUxV3dQMmhjVG16cy1Nb3ZyLXdBTEJXUnJPU0FVOEhHRXFWOE1EY1p6RmlTemQtRXZrWkUyQ2JKTnJhM1V3U05BSlh4ZGVlS2hLMVhUQlRPSnVta2J6QkJoRF9KeDdLZjZoTWp4UjgyRkVqUQ?oc=5",
+              "published_kst": "2026-12-07T10:39+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+        }
+      ]
     },
     "크레도 테크놀로지": {
       "ticker": "CRDO",
       "market": "해외",
-      "candidates": 6,
-      "today_count": 3,
-      "stories": [
-        {
-          "title": "Credo Trades at 12x Forward Earnings, Its Lowest Since at Least 2022. Its Average Since 2022 Is 85x",
-          "published_kst": "2026-12-06T10:05+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVpiWmRIb1ZaSmVpWi1KMDNUc2ZlTHRLTENiZWZNQ0FjUnBqTk1sWko2WlJZZUJocXJtUkNqWm9MTkxtSURTRm44cERqNjZIUHk0eGlUcDUwajFTWC12dmtOelJPUnpzbkVKMkhmbDNfU2NFUzJKZjdLOE5UR1pGbFpXSDZpRk9SLXEyMFBCOGduT3c1LXlsWWptNl9YSUFkaUxiWlJ6Mm9TeEEwMzd0VEY1dXVtaDBQYmZsdGpsRUNSUQ?oc=5",
-              "published_kst": "2026-12-06T10:05+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body": "Key Takeaways \n\n Credo Technology trades at 12x forward earnings, the lowest in TIKR’s record since 2022, against an 85x average. \n\n Analysts expect normalized EPS to nearly triple, from $3.46 in fiscal 2026 to $9.92 in fiscal 2028. \n\n The worries are a lower gross margin guide and SpaceX’s xAI at about half of revenue, while Astera Labs and Marvell Technology trade at much higher multiples. \n\n Even with stock pay counted, the discount looks bigger than those risks justify. \n\n Credo Technology ( CRDO ) trades at 12x forward earnings, the lowest multiple in TIKR’s record, which starts in 2022. Over that stretch, it has averaged 85x.\n\n And it got there days after a report that beat on revenue and called for a faster second half. The market is pricing in a lower gross margin guide and the fact that one customer, xAI, now part of SpaceX ( SPCX ) , made up about half of Credo’s latest quarter",
-          "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/credo-trades-at-12x-forward-earnings-its-lowest-since-at-least-2022-its-average-since-2022-is-85x?"
-        }
-      ]
+      "candidates": 4,
+      "today_count": 0,
+      "stories": []
     },
     "알파벳 A": {
       "ticker": "GOOGL",
       "market": "해외",
-      "candidates": 25,
-      "today_count": 8,
+      "candidates": 24,
+      "today_count": 11,
       "stories": [
         {
-          "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close",
-          "published_kst": "2026-12-06T04:56+09:00",
+          "title": "Why Did Google Stock Jump 7%? Alphabet's SpaceX Computing Deal and the Return of the AI Trade",
+          "published_kst": "2026-12-07T08:00+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TradingKey",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJoc3lxVk9sN2tOdS1TVTRtdUJTZHNjaFVqZGlZdVBUR0trcy1mTXFCUHpoVFdlTm1TQmtXTjk5cWtyNjRrNDR4UzNIX3ptRFNzUEZaOUhzMUEwSDVxaktiWVpMS3NKNUxKR2hNVGc4Smp6VjBlREdFSmVTTUhlc1hFYmpIUDIwemZLOWFQalc3TklISDI2UnNjbHVocjczVjNVRnNIVEdLN0JkN3RMaUxRVU55VkJ0blJJZy1YS0d1LTkwdEstcjBDaUM?oc=5",
-              "published_kst": "2026-12-06T04:56+09:00"
+              "publisher": "BBN Times",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0pNSnptOXFEX1ZqMS1WMW1MR3hhd1Y0dl9YZl80YmhIMzBhYXN4QWp2S2FYeDZSTGttRHh1bk1GNHJXS1JQTV9DMW9jMkV3Y3dZOHNVd2FmeC1sMDFhUGFwTnN0OUZPeG81YXM3LTNLZW1MOUxuajlSa19Pal82VlJ6bw?oc=5",
+              "published_kst": "2026-12-07T08:00+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "In pre-market trading on October 29 ET, U.S. stock index futures weakened as Alphabet's results missed expectations and AI investment pressures weighed on tech stocks, whereas Microsoft rose on strong cloud growth. Investors await key U.S. Q3 GDP and September PCE inflation data to gauge the interest rate outlook, alongside upcoming earnings from Amazon and Intel. Meanwhile, corporate updates saw Marvell in advanced talks to acquire Lumentum, while Fortinet and ServiceNow tumbled despite solid revenue growth due to profit misses and guidance concerns.\nTradingKey - In pre-market trading on October 29 ET, futures on the three major U.S. stock indexes weakened across the board. As of press time, Dow futures fell slightly by about 0.08%, S&P 500 futures dropped about 0.28%, and Nasdaq 100 futures slid roughly 1%.\nAlphabet ( GOOGL ) fell short of market expectations, and concerns over cash fl",
-          "body_source": "원문 본문 · www.tradingkey.com",
-          "article_url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262252811-us-premarket-google-marvell-lumentum-amazon-intel-earnings-tradingkey"
+          "body": "Alphabet shares surged 7.35% on Monday after Elon Musk revealed that Google wants to rent even more computing power from SpaceX and Morgan Stanley declared the AI sell-off over.\nThe rally helped the Nasdaq gain 1.45% on the final day of a brutal November. But Alphabet is spending at a record pace, and its free cash flow has turned negative. Here is what drove the move, the details of the SpaceX deal, and whether the AI trade is really back.\n• Alphabet (GOOGL) closed up 7.35% at $295.16 on Monday, 30 November, on more than twice its usual trading volume.\n• Elon Musk said on Saturday that Google has expressed interest in renting more computing capacity from SpaceX.\n• Google already pays SpaceX $920 million a month for access to about 110,000 Nvidia GPUs, under a deal running to June 2029.\n• Morgan Stanley's Michael Wilson added Alphabet to the firm's Fresh Money Buy List, arguing the corre",
+          "body_source": "원문 본문 · www.bbntimes.com",
+          "article_url": "https://www.bbntimes.com/financial/google-stock-jumps-spacex-compute-ai-trade"
         }
       ]
     },
     "시스코 시스템즈": {
       "ticker": "CSCO",
       "market": "해외",
-      "candidates": 21,
-      "today_count": 4,
+      "candidates": 20,
+      "today_count": 12,
       "stories": [
         {
-          "title": "$1,000 in Cisco When ChatGPT Launched Is Worth $2,202 Today",
-          "published_kst": "2026-12-06T05:40+09:00",
+          "title": "Cisco Paid $3.27B for Tandberg; in CSCO Stock, $13.3B Now",
+          "published_kst": "2026-12-07T06:28+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "FourWeekMBA",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa1NVQUFTVzQ1SjQwWmN2Rl8wUHdVY2tpNWt2WWdINmNtMVdFOTFpak8wUDI5dHRNWC1nd3EwRDNUN1podFp1MTFIZ0d4a3dqejAzSFBCUTNpbzRmRDhqWDBORU44MDhfSkdVbGxBTkJoRHhYb1lMTEJ3Vl96M3YzMHhTV0dMbVQxLXNv?oc=5",
-              "published_kst": "2026-12-06T05:40+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTkdCakg0b3RTUDByZTVDS1NUV0I3a0RjYjZkU3NQUWpxNzB1TjNSWnFDSjJBNy16U3hTTFVzMTUzYU4tRnpSQzg0U3ZMa0lrR0ttdXFfeW0xTGZsNmROcVRkYXZjdDU5NHVLeE13VlN6WnAwY2VYTjA1a1ZjSmRiSVRQc2tvb0p5?oc=5",
+              "published_kst": "2026-12-07T06:28+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "$1,000 put into Cisco at the close on the day ChatGPT launched was worth about $2,202 at Friday’s close of $109.46, by our arithmetic (see our then-vs-now tracker page) from Yahoo Finance split-adjusted daily closes. That is 2.2 times the starting stake. The same $1,000 in the Nasdaq-100 tracker QQQ is about $2,231, and in the S&P 500 index about $1,788.\n\n The start date is ChatGPT ’s launch: OpenAI ’s Introducing ChatGPT post is dated 30 November 2022 and opens: “We’ve trained a model called ChatGPT which interacts in a conversational way.” We start at Cisco’s close that day, $49.72 (split-adjusted). Prices are Yahoo Finance split-adjusted daily closes; the figures are price only, without dividends.\n\n We ran the same test on Netflix , ServiceNow, Super Micro and IBM today, earlier today on Nvidia , Microsoft , AMD, Broadcom, Meta , Intel, Tesla , Palantir and Amazon, and this week on Al",
-          "body_source": "원문 본문 · fourweekmba.com",
-          "article_url": "https://fourweekmba.com/ai-1000-in-cisco-when-chatgpt-launched-is-worth-2202-today/"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "버티브 홀딩스": {
       "ticker": "VRT",
       "market": "해외",
-      "candidates": 9,
-      "today_count": 1,
+      "candidates": 7,
+      "today_count": 4,
       "stories": [
         {
-          "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts",
-          "published_kst": "2026-12-06T00:41+09:00",
+          "title": "Bloom Energy and Vertiv have surged over five y...",
+          "published_kst": "2026-12-07T05:11+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXBibE1JWF85WF9DTFdJelEzQkpVaEtNeXdfSEtMaFI4allHWkdYaHpCb3NYOTNSOGZSSjZkdDUzRlgtZmZabWpxeUotVHIzTkp2OUx1TXdSRzQ0WXhaNVoxQjZQd21ONS1IbnM4R0RNX0dzV2laZEJHYTdzbk9xY09OQVlSNUJpNXQ4aXhmNVdrWFk?oc=5",
-              "published_kst": "2026-12-06T00:41+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "At Yahoo Finance, you get free stock quotes, up-to-date news, portfolio management resources, international market data, social interaction and mortgage rates that help you manage your financial life.",
-          "body_source": "메타 설명(본문 추출 실패) · ca.finance.yahoo.com",
-          "article_url": "https://ca.finance.yahoo.com/research/reports/ARGUS_6781_QuantitativeReport_1796169600000"
-        }
-      ]
-    },
-    "록히드마틴": {
-      "ticker": "LMT",
-      "market": "해외",
-      "candidates": 23,
-      "today_count": 7,
-      "stories": [
-        {
-          "title": "NATO's eastern flank emerges as training and support hub for Lockheed Martin's F-16 in Europe",
-          "published_kst": "2026-12-06T08:51+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Defence Industry Europe",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHdDWjFfY201NkU1UEs1bUc1Mkp4N21EenVHLWdKUXVleWFpRVktcDNra3VHT3d4ZXlORUw2bkt3ek5OQ1FxdFhmWXBrS1V3UjJZdGpITkFLTFZmLUhwa1liNUxWUzk1bHVRbGRCVk05Vm5kWFIwLVhvVHI2V2p2Y2N3bkx1YjlkQnB0TzM0SzEydzBCYTQxVU5wTExBbzRJeDVSQkN4ZzNtMGhicWNwZXFoZmltQy1WMWFwMQ?oc=5",
-              "published_kst": "2026-12-06T08:51+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "Lockheed Martin, the aircraft’s manufacturer, offers a training capability that is unique in Europe: a complete, standardized F-16 training program from start to finish, covering type conversion after pilots complete advanced training on jet trainers. The United States and its allies are currently struggling to meet demand for F-16 training.\n\n The need for a training center in Romania arose from frustration over Ukraine’s difficulties in finding ways to train the pilots needed to fly the F-16s it received from Western partners. Romania is now the only country outside the United States operating an advanced F-16 pilot training center, after the European F-16 training center was relocated there from the Netherlands. In the United States, only Morris Air National Guard Base and Luke Air Force Base offer F-16 pilot training comparable to that provided in Romania. This makes the Romanian cent",
-          "body_source": "원문 본문 · defence-industry.eu",
-          "article_url": "https://defence-industry.eu/natos-eastern-flank-emerges-as-training-and-support-hub-for-lockheed-martins-f-16-in-europe/"
-        }
-      ]
-    },
-    "마이크로소프트": {
-      "ticker": "MSFT",
-      "market": "해외",
-      "candidates": 26,
-      "today_count": 11,
-      "stories": [
-        {
-          "title": "Microsoft Shares Fall as OpenAI Revenue Stalls",
-          "published_kst": "2026-12-06T05:37+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Wisevoter",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPek9WcDctRXRWUzRSblE3bkd1bjNRU2ZzRnhxckh5UnJIelZVTjRvQTBLWFBxY2l4LUxXRGw0aERPNHBHMlRGYzExdFpublZKOEMycEszWmlkU1ZxeERBODQta0JmZ2JjeDJkMFlYcTUtTlFpdDVjVXc5UWRCby1PNDM4WDNVblM1MkpjOA?oc=5",
-              "published_kst": "2026-12-06T05:37+09:00"
+              "publisher": "Pluang",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVTBtTWhZLWlrR0x2Z2cyUWhNS1g4MU9INTYwaUxWUk9Pa2tRM3BZNDVudXBQN05iYU1uVjdndlZHOEhYSk15SGZqZzRmdnVYRkdnMjA3djlfWnlfdWFTSE5QOTJEams2VHRrZkNmNTN5ZFA1ZGZEQ1lVaF9uUE5QSm1HeDZJcE91aVE?oc=5",
+              "published_kst": "2026-12-07T05:11+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "Do you trust big tech companies to deliver on their AI promises?\nMicrosoft stock dropped 2-4% after a Wall Street Journal report that OpenAI's annualized revenue has leveled off near $50 billion.\nBy Wisevoter Business Desk · Published Dec. 5, 2026, 3:37 p.m. ET\nDo you trust big tech companies to deliver on their AI promises?\nMicrosoft shares fell 2-4% on December 5, 2026, as investors reacted to a Wall Street Journal report that OpenAI's annualized revenue stalled at approximately $50 billion by the end of November. The decline was part of a broader sell-off in AI-related stocks, in which Microsoft lost an estimated $320 billion in market value.\nMicrosoft owns between 24% and 27% of OpenAI, so a revenue shortfall at the AI company directly affects the value of Microsoft's investment. The slowdown also raises questions about the commercial pace of AI products, including the slower-than-ex",
-          "body_source": "원문 본문 · wisevoter.com",
-          "article_url": "https://wisevoter.com/world/us/2026/12/05/microsoft-shares-fall-openai-revenue-stall"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+        }
+      ]
+    },
+    "록히드마틴": {
+      "ticker": "LMT",
+      "market": "해외",
+      "candidates": 19,
+      "today_count": 9,
+      "stories": [
+        {
+          "title": "Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending",
+          "published_kst": "2026-12-07T04:09+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDJKM3pGRmNXWnBQQ2xrcUc1eERBOUg3NThuTTJONC01MUQ2NThZSEFWNEFfNENQOTN2dWNydlBCbXVNZlRtcUVUTS1EeF9ackZXVGx4bnZ1a1BfeUE1UFViclg4R0x5eURVcWdhNGNXcG9Iazh3dW9iSHJja25CekZRZ2h6YlJLMXFCUEZFbmlnbmpjenhuZkM3RTZrWENhb0NtaW9lVkpVeXdRX0h5N2xudWxOR0tQbXpkNVlPT3VXaVZueDBDckZMUkEwaHBlMEHSAdcBQVVfeXFMUGMxWk5HRUFkT1dpSHVFb1VmMTdPQngxd0FBMHoxVm9ORmt6OTRPTVFKV2c1SjNnSGxSU0JvUkkwSVFhYXFVTUdNcTVHNm5oMmNUb1BxS3BGbFhWdGhCQjhOeFlRUEV6cUVuc3Zlbk91NDBZOFRLSXJVNkI1ZV81a1lVWlBWRjdNdUZyMW1LZm9pRi1jRHA0c2JXX1NCM0I4MWxwUDZDdHlLaDBlQUVvdnQ0QVE3R0syeVBJcEVjQlNfeXM1U2l0eldIZE5QcDlucy16dGl4Tnc?oc=5",
+              "published_kst": "2026-12-07T04:09+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body": "United States / Aerospace & Defense / NYSE:HII Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending \n AL\n\n Al Bentley \n December 6, 2026, 19:09 UTC \n\n Share \n\n Geopolitics just moved from the background to the front page, with a U.S. naval blockade threatening Iranian oil exports and raising the stakes for global trade, energy security, and defense budgets. That kind of pressure can reshape risk, reward, and where capital flows. This piece walks through three Global Defense Contractors stocks exposed to this story, explaining how each might offer potential advantages or carry added risk so you can decide what deserves a closer look.\n The stocks in this article are just a small sample of the idea, and the full screen on Simply Wall St surfaced 60 more Global Defense Contractors with equally interesting stories that are not covered here. If you want to size up that wider",
+          "body_source": "원문 본문 · simplywall.st",
+          "article_url": "https://simplywall.st/stocks/us/capital-goods/nyse-gd/general-dynamics/news/lockheed-martin-stock-and-2-defense-contractors-backed-by-na"
+        }
+      ]
+    },
+    "마이크로소프트": {
+      "ticker": "MSFT",
+      "market": "해외",
+      "candidates": 30,
+      "today_count": 14,
+      "stories": [
+        {
+          "title": "MSFT Stock Falls 3.7% as OpenAI Revenue Stalls at $50B",
+          "published_kst": "2026-12-07T02:45+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "FinanceFeeds",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0pOMXg5V0gxVDVUWExkV2Jlb0ZNMWtqSWYwSENpWElpTFhiV1BnMDh0YktoaHQwSlRHbVNqeE5KTVYzcVV4Mkc4ZnpTNnpWTXB2WjRGa2pEUkNxa2YwRXF5VnR6aTNISEVZd1lZc2w0QlR3VDhpM0Jmc0hLWkd2eVc3NUJOYWxTVkJwa3dCNkY2ejZsNXRLVEp2Y0pHd2tNYVg3djltb0FpdjIyUXVJNlBKdw?oc=5",
+              "published_kst": "2026-12-07T02:45+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body": "Microsoft stock (NASDAQ: MSFT) fell 3.66% to close at $450.00 on Friday after a report that OpenAI’s revenue growth had stalled raised fresh concerns about the software giant’s investment in the ChatGPT developer and its reliance on OpenAI’s cloud spending.Shares lost $17.11 from Thursday’s closing price of $467.11. The decline followed a Wall Street Journal report that OpenAI ended November with annualized revenue of approximately $50 billion, largely unchanged from September and nearly 20% below its internal fourth-quarter target. \n Microsoft has substantial exposure to OpenAI through its equity investment, Azure cloud services and revenue-sharing arrangements. Its latest regulatory filing shows that commercial arrangements with OpenAI generated $10 billion in Microsoft’s September quarter, equivalent to nearly 11% of total revenue.\n The decline came amid a broader selloff in artificia",
+          "body_source": "원문 본문 · financefeeds.com",
+          "article_url": "https://financefeeds.com/msft-stock-falls-3-7-as-openai-revenue-report-raises-questions-over-microsofts-24-stake/"
         }
       ]
     },
     "나이키 B": {
       "ticker": "NKE",
       "market": "해외",
-      "candidates": 27,
-      "today_count": 16,
+      "candidates": 30,
+      "today_count": 13,
       "stories": [
         {
-          "title": "Nike Is Down 14% in a Month After Warning of a “Challenging Year Financially.” Time to Sell, or Load Up?",
-          "published_kst": "2026-12-06T05:26+09:00",
-          "relevance": "direct",
+          "title": "Economic Events Calendar for:",
+          "published_kst": "2026-12-07T09:09+09:00",
+          "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjFZaHYzSmlXd1VTU243ejJGa3ZVbkUxeThXTXo0OWJUSXoxT0xyLS1ia0Yxb1BZYWJ0V2E3dzhlVlpuZW0xMWhxTzBCR2NpWlNXN1lfeXpDXzFWOUNFcXFHLV9MZlF3RG5vXzZCT0VEemhiT0tJb2syTkNvVFRuQkQ5cGtJWVdYZlRMN3NSQUNzZGZTMTg3dGpNa1Q4LWZZMElqRzJZU2tNa19SOXVnN1E1cVUtTXRySG5iREpGZU43ZnlpTVdOeWhCTEp0SVhUMGU0?oc=5",
-              "published_kst": "2026-12-06T05:26+09:00"
+              "publisher": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUzFXdzRhZEZPZk5YTmYtQXZCR3YyX3BZZEczUWxBcHlyN1AzQVdYSjJzMjZxek5BY1ZXY0sxMlNUbmdWekdCV2ctNW5RWEM4aE9LSm5MMVd0dHdobEUwb0kzb1N0cjhrbUE?oc=5",
+              "published_kst": "2026-12-07T09:09+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Key Takeaways \n\n Nike is down 14% in a month after warning that its earnings will fall again in fiscal 2028. \n\n Nike held its dividend flat at $0.41, and a Moody’s downgrade followed. \n\n A proposed Vietnam tariff of up to 35% would hit Nike harder than Deckers Outdoor and On Holding, which earn far higher gross margins. \n\n I’d hold until Nike’s Dec. 17 report shows its reset is working. \n\n Nike ( NKE ) is down 14% in the past month. Most of that drop came after its Nov. 17 Investor Day, where CFO Dave Denton warned: “We recognize that ’28 will be a challenging year financially.”\n\n Since then, the bad news has kept coming. The latest is a proposed tariff of up to 35% on Vietnam , where Deckers Outdoor ( DECK ) and On Holding ( ONON ) also make shoes.\n\n Nike put a down year before the payoff \n\n Nike kept its fiscal 2027 guidance for adjusted EPS of $1.15 to $1.35. It also set a target of $",
-          "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/nike-is-down-14-in-a-month-after-warning-of-a-challenging-year-financially-time-to-sell-or-load-up?ref=tikrblog"
+          "importance": 0.0,
+          "body_error": "본문 추출 실패 · 구글복원: ValueError"
         }
       ]
     },
     "노보노디스크 ADR": {
       "ticker": "NVO",
       "market": "해외",
-      "candidates": 12,
-      "today_count": 4,
+      "candidates": 9,
+      "today_count": 3,
       "stories": [
         {
-          "title": "Novo Nordisk Ties Up Liver-Fibrosis Pact and Opens Massachusetts Hub While BofA Turns Bearish",
-          "published_kst": "2026-12-06T03:42+09:00",
+          "title": "Novo Nordisk and Pfizer raised 2026 guidance mo...",
+          "published_kst": "2026-12-07T05:11+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "AD HOC NEWS",
-              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOY1I1anhqTUU2eHNFNThKNUVFT2pwNEwyb0R1WE94alVTRFp2VXFrTVJlQ002X3REZjdWZVJBc3dKYmFEeHBqWVdWSnQwOFdDWFRzcXVQbHdyYzBaUTJETTFzX0JZTnFQdDdWRG1xcG0wdERrVW9UaFo0dVRIYTQ0OHVXTHJlR2ljZGhvX0V3Q3lORWlnZFhjOGY5ZTc3dnJvemFiOENEN3B5NEVVbWRBZk9QQWo1eHlValRoNlNHbXowUnBXd2NiQkVzSkwxWXNuRjh1ZGNoSzJ0TG9sUzRyVktXWWxQUjB1bGVhWkRXNHR5RFU0eUpzQQ?oc=5",
-              "published_kst": "2026-12-06T03:42+09:00"
+              "publisher": "Pluang",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EZFd2dlF1eU5jeW1iM3hoUVFuUFc1cWw1NlZSOHJSY3RUaGJTTTZKLWhyeDVFZHQyVU5DeXhoaTZ3YVZOMEtGLXloOFpUYXdUX2FoU3JVX2o1eENVX0FzWlRTZ1IwUy1vWnM2bXYxdl85OG1mUnR2MFhmVkg4dw?oc=5",
+              "published_kst": "2026-12-07T05:11+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body_error": "본문 추출 실패 · 구글복원: URLError"
+          "importance": 6.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     }
