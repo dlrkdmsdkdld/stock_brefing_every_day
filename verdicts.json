@@ -1,17 +1,129 @@
 {
-  "generated_at": "2026-12-17T10:31:11+09:00",
+  "generated_at": "2026-12-18T08:44:48+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 5424,
-    "output_tokens": 2271
+    "input_tokens": 4187,
+    "output_tokens": 2497
   },
   "skipped": {
-    "본문없음": 5,
+    "본문없음": 4,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "sk하이닉스20조자사주매입끝일9천억수급공백우려": {
+      "title": "SK하이닉스, 20조 자사주 매입 끝…일 9천억 수급 공백 우려",
+      "holding": "SK하이닉스",
+      "stance": "약한 악재",
+      "summary": "SK하이닉스가 20조 원 규모의 2차 자사주 매입을 10월 말부터 12월 16일까지 완료했다. 하루 평균 9천억 원 규모의 외국인 매도 물량을 방어하던 자사주 매입이 끝나면서 연말 코스피 변동성 확대 우려가 제기되고 있다.",
+      "impact": "자사주 매입 종료로 인해 대규모 수급 공백이 발생하여 단기적으로 주가 하방 압력이나 변동성이 커질 수 있다.",
+      "caution": ""
+    },
+    "모덱서스인수로미래먹거리토대마련한삼성전자": {
+      "title": "모덱서스 인수로 미래 먹거리 토대 마련한 삼성전자",
+      "holding": "삼성전자",
+      "stance": "호재",
+      "summary": "삼성전자는 12월 9일 미국 데이터센터 냉각 공조 기업인 모덱서스 솔루션을 창사 이래 최대 규모인 145억 달러(약 19조 원)에 전액 현금 인수했다. 모덱서스는 북미 주요 하이퍼스케일러를 고객사로 두고 있으며, 향후 AI 데이터센터 냉각 시장에서 삼성전자의 새로운 성장 동력이 될 전망이다.",
+      "impact": "AI 인프라 시장의 핵심인 데이터센터 냉각 기술과 고객사를 한 번에 확보함으로써 DX 부문의 미래 먹거리를 강화하고 실적 성장에 긍정적 영향을 미친다.",
+      "caution": ""
+    },
+    "constellationbrandspromotescoronanonalcoholicwithfourweekmailclub": {
+      "title": "Constellation Brands promotes Corona Non-Alcoholic with four-week mail club",
+      "holding": "컨스텔레이션 브랜즈",
+      "stance": "약한 호재",
+      "summary": "컨스텔레이션 브랜즈는 소비자들이 절제된 음주를 시도하는 추세에 맞춰 코로나 논알코올(Corona Non-Alcoholic) 제품을 알리기 위한 4주간의 'Dry-ish Dispatch' 우편 클럽 프로모션을 시작했다. 이번 행사는 기존 맥주 포트폴리오와 함께 논알코올 확장 제품을 홍보하여 새로운 소비 기회를 창출하고자 한다.",
+      "impact": "신규 소비층을 겨냥한 마케팅 활동을 통해 장기적으로 브랜드 포트폴리오 다변화 및 매출 기여 가능성을 모색하고 있다.",
+      "caution": ""
+    },
+    "keithrichardstoppickshudbaymineralsintelcorporationcofirstsolar": {
+      "title": "Keith Richards’ Top Picks: Hudbay Minerals, Intel Corporation & Co. & First Solar",
+      "holding": "퍼스트솔라",
+      "stance": "중립",
+      "summary": "ValueTrend Wealth Management의 사장인 키스 리처즈가 시장에서 주목할 만한 탑픽 종목으로 허드베이 머네럴즈, 인텔 등과 함께 퍼스트솔라를 언급했다.",
+      "impact": "전문가의 단순 관심 종목 언급에 그쳐 퍼스트솔라의 실제 실적이나 주가에 직접적인 변동을 주기는 어렵다.",
+      "caution": "구체적인 실적 호재나 계약 소식 없이 단순 언급된 기사이므로 중립으로 분류함."
+    },
+    "constellationenergyvsnexteraenergywhichnuclearpowergiantisseeingsuperiorrevenuetrends": {
+      "title": "Constellation Energy vs. NextEra Energy: Which Nuclear Power Giant Is Seeing Superior Revenue Trends?",
+      "holding": "컨스텔레이션 에너지",
+      "stance": "중립",
+      "summary": "컨스텔레이션 에너지는 넥스트에라 에너지와 비교했을 때 매출 증가 추세에서 다소 차이를 보였다. 컨스텔레이션은 올해 가을 구글과의 원자력 계약 및 LS파워 자산 매각을 진행했으며, 두 회사 모두 데이터센터의 원자력 에너지 수요 급증 수혜를 받고 있다.",
+      "impact": "경쟁사인 넥스트에라와의 매출 성장률 비교 분석 기사로, AI 데이터센터 전력 수요 증가라는 장기적 수혜 요인과 실적 추이가 혼재되어 있다.",
+      "caution": "경쟁사와 지표를 비교하는 일반 분석 기사 성격이 강해 즉각적인 주가 영향은 제한적이다."
+    },
+    "eosenergyisdownnearly90canitsbatterybusinesspowerarecoveryin2027": {
+      "title": "Eos Energy Is Down Nearly 90%—Can Its Battery Business Power a Recovery in 2027?",
+      "holding": "이오스 에너지",
+      "stance": "중립",
+      "summary": "이오스 에너지는 아연 기반 배터리 기술로 장주기 에너지 저장 장치 수요 증가의 수혜를 기대할 수 있으나, 주가가 90% 가까이 하락한 상태다. 회사는 분기 기록적 매출과 마진 개선에도 불구하고 여전히 상당한 영업 손실과 현금 소모를 겪고 있다.",
+      "impact": "AI 데이터센터 등에서 장주기 배터리 수요가 늘어나는 것은 긍정적이나, 심각한 영업 손실과 자금 소모 위험이 상존하여 실적 턴어라운드 여부를 지켜봐야 한다.",
+      "caution": "성장 잠재력과 재무 리스크가 공존하므로 확신을 갖기 어렵다."
+    },
+    "credotechnologyjumpsasstrongaiconnectivityoutlookdrawsfreshbuying": {
+      "title": "Credo Technology Jumps as Strong AI Connectivity Outlook Draws Fresh Buying",
+      "holding": "크레도 테크놀로지",
+      "stance": "호재",
+      "summary": "크레도 테크놀로지는 회계 2분기 매출이 5억 4,020만 달러로 전년 대비 101.5% 급증했으며 기록적인 실적을 거뒀다. 회계 3분기 매출 가이던스로 6억 4,500만~6억 5,500만 달러를 제시했고, 파이퍼샌들러가 '비중확대' 의견으로 커버리지를 시작하면서 주가가 12.8% 급등했다.",
+      "impact": "AI 데이터 인프라용 고속 연결 제품의 강력한 수요와 실적 성장이 확인되면서 투자 심리가 크게 개선되었다.",
+      "caution": ""
+    },
+    "alphabetstockreboundsasgeminilaunchoffsetsconcernsoveraispendingslowdown": {
+      "title": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown",
+      "holding": "알파벳 A",
+      "stance": "약한 호재",
+      "summary": "알파벳 주가는 6일간의 하락세를 마감하고 새로운 인공지능(AI) 사이버 보안 모델 출시와 기술주 전반의 반등에 힘입어 5% 상승했다. 모닝스타는 하이퍼스케일러들이 2027년에 자본적 지출(capex)로 1조 2천억 달러를 지출할 것으로 예상했다.",
+      "impact": "AI 지출 둔화 우려를 신제품 출시와 거대 기술 기업들의 막대한 투자 전망이 상쇄하면서 주가 반등을 이끌었다.",
+      "caution": ""
+    },
+    "ciscowarnsofactiveexploitationinsecurefirewallsoftware": {
+      "title": "Cisco warns of active exploitation in secure firewall software",
+      "holding": "시스코 시스템즈",
+      "stance": "약한 악재",
+      "summary": "시스코는 Secure Firewall ASA 및 FTD 소프트웨어의 VPN 웹 서버 구성 요소에서 CVSS 점수 10.0의 치명적인 취약점(CVE-2026-131524)이 활발히 악용되고 있다고 경고했다. 미 사이버안보및인프라보호국(CISA)은 연방 기관에 신속한 패치 적용을 의무화했다.",
+      "impact": "보안 취약점 발견 및 실제 악용 사례로 인해 시스코의 제품 신뢰도에 타격이 갈 수 있으며, 패치 대응 및 보안 이슈 해결에 비용과 리소스가 소모될 수 있다.",
+      "caution": ""
+    },
+    "bloomenergysoars9vertivup6asaiinfrastructurerallyextendsaheadofmicronearnings": {
+      "title": "Bloom Energy Soars 9%, Vertiv Up 6% as AI Infrastructure Rally Extends Ahead of Micron Earnings",
+      "holding": "버티브 홀딩스",
+      "stance": "호재",
+      "summary": "AI 인프라 랠리가 이어지면서 버티브(Vertiv) 주가가 6%, 블룸에너지 주가가 9% 상승했다. 앤트로픽이 17억 달러 규모의 엔비디아 칩 구매 자금 조달을 협상 중이라는 보도가 AI 인프라 구축 비용 우려를 완화했다.",
+      "impact": "AI 인프라 투자 심리가 개선되고 관련 장비 및 솔루션 수요에 대한 기대감이 유지되면서 버티브의 주가 상승을 견인했다.",
+      "caution": ""
+    },
+    "lockheedmartinwinscontracttoprototypeguambattlemanagement": {
+      "title": "Lockheed Martin Wins Contract To Prototype Guam Battle Management",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "미 육군 포트폴리오 인수 임원진은 록히드마틴에 3,400만 달러 규모의 기타 거래 계약(OTA)을 체결하여 괌 방어 시스템(GDS)을 위한 프로토타입 전투 관리 스위트를 개발하도록 했다. 록히드는 육·해·공군, 우주군, 미사일방어국에 걸쳐 22개의 서로 다른 무기 시스템을 위한 통합 백본을 구축할 예정이다.",
+      "impact": "방산 계약 수주를 통해 회사의 안정적인 매출 확보와 군수 사업 포트폴리오 강화를 보여주며 긍정적인 영향을 준다.",
+      "caution": ""
+    },
+    "microsoftsignedupto438billionwithnscaleaswellsfargowarnsofprojectdelays": {
+      "title": "Microsoft Signed Up to $43.8 Billion With Nscale as Wells Fargo Warns of “Project Delays”",
+      "holding": "마이크로소프트",
+      "stance": "중립",
+      "summary": "네오클라우드 기업인 Nscale이 자금 조달을 모색하면서 웨스턴 버지니아 캠퍼스에서 관리형 축소를 시작했고, 웰스파고는 네오클라우드의 신용 위험이 프로젝트 지연으로 이어지고 있다고 경고했다. Nscale의 IPO 파일링에 따르면 마이크로소프트와의 2033년까지 최대 438억 달러 규모의 작업 명세서가 포함되어 있다.",
+      "impact": "마이크로소프트가 방대한 자본 지출(capex)과 강력한 잉여 현금 흐름을 유지하고 있어 협력사의 자금난 영향이 제한적일 수 있으나, 인프라 확충 지연 리스크는 모니터링이 필요하다.",
+      "caution": ""
+    },
+    "nkestockslipsasnikemissesq2earningsbutkeepsfy2027outlook": {
+      "title": "NKE Stock Slips as Nike Misses Q2 Earnings but Keeps FY2027 Outlook",
+      "holding": "나이키 B",
+      "stance": "악재",
+      "summary": "나이키의 2분기 매출은 110억 2,000만 달러로 전년 대비 11% 감소하며 월가 예상치를 밑돌았고, 희석 주당순이익도 0.37달러로 떨어져 예상치에 못 미쳤다. 중화권 매출은 29% 급감했고 북미 매출도 8% 감소했다.",
+      "impact": "핵심 시장인 중화권과 북미에서의 매출 부진과 이익 감소가 확인되면서 단기적으로 주가 하락 압력으로 작용한다.",
+      "caution": ""
+    },
+    "novonordisknovobwinsfdaapprovalforglemwayuslaunchexpectedinjanuary": {
+      "title": "Novo Nordisk (NOVO_B) Wins FDA Approval for Glemway; US Launch Expected in January",
+      "holding": "노보노디스크 ADR",
+      "stance": "호재",
+      "summary": "노보 노디스크는 초과 체중 감소 및 유지를 위한 주 1회 투여 주사제 '글렘웨이(Glemway)'에 대해 미국 FDA 승인을 획득했다. REDEFINE 1 임상시험에서 68주 차에 22.7%의 평균 체중 감소 효과를 보였으며, 미국 내 표적 출시 시기는 2027년 1월 초로 예상된다.",
+      "impact": "신규 비만 치료제의 미국 규제 당국 승인 및 상업화 가시화로 인해 향후 실적 성장에 대한 기대감이 커진다.",
+      "caution": ""
+    },
     "특징주ai업황겹호재삼성전자sk하이닉스강세": {
       "title": "[특징주] AI 업황 '겹호재'⋯삼성전자·SK하이닉스 '강세'",
       "holding": "SK하이닉스",
