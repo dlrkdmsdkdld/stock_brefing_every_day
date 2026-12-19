@@ -1,6 +1,6 @@
-# 포트폴리오 브리핑 · 2026-12-19 (Sat) 08:49 KST
+# 포트폴리오 브리핑 · 2026-12-20 (Sun) 08:17 KST
 
-보유 18종목 · 관심 118종목 · 종가 기준일 2026-12-18 · 뉴스 2026-12-19 발행분 17건
+보유 18종목 · 관심 118종목 · 종가 기준일 2026-12-18 · 뉴스 2026-12-20 발행분 16건
 
 > **밴드 하단 이탈 1종목** — 아래 '오늘의 특이점'에 관련 뉴스를 함께 실었습니다.
 >
@@ -10,8 +10,8 @@
 
 18종목 중 상승 12 · 하락 6 · 보합 0, 단순 평균 +1.28%. 최고 이오스 에너지 +14.73%, 최저 나이키 B -6.65%.
 
-환율 USD/KRW 1,344.02 (-0.68%, 2026-12-18).
-해외 보유 종목은 달러 기준 평균 +1.31%지만, 환율을 반영한 **원화 기준으로는 +0.62%**입니다.
+환율 USD/KRW 1,347.00 (+0.61%, 2026-12-19).
+해외 보유 종목은 달러 기준 평균 +1.31%지만, 환율을 반영한 **원화 기준으로는 +1.93%**입니다.
 
 ## 보유 종목 · 국내
 
@@ -53,17 +53,17 @@
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 엔비디아 (NVDA) | $3.39T | $141.22 | +$3.45 | ▲ +2.50% | 46.1 | 밴드 내 |
 | 브로드컴 (AVGO) | $1.87T | $391.05 | +$2.00 | ▲ +0.51% | 67.5 | 상단 이탈 |
-| 마이크론 (MU) | $915.18B | $806.37 | -$53.44 | ▼ -6.22% | 54.7 | 밴드 내 |
+| 마이크론 (MU) | $911.73B | $806.37 | -$53.44 | ▼ -6.22% | 54.7 | 밴드 내 |
 | AMD (AMD) | $848.78B | $512.84 | +$5.66 | ▲ +1.12% | 57.6 | 상단 이탈 |
 | 인텔 (INTC) | $312.52B | $58.80 | +$0.21 | ▲ +0.36% | 48.7 | 밴드 내 |
 | 텍사스 인스트루먼트 (TXN) | $274.04B | $299.90 | +$9.02 | ▲ +3.10% | 56.6 | 밴드 내 |
 | 램리서치 (LRCX) | $246.31B | $197.18 | -$2.47 | ▼ -1.24% | 48.4 | 밴드 내 |
-| 마벨 테크놀로지 (MRVL) | $157.68B | $175.20 | -$1.49 | ▼ -0.84% | 57.8 | 상단 이탈 |
+| 마벨 테크놀로지 (MRVL) | $157.56B | $175.20 | -$1.49 | ▼ -0.84% | 57.8 | 상단 이탈 |
 | 웨스턴 디지털 (WDC) | $136.67B | $365.10 | -$14.93 | ▼ -3.93% | 59.7 | 밴드 내 |
 | 샌디스크 (SNDK) | $105.09B | $92.32 | -$4.23 | ▼ -4.38% | 45.1 | 밴드 내 |
 | 루멘텀 (LITE) | $62.68B | $691.19 | -$8.23 | ▼ -1.18% | 59.5 | 상단 이탈 |
 | 코히런트 (COHR) | $57.78B | $293.34 | +$5.97 | ▲ +2.08% | 65.0 | 밴드 내 |
-| 키사이트 테크놀로지스 (KEYS) | $56.54B | $332.78 | +$2.20 | ▲ +0.67% | 63.6 | 상단 이탈 |
+| 키사이트 테크놀로지스 (KEYS) | $56.69B | $332.78 | +$2.20 | ▲ +0.67% | 63.6 | 상단 이탈 |
 | ST마이크로일렉트로닉스 (STM) | $41.99B | $47.07 | +$0.59 | ▲ +1.27% | 58.5 | 상단 이탈 |
 | 시에나 (CIEN) | $41.58B | $293.31 | -$4.62 | ▼ -1.55% | 54.9 | 밴드 내 |
 | 테라다인 (TER) | $38.33B | $245.48 | -$9.72 | ▼ -3.81% | 51.1 | 밴드 내 |
@@ -151,7 +151,7 @@
 | 온다스 홀딩스 (ONDS) | $2.80B | $4.68 | +$0.46 | ▲ +10.90% | 54.2 | 상단 이탈 |
 | 레드와이어 (RDW) | $1.67B | $6.66 | +$0.55 | ▲ +9.00% | 48.3 | 밴드 내 |
 | 드라간플라이 (DPRO) | $94.33M | $2.41 | +$0.25 | ▲ +11.57% | 45.7 | 밴드 내 |
-| 브리저 에어로스페이스 (BAER) | $12.15M | $0.21 | +$0.01 | ▲ +2.90% | 37.4 | 밴드 내 |
+| 브리저 에어로스페이스 (BAER) | $12.16M | $0.21 | +$0.01 | ▲ +3.00% | 37.5 | 밴드 내 |
 
 #### 금융·핀테크 (9)
 
@@ -267,43 +267,43 @@
 
 ### 내 목록에서 — 나이키 B (NKE) · $31.75 (-6.65%)
 
-**중국 매출 급감과 실적 부진으로 6%대 하락**
+**13년 만의 최저치와 실적 부진**
 
-- **왜**: 나이키는 중국 매출이 29% 급감하고 전체 수익이 11% 감소하면서 주가가 6.65% 하락했다. 거래량이 평소의 3.1배로 몰렸으며 RSI 34.2와 함께 볼린저 밴드 하단을 이탈해 52주 저점 근처에서 움직이고 있다.
-- **유의**: 실적 악화 원인이 해소되지 않은 상태에서 추가 하락 가능성이 있으며 뉴스 요약 외에 구체적인 턴어라운드 단서가 부족하다.
+- **왜**: 나이키의 주가는 부진한 실적 발표 여파로 금요일 13년 만에 최저치인 31.75 USD로 마감했다. 회계연도 2분기 매출은 11% 감소한 110억 2000만 달러를 기록했고 중화권 매출은 29% 급감했으며 주당 순이익은 37센트로 하락했다. 거래량이 2.5배 늘었고 볼린저 하단 이탈 및 RSI 34.2를 기록하여 과매도 국면에 진입했다.
+- **유의**: 52주 저점 대비 +0.1% 수준으로 하락세가 멈추지 않고 추가 하락할 위험이 있다.
 
-### 새로 볼 종목 — Liberty Global Ltd. (LBTYB) · $17.00 (+22.30%)
+### 새로 볼 종목 — A10 Networks, Inc. (ATEN) · $44.19 (+9.08%)
 
-**거래량이 5.9배 폭증하며 22%대 급등**
+**거래량 급증과 강한 상승세**
 
-- **왜**: LBTYB는 거래량이 5.9배 늘어나며 22.30% 급등했고 볼린저 밴드 상단을 강하게 이탈했다. RSI는 83.3으로 과열 국면에 진입해 있으며 52주 위치는 36% 수준이다.
-- **유의**: 새 종목이라 뉴스가 수집되지 않아 상승을 이끈 구체적인 배경을 알 수 없고 RSI 83.3의 과열 상태라 단기 변동성에 주의해야 한다.
+- **왜**: 종가 44.19 USD로 +9.08% 상승하며 52주 고점 대비 -1.2% 수준에 도달했다. 거래량이 2.7배 증가했고 볼린저 상단 이탈과 함께 RSI가 77.0을 기록했다.
+- **유의**: 새 종목이라 뉴스가 수집되지 않아 구체적인 상승 배경을 알기 어렵고 과매수 구간에 있어 단기 조정에 주의해야 한다.
 
 ### 지난 추천 성적
 
-최근 7건 · 상승 5건(71%) · 평균 +2.43%
+최근 7건 · 상승 3건(43%) · 평균 +1.41%
 
 | 추천일 | 구분 | 종목 | 추천 시점 | 현재 | 수익률 |
 | --- | --- | --- | ---: | ---: | ---: |
+| 2026-12-19 | 내 목록에서 | 나이키 B (NKE) | $31.75 | $31.75 | +0.00% |
+| 2026-12-19 | 새로 볼 종목 | Liberty Global Ltd. (LBTYB) | $17.00 | $17.00 | +0.00% |
 | 2026-12-18 | 내 목록에서 | 현대해상 (001450) | ₩44,650 | ₩43,700 | -2.13% |
 | 2026-12-18 | 새로 볼 종목 | CarMax Inc (KMX) | $56.29 | $60.25 | +7.03% |
 | 2026-12-09 | 내 목록에서 | 시스코 시스템즈 (CSCO) | $117.01 | $130.97 | +11.93% |
 | 2026-12-09 | 새로 볼 종목 | Manchester (MANU) | $24.26 | $22.46 | -7.42% |
 | 2026-12-07 | 내 목록에서 | 마이크로소프트 (MSFT) | $450.00 | $452.15 | +0.48% |
-| 2026-12-07 | 새로 볼 종목 | SentinelOne, Inc. (S) | $31.89 | $34.01 | +6.65% |
-| 2026-12-06 | 내 목록에서 | 마이크로소프트 (MSFT) | $450.00 | $452.15 | +0.48% |
 
 _추천 시점 종가 대비 최근 종가입니다. 표본이 적어 참고용입니다._
 
 함께 검토한 후보:
-- CSCO: CVSS 10.0 만점의 최대 심각도 취약점 공표 악재 발생으로 4.59% 상승했으나 주의 필요
-- APP: 거래량 2.2배와 함께 9.25% 상승하며 볼린저 상단 이탈 및 RSI 72.2 기록
-- ONDS: 거래량 1.7배 및 10.90% 상승으로 볼린저 상단 이탈
-- PLTR: 거래량 2.5배와 함께 4.86% 상승하며 볼린저 상단 이탈 및 RSI 67.6 기록
-- ATEN: 거래량 3.1배, 9.08% 상승, RSI 77.0으로 과열권 진입
-- RHP: 거래량 3.1배 증가와 함께 6.20% 하락하며 볼린저 하단 이탈
-- DAN: 거래량 4.0배와 함께 11.67% 상승했으나 볼린저 밴드 내에 위치
-- PRAX: 거래량 3.0배 증가하며 13.10% 하락
+- CSCO: VPN 소프트웨어에서 심각도 10/10의 취약점이 발견되어 악용 경고가 나왔다.
+- APP: 거래량 1.9배, +9.25% 상승하며 볼린저 상단 이탈과 RSI 72.2를 기록했다.
+- ONDS: 거래량 1.5배, +10.90% 상승하며 볼린저 상단을 이탈했다.
+- PLTR: 거래량 2.2배, +4.86% 상승하며 볼린저 상단 이탈 및 RSI 67.6을 기록했다.
+- LBTYB: 거래량 3.9배, +22.30% 급등하며 RSI 83.3과 볼린저 상단을 이탈했다.
+- DAN: 거래량 3.0배, +11.67% 상승했으며 볼린저 밴드 내에 위치한다.
+- RHP: 거래량 2.6배, -6.20% 하락하며 볼린저 하단을 이탈했다.
+- RBRK: 거래량 1.8배, +9.67% 상승하며 볼린저 상단을 이탈했다.
 
 _투자 자문이 아니며, 오늘 살펴볼 이유를 정리한 것입니다. 내 목록 5개, 목록 밖 5개 후보 중에서 골랐습니다. 목록 밖 종목은 뉴스를 수집하지 않아 지표만으로 판단합니다._
 
@@ -312,10 +312,10 @@ _투자 자문이 아니며, 오늘 살펴볼 이유를 정리한 것입니다. 
 가격 데이터만으로 뽑았습니다. 모델을 쓰지 않으므로 추가 비용이 없습니다.
 
 - **상승 상위** — 이오스 에너지(보유 $542.22M, +14.73%), 조비 에비에이션(관심 $3.84B, +12.50%), 드라간플라이(관심 $94.33M, +11.57%), 아이온큐(관심 $17.00B, +11.10%), 온다스 홀딩스(관심 $2.80B, +10.90%)
-- **하락 상위** — 나이키 B(보유 $47.16B, -6.65%), 마이크론(관심 $915.18B, -6.22%), 어플라이드 옵토일렉트로닉스(관심 $3.21B, -4.94%), 에이피알(관심 10.7조, -4.67%), 크레도 테크놀로지(보유 $19.36B, -4.41%)
-- **거래량 급증 (10일 평균 대비)** — 피규어 테크놀로지 솔루션스(관심 $5.99B, 4.4배 · -0.93%), 텍사스 인스트루먼트(관심 $274.04B, 4.3배 · +3.10%), 블랙스톤(관심 $89.88B, 4.2배 · +1.77%), 애플(관심 $4.91T, 3.5배 · +2.75%), 스페이스 익스플로레이션 테크놀로지스(관심 $2.09T, 3.4배 · +1.04%)
-- **52주 신고가 근접 (-3% 이내)** — 시스코 시스템즈(보유 $516.34B, 고점 대비 +0.5%), P&G(관심 $403.94B, 고점 대비 -2.2%)
-- **52주 신저가 근접 (+5% 이내)** — 나이키 B(보유 $47.16B, 저점 대비 -0.7%), DR호튼(관심 $34.91B, 저점 대비 +1.4%), 네이버(관심 23.9조, 저점 대비 +4.0%), 케무어스(관심 $1.65B, 저점 대비 +4.4%)
+- **하락 상위** — 나이키 B(보유 $47.16B, -6.65%), 마이크론(관심 $911.73B, -6.22%), 어플라이드 옵토일렉트로닉스(관심 $3.21B, -4.94%), 에이피알(관심 10.7조, -4.67%), 크레도 테크놀로지(보유 $19.36B, -4.41%)
+- **거래량 급증 (10일 평균 대비)** — 텍사스 인스트루먼트(관심 $274.04B, 3.2배 · +3.10%), 피규어 테크놀로지 솔루션스(관심 $5.99B, 3.2배 · -0.93%), 블랙스톤(관심 $89.88B, 3.1배 · +1.77%), 포스코인터내셔널(관심 8.8조, 3.0배 · +0.70%), 애플(관심 $4.91T, 2.8배 · +2.75%)
+- **52주 신고가 근접 (-3% 이내)** — 시스코 시스템즈(보유 $516.34B, 고점 대비 -1.0%), P&G(관심 $403.94B, 고점 대비 -2.2%)
+- **52주 신저가 근접 (+5% 이내)** — 나이키 B(보유 $47.16B, 저점 대비 +0.1%), DR호튼(관심 $34.91B, 저점 대비 +1.4%), 네이버(관심 23.9조, 저점 대비 +4.0%), 케무어스(관심 $1.65B, 저점 대비 +4.4%)
 - **RSI 과매수 (70 이상)** — 시스코 시스템즈(보유 $516.34B, RSI 76.1), 앱러빈(관심 $162.91B, RSI 72.2)
 
 ## 실적 발표 달력
@@ -328,8 +328,8 @@ _투자 자문이 아니며, 오늘 살펴볼 이유를 정리한 것입니다. 
 | --- | --- | --- | --- | --- | --- | --- |
 |   |   | 1 | 2 | 3 | 4 | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| 13 | 14 | 15 | 16 | 17 | 18 | **19** |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| **20** | 21 | 22 | 23 | 24 | 25 | 26 |
 | 27 | 28 | 29 | 30 | 31 |   |   |
 
 ### 2027년 1월 · 12일 예정
@@ -343,7 +343,7 @@ _투자 자문이 아니며, 오늘 살펴볼 이유를 정리한 것입니다. 
 | 24 | 25<br>`S-Oil` | 26<br>`LMT` | 27<br>`삼성전자` `SK하이닉스` `LS ELE…` +4 | 28<br>`HD현대중공업` `POSCO홀…` `현대로템` +8 | 29<br>`LG전자` `AAPL` `XOM` +4 | 30 |
 | 31 |   |   |   |   |   |   |
 
-가까운 순: 컨스텔레이션 브랜즈(STZ) D-19, 유나이티드헬스 그룹(UNH) D-24, 델타항공(DAL) D-25, 비트마인 이머션 테크놀로지스(BMNR) D-25, JP모건 체이스(JPM) D-26, DR호튼(DHI) D-31
+가까운 순: 컨스텔레이션 브랜즈(STZ) D-18, 유나이티드헬스 그룹(UNH) D-23, 델타항공(DAL) D-24, 비트마인 이머션 테크놀로지스(BMNR) D-24, JP모건 체이스(JPM) D-25, DR호튼(DHI) D-30
 
 ## 배당
 
@@ -383,193 +383,194 @@ _수익률 상위 20종목만 표시했습니다. 전체 78종목._
 ### [보유] 나이키 B (NKE) $31.75 ▼ -6.65%
 
 - %B -0.068 · RSI 34.2 (중립) · 하단 밴드 32.10
-- [Why Is Nike (NYSE:NKE) Stock Falling Today? Revenue Drops 11% as China Sales Plunge 29%](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jVjk5cTYzOVBtVlJDUWFOUWl5d1l6UHdId0RTdElsTjVHTVVOdGZobTl3a2tDNTk4QTd5WkJSYThoNDBmRXV1VmNmWl9vcGRQWXk1UVhmeFFjRWwyTFFSMEVCVnEzNFd0LTk3Rw?oc=5)
-  - Stocks Down Under · 05:56 KST · 단일출처(구글 뉴스 RSS)
-  - 제목만 확보(본문 추출 실패 · 구글복원: HTTPError) · 요약·판단 보류
+- **악재** · ['Nike is pretending that men are women': Clay Travis rips 'woke' Nike for stock hitting 13-year low](https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGhvR09lX2dJa0stMlZlR1IwMDhrWDBrUV82Tzh1YjJNZ1ZSOHNtWlNhdlU0cEVwSkU3VmkwRlBqaGxEMEVvZUpGaElZLV9qN2tvRHFxOGxFT2pLWmRVa2xzSV9fYUlMcUtGOEVRZDRqWml6cC1QZk9NWXA5enpDOG1LSExjZzRRVGNrbGJGUWtkVlZ6TUVIanpxMks5VHV6eFBTRG9raERHbjNyOEl1WlJsbDNiZGJIY05MZHNPUXhnMkNOU3RSeVV4OA?oc=5)
+  - thecomeback.com · 07:46 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 나이키의 주가는 부진한 실적 발표 여파로 금요일 13년 만에 최저치로 마감했다. 회계연도 2분기 매출은 11% 감소한 110억 2000만 달러를 기록했고 중화권 매출은 29% 급감했으며 주당 순이익은 37센트로 하락했다.
+  - 판단: 매출과 순이익의 동반 부진 및 중국 시장에서의 급격한 매출 감소는 나이키의 실적 악화와 투자 심리 위축을 직접적으로 유발한다.
 
 ## 종목별 오늘의 뉴스
 
 _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님._
 
 <details>
-<summary><b>SK하이닉스</b> <code>000660</code> ▼ -1.69% ₩1,224,000 — 호재 1</summary>
+<summary><b>SK하이닉스</b> <code>000660</code> ▼ -1.69% ₩1,224,000 — 약한 호재 1</summary>
 
-- **호재** · [삼성전자·SK하이닉스에 청신호…美 마이크론 “2028년에도 메모리 공급난”](https://news.google.com/rss/articles/CBMibkFVX3lxTE9EME9OWDVScGJwQXhRd0pvNTR0b0ZXTXRzRFVRa2V1eEE5RVFYUmhtejBrODJjNmU5N1NydEo5d2d5dzBhSUdKY1dCUUJSajBlVG5adUNDemtidXltTWZBZ3Biem13NmdKYVlfTlln?oc=5)
-  - 데일리25 · 02:45 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 미국 마이크론의 산제이 메흐로트라 CEO는 AI 산업 성장에 따른 HBM 수요 급증으로 2027년과 2028년에도 메모리 공급 제약이 지속될 것이라고 밝혔다. 마이크론은 2027년 글로벌 HBM 시장 규모가 올해의 약 3배인 2000억달러(약 269조원)에 달할 것으로 예상했으며 이미 2027년 HBM 판매 계약을 완료했다. 이 같은 공급 부족 전망은 메모리 시장을 주도하는 SK하이닉스의 중장기 실적에 긍정적인 요인으로 작용한다.
-  - 판단: 메모리 공급 부족과 HBM 생산에 많은 웨이퍼가 소요되는 구조적 특성으로 인해 SK하이닉스의 가격 결정력과 중장기 실적에 긍정적인 영향을 미친다.
+- **약한 호재** · [원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원](https://n.news.naver.com/mnews/article/092/0002450272)
+  - 지디넷코리아 · 02:45 KST · 교차확인(구글 뉴스 RSS+네이버 금융)
+  - 요약: 원익머트리얼즈는 SK하이닉스와 함께 극자외선 노광 공정에 쓰이는 주석 함유 화합물 및 박막 제조 방법에 대한 특허를 공동 출원했다고 20일 밝혔다. 두 업체가 특허를 공동 출원한 것은 이번이 처음이며 해당 특허는 금속 산화물 레지스트에 적용될 수 있다. 원익머트리얼즈의 3분기 누적 매출은 2834억원, 영업이익은 506억원이다.
+  - 판단: SK하이닉스와의 첫 공동 특허 출원을 통해 향후 차세대 EUV 소재 개발 및 협력 가능성이 높아져 기술 경쟁력 측면에서 긍정적이다.
+  - 유의: 특허 출원이 곧바로 유의미한 매출 성장으로 이어질지는 지켜봐야 한다.
 
 </details>
 
 <details>
-<summary><b>삼성전자</b> <code>005930</code> ▼ -1.66% ₩177,800 — 중립 1</summary>
+<summary><b>삼성전자</b> <code>005930</code> ▼ -1.66% ₩177,800 — 호재 1</summary>
 
-- **중립** · [삼성전자 초기업노조 상대 법적 대응 잇단 제동…시정신청 '각하·기각...](https://n.news.naver.com/mnews/article/031/0001085465)
-  - 아이뉴스24 · 06:00 KST · 교차확인(네이버 금융+구글 뉴스 RSS)
-  - 요약: 삼성전자 디바이스경험(DX) 부문 중심의 동행노조가 제기한 공정대표의무 위반 시정 신청이 경기지방노동위원회에서 일부 각하 및 기각 판정을 받았다. 이번 판정으로 인해 기존 임금협약의 변경이나 시정은 이루어지지 않게 되었다. 28일까지 내년 임단협 교섭창구 단일화 협의가 진행될 예정이다.
-  - 판단: 노조 간 갈등 및 시정 신청이 기각되면서 사법 리스크나 즉각적인 경영상 악영향은 없으나, 향후 임단협 교섭 과정에서 노사 관계 변동성을 주시해야 한다.
-  - 유의: 보유 종목인 삼성전자의 노무 이슈이나, 이번 결정으로 기존 협약 변경이 없어 직접적인 재무적 영향은 제한적이다.
+- **호재** · [150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A ...](https://n.news.naver.com/mnews/article/016/0002739330)
+  - 헤럴드경제 · 07:30 KST · 교차확인(네이버 금융+구글 뉴스 RSS)
+  - 요약: 삼성전자는 미국 국제전자소자학회에서 자체 기술로 구현한 광엔진 연구 결과를 공개했다. 파운드리, 삼성종합기술원, 반도체연구소 등에서 55명의 연구진이 참여해 설계부터 제조·패키징·테스트에 이르는 전 과정을 내재화했다.
+  - 판단: AI 데이터센터 수요에 대응하는 광반도체 및 CPO 사업화 기반을 마련함에 따라 미래 성장 동력 확보 측면에서 긍정적이다.
+  - 유의: 연구 결과 발표 단계로 단기적인 실적 기여도는 제한적일 수 있다.
 
 </details>
 
 <details>
 <summary><b>HD현대중공업</b> <code>329180</code> ▲ +6.69% ₩279,000 — 호재 1</summary>
 
-- **호재** · [경쟁사가 만든 엔진 AS도 따낸다… HD현대, 美 골튼스 인수로 영토 확...](https://n.news.naver.com/mnews/article/366/0001212697)
-  - 조선비즈 · 06:01 KST · 단일출처(네이버 금융)
-  - 요약: HD현대의 계열사 HD현대마린솔루션은 미국 엔진 유지·보수·정비 서비스 회사 골튼스를 인수하기 위해 싱가포르 종속회사에 2억5300만달러(약 3379억원)를 출자하기로 의결했다. 골튼스는 세계 15국에서 매년 5000척 이상 선박의 엔진을 정비하는 회사다. HD현대는 이를 통해 그룹사 엔진을 넘어 다른 제조사 엔진 정비까지 사업 영역을 확장할 계획이다.
-  - 판단: 자회사 HD현대마린솔루션의 글로벌 정비 네트워크 확장을 통해 HD현대 그룹 전반의 애프터서비스(AS) 사업 경쟁력이 강화되며, 궁극적으로 조선 부문과의 시너지를 기대할 수 있다.
+- **호재** · [필리핀 "HD현대重 원해경비함 잔여 4척 2027년 전량 인수"](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yVW4wTk03bF91TGx4NmdnRDAyd1lOMnpSVDZ2TmtCUW1QVUFBSS1DUWZmc0pFVmREampYbC1hZm1sZjR4OWJZS3dfOGxYbEsyaDFad1RsQThlT3lwTy1nS2pIcTFlX2pVcXNyUk1YcXg?oc=5)
+  - 리드경제 · 05:35 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 필리핀 해군이 HD현대중공업에 발주한 2400톤급 술라이만급 원해경비함 잔여 4척의 인도 일정이 기존 2028년에서 2027년으로 앞당겨질 예정이라고 밝혔다. 필리핀 국방부는 2022년 6월 HD현대중공업과 5억7300만달러 규모의 함정 6척 건조 계약을 체결한 바 있다.
+  - 판단: HD현대중공업의 우수한 조기 건조 및 납기 역량이 입증되면서 향후 추가 방산 수주에 긍정적인 영향을 미칠 수 있다.
+  - 유의: 잔여 함정의 실제 인도 시점까지 공정 관리가 차질 없이 이루어져야 한다.
 
 </details>
 
 <details>
-<summary><b>델</b> <code>DELL</code> ▲ +1.28% $354.25 — 약한 악재 1</summary>
+<summary><b>델</b> <code>DELL</code> ▲ +1.28% $354.25 — 중립 1</summary>
 
-- **약한 악재** · [Dell Technologies stock: Morningstar cuts fair value on AI-cycle risk](https://news.google.com/rss/articles/CBMiywFBVV95cUxQem03czBPclBZTExfcTVuc2VkekgzMGFWUVdjYTBwNkNtOG5wVUEtQWZIX01JUjMwb1RTNFZSLWh1LUtGWEdCbm0yLVFRRVdCRWh6eWRDTnpfRUtKSDkwWFFMcEM1U2Z1aTZ1WTNPbWtaM2pTYTVTblVpTjh4X0NlYW5UWlNTdG1pd1R0ck5BdElyWEJhM2NEcE5yRkVsenlaTVVIQzBONTJGNFlDWWFoSGJWaWkzVjBQRmdQUXFZb21sbzVzaWZ3eWVuVQ?oc=5)
-  - AD HOC NEWS · 00:05 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 모닝스타는 2026년 12월 18일 자 보고서에서 인공지능(AI) 사이클과 관련된 리스크를 이유로 델 테크놀로지스의 적정 가치를 하향 조정했다. 델은 기업용 하드웨어, 개인용 컴퓨터, 데이터센터 시스템을 다루는 IT 벤더다. 기록적인 분기 실적으로 인해 추정치는 높아졌으나 AI 사이클에 대한 높은 시장 기대치에 부담이 작용했다.
-  - 판단: AI 인프라 관련 하드웨어 공급업체로서 AI 사이클에 대한 시장의 우려와 적정 가치 하향 조정은 단기적으로 투자 심리에 부정적으로 작용할 수 있다.
+- **중립** · [Dell Is Down 50% Since Its October High. Here's the Price I'd Pay.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXoybFdQT29Lb3pWdEtBOE1pQTFadHIxV0h0aFg1V1ZuOV9iVUV2RnRRUktQdzJpZTJEM3E2UVhWQUxfR3BmamRuWmdHTklDd18tVnBwXzB3ZFhDVnVUUlY2X2p0XzhYckFtQk02ZXlSX3k0ZTVKaGRaaW02cXBkVE11dXM3Z1VZcEtCMzVtZWx6SVZ5SmplVlZ1NkYzZk02NTdqT0FXR0h5Zw?oc=5)
+  - The Motley Fool · 07:00 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 델 테크놀로지스의 주가가 10월 고점 대비 약 50% 하락했으며 올해 연초 대비로는 약 140% 상승했다고 전했다. 델의 매출 성장은 인상적이지만 기술 차별성이 부족하다는 지적도 제기된다.
+  - 판단: 주가 변동성이 크고 주가 하락세가 언급되었으나, 보유 종목에 대한 신규 실적 발표나 펀더멘털 변화를 직접 다룬 내용은 아니다.
+  - 유의: 기사 내용이 주가 등락에 대한 일반적인 평가에 치중되어 있다.
 
 </details>
 
 <details>
-<summary><b>컨스텔레이션 브랜즈</b> <code>STZ</code> ▲ +0.60% $136.55 — 판단보류 1</summary>
+<summary><b>컨스텔레이션 브랜즈</b> <code>STZ</code> ▲ +0.60% $136.55 — 중립 1</summary>
 
-- [Press Clips: Pacifico Cracks the Top 10, Bell’s Adds NA & RTDs & 2 Breweries Announce Closures](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYk5PSy1JQWFzb3A4aVR5bHR5VzF6Y25JRHFFQTNHcXJPNi1BQWVKQUVWR2YyZEYydTFWSTBnNGxiMmg0d05SUllqdXZlVHBXUTV1MzJqTFZjTWdQWlhneG90Q3Q0TFlveGFHUGozUEtsUWlqc1ZiWTk0R0dwRDh1UWVJQWlrNmZHN2s0ZTRGa1hkTTVjNW9CVVc4Q1RFTVREYWR1cnFhSE9pX0taSjdBMW1JVG41S0xGU1pR?oc=5)
-  - Brewbound · 04:00 KST · 단일출처(구글 뉴스 RSS)
+- **중립** · [Trump Admin Maintains Oil, Gas Leasing Ban Near New Mexico's Chaco Canyon](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTThmYkRRMXVIbG54TmJNM1NxTW50b2c1OXJKbEItRzZWUWRVU3o4Zi1scUJ1SXBiT1RmUXV3bG13NV9YQzNjSXdrWVJ6bkdRV3hSYjFwUi16LTFMczNLREszWXRIU0VDRmtPeUxhc2VNU3gxbXBCM29HVXNQZ0piRXI1akdCekNqeUtaUldPTy1MQ0NrT0lsWldjb3ctd2dfQ3QydWl5ZWU1d1JkU0poTFlTSQ?oc=5)
+  - NTD News · 05:15 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 트럼프 행정부는 뉴멕시코주 차코 문화 국립사적지 주변 연방 토지에서의 새로운 석유 및 가스 임대 금지 조치를 유지하기로 했다고 밝혔다. 내무부는 공공 문서를 통해 공원 주변 약 33만 8000에이커에 달하는 지역의 20년 금지 조치를 유지한다고 설명했다.
+  - 판단: 보유 종목인 컨스텔레이션 브랜즈와는 직접적인 관련이 없는 미국 에너지 정책 뉴스이다.
+  - 유의: 보유 종목이 본문에 언급조차 되지 않았다.
+
+</details>
+
+<details>
+<summary><b>퍼스트솔라</b> <code>FSLR</code> ▲ +0.88% $149.51 — 판단보류 1</summary>
+
+- [FSLR 261218 126.00C (FSLR261218C126000) Stock Options Chain | Quotes & News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZF9hM2V2Zjdxb21zaHNWVGpGbThuZHNkRm9XalpTMVlyY08yWXd0VGRrUTJ2U1ZyNld0ZFI0ZWJXYU9ESGdvdW1jSEVhRGVheGFrVmpYQkVaZ09CdUQ3MQ?oc=5)
+  - Moomoo · 00:06 KST · 단일출처(구글 뉴스 RSS)
+  - 제목만 확보(본문 추출 실패 · 구글복원: ValueError) · 요약·판단 보류
+
+</details>
+
+<details>
+<summary><b>컨스텔레이션 에너지</b> <code>CEG</code> ▲ +2.10% $273.67</summary>
+
+- 오늘자 기사 없음 (후보 5건, 과거 기사로 대체하지 않음)
+
+</details>
+
+<details>
+<summary><b>비스트라 에너지</b> <code>VST</code> ▲ +3.22% $139.86 — 판단보류 1</summary>
+
+- [Amazon reportedly plans 12 X-energy reactors at Vistra's Beaver Valley](https://news.google.com/rss/articles/CBMilAFBVV95cUxQREhGRzA4NFozTU5tbldsX3VrUGllYkNfcHpPdjJrOTZYSkVtX3VCanlFQktQU3BuZHdlbjRZb05HMUdGQk9SblJJbm9keWJwQks4NkpTdTNyUk12dTlKWFhBdzdDaWM2c2JPTXY5MnI4Y3hzcDh0a19nQzFCUmdVRFRmX25yeVo0a1ZFZU5XZ0llTTV1?oc=5)
+  - MLQ.ai · 07:18 KST · 단일출처(구글 뉴스 RSS)
   - 제목만 확보(본문 추출 실패 · 구글복원: HTTPError) · 요약·판단 보류
 
 </details>
 
 <details>
-<summary><b>퍼스트솔라</b> <code>FSLR</code> ▲ +0.88% $149.51 — 중립 1</summary>
+<summary><b>이오스 에너지</b> <code>EOSE</code> ▲ +14.73% $1.48 — 중립 1</summary>
 
-- **중립** · [Top Solar Stocks To Add to Your Watchlist - December 18th](https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1RCX0pTb25oR3hLT083RGNnWFo3WWMtYmF4SHJpLU5zWUM1S3A1MkxuNEFhM0tJQlJ6bzNNbzF0aGdJZkVUWmdmSGIyX2hsNHJhY0lqdWhaeExLSDUzb21ySllsN3lSZmdlaFpuSHM4d0ZsVGxRNEc4akljRjRTb3luSmRRMXZWV0x6c0F6TlRKVm5WWlR6MXM2QW1xMWFZWldmZFZpN0g3czBSOVdQSWh0dWI?oc=5)
-  - MarketBeat · 04:15 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 마켓빗의 스크리너 결과 퍼스트솔라(FSLR) 등이 최근 거래대금이 높은 태양광 주식으로 선정되었다. 12월 18일 기준 퍼스트솔라의 주가는 148.52달러로 52주 최고가인 320.95달러 및 이동평균선 아래에서 거래되고 있다. 본문은 단순 종목 스크리닝 결과와 주가 수준을 나열한 내용이다.
-  - 판단: 단순 주가 동향 및 관심 종목 리스트 언급에 불과하여 펀더멘털에 직접적인 영향을 주지 않는다.
-  - 유의: 특정 기업의 실적 발표나 계약 뉴스가 아닌 단순 시황 및 스크리너 언급 기사임.
-
-</details>
-
-<details>
-<summary><b>컨스텔레이션 에너지</b> <code>CEG</code> ▲ +2.10% $273.67 — 중립 1</summary>
-
-- **중립** · [Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEJLRFZBYjNmYUNSTV9LekdhTmZLVW1TeGo0RThIN19jUTU3amhtZUhqcG1tQ2dNZF9TUjA0bzRqNkNKdjktNUxKU3lqY0hJdHN6d0tMZnVWS1l3Z3NyT2s0amMtTG5PWGhxOHhnZUFqdHhjNlhWR3ZXOXVRaEFkWEQyQlpfdmpXNGhXbjFBR1NFcUc4ejY0RmhvN2F2WjFtMmZLQ05FQVVfeUtYaEdIejFPLWtlUXpUQ05mQm1samxZRVlIeGczQ0g4aGo?oc=5)
-  - The Motley Fool · 07:45 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 컨스텔레이션 에너지는 메타, 아마존, 구글 등과 원자력 발전 시설 유지 및 발전 용량 확대를 위한 계약을 체결했다. 이 회사는 미국 최대의 원자력 발전 운영사이나, AI 관련 거래들이 아직 본격적으로 실적에 반영되지는 않은 상태다. 현재 주가는 52주 최고가 대비 30% 하락해 있다.
-  - 판단: 향후 AI 데이터센터 전력 공급원으로서의 성장 잠재력이 있으나, 아직 실적 기여가 가시화되지 않아 단기적으로는 주가 조정을 겪고 있다.
-
-</details>
-
-<details>
-<summary><b>비스트라 에너지</b> <code>VST</code> ▲ +3.22% $139.86 — 중립 1</summary>
-
-- **중립** · [Jefferies Cut Its Vistra Target to $163. It Still Sees 20% Upside](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzc2TWxrbFJ4TG03d3lZY1lCTU1WTWgxZ0NlYk45djFXTnZPVm5nbFRJaEg1Z3czVndHNW9zVG9UYlNvUEZrLV9Ec2FmYW82ZUNzVWNWaWFJLV92bG9fYjJrOVFLc1p1b1RWMXlVVlhiSjc4SFBHbDVwWUFra0pSZkhLNTNvR2xMZE9vQ2xMZzdKeHlySVBHZXFxWm1MRUk4QUtJ?oc=5)
-  - TIKR.com · 06:00 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 제프리스는 12월 15일 비스트라의 목표주가를 166달러에서 163달러로 하향 조정했으나 매수 의견은 유지했다. 비스트라는 텍사스 전력 가격 약세와 선거 우려 등으로 인해 1월 고점 대비 25% 하락했다. 2028년 추정 실적 기준 멀티플은 평년 수준을 유지하고 있다.
-  - 판단: 목표주가 소폭 하향과 전력 가격 약세 우려가 존재하지만 여전히 상승 여력이 평가되고 있어 주가에 미치는 영향은 중립적이다.
-
-</details>
-
-<details>
-<summary><b>이오스 에너지</b> <code>EOSE</code> ▲ +14.73% $1.48 — 호재 1</summary>
-
-- **호재** · [Eos Energy Enterprises (NASDAQ:EOSE) Shares Climb 8.1% - Here's Why](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMU9IakVSOUtiY2VuQjNCcDVrN0VWSFhFTmkwQVk5Q0dUSmdtb19OMjV4QnI1SzFuanJpOEtpVUVZeEFkd2JITFZjRzZ1Zm9jNnJSM2lVcVIwbW9RdmpKYkhlUUd1Sk1CMFV1NkN2eERaZGRRRnFxdTBBdm01SkZtdVZvNUZNWDJ1Z2VWclk4bVpQMUpXTUNkUW85YnpWVk9TVXR5WHp6MjdaRkV5MWduLVJYM0lZdjNZQnZHMw?oc=5)
-  - MarketBeat · 02:54 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 이오스 에너지 엔터프라이즈(EOSE)의 주가는 12월 18일 금요일 거래에서 8.1% 상승하여 1.394달러를 기록했다. 회사는 분기 실적에서 주당 0.17달러의 손실과 8,273만 달러의 매출을 기록해 시장 예상치를 상회했다. 매출은 전년 동기 대비 171.1% 증가했다.
-  - 판단: 예상을 뛰어넘는 매출 급증과 실적 호조는 기업의 성장성에 대한 시장의 신뢰를 높여 주가 상승을 견인한다.
-  - 유의: 거래량이 평균 대비 낮은 수준이었으며 일부 증권사에서 목표주가를 낮춘 점은 유의해야 한다.
+- **중립** · [Eos Energy Enterprises (EOSE) Stock Could Be Undervalued Despite Its 89% Slump](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemIxV2p0VWR4TlJ0MmVXckdsRDMtaXFBdFhPei0wVUhjU1k5YlNSX3pqTFpTcm1ESXNaOTE5SG1mNWdCWXJHTE9oSGxERFljcHFmQmJIUlVWUVJOYXBaV2FDUzVIVldpbWpfNWg0SldZd3NkU21fQTVBbF9EWng0NkxKM2EyanpwaVM3NDVsdDBOZ29YX3BaZEl6eTV1OGJ0c3JsXzY2TWRGSlliQllYYmtRb0t3MEVjbXp1U004RTVJVUJMQlpFaV9EMUFzeE1LQWNBcW5tSlFLWXp6TzQ40gHkAUFVX3lxTE9taWljYW95ZmxPdEZLekxvb2Q0R1FzN0hDdHk3YVMycEE1WU9FUldBN05EQnI2X0xpUzZDQVA1bDM0QzYxMERZMFhkenl4U0JmVjR0X1cyaDAtNGhZOXpMSF9RQnBES2t4Vi1peGdVdFpaM19vbHlkOUNpbENfRWJZZDFYeG5kSV96dmNBa1RnWUxXODU4TGJaalIyenFfcEdIRDhYc1pCS3UxQzNwSUFRVU9ydEZBQUl3eVl3eTVobjNLMWZHMnNZSkRocDJsX0FBdEk1eTEydlhEdzZ2VFB5TUlBNA?oc=5)
+  - Simply Wall St · 04:12 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 이오스 에너지 엔터프라이즈의 주가는 지난 1년간 88.7% 하락했으며 현재 밸류에이션이 저평가되었는지가 시장의 화두다. 회사의 비즈니스 모델은 에너지 저장 프로젝트를 꾸준한 매출로 전환하는 데 의존하고 있다.
+  - 판단: 주가 급락과 실적 전망에 대한 일반적인 분석을 다루고 있으나 새로운 실적 수치나 계약 소식은 포함되지 않았다.
+  - 유의: 단순 주가 하락에 대한 분석 기사로 구체적인 호재나 악재 요인이 부족하다.
 
 </details>
 
 <details>
 <summary><b>알먼티</b> <code>ALM</code> ▼ -0.25% $7.90</summary>
 
-- 오늘자 기사 없음 (후보 3건, 과거 기사로 대체하지 않음)
+- 오늘자 기사 없음 (후보 0건, 과거 기사로 대체하지 않음)
 
 </details>
 
 <details>
-<summary><b>크레도 테크놀로지</b> <code>CRDO</code> ▼ -4.41% $102.41 — 약한 악재 1</summary>
+<summary><b>크레도 테크놀로지</b> <code>CRDO</code> ▼ -4.41% $102.41 — 중립 1</summary>
 
-- **약한 악재** · [Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS3RjVVdCdTk4b0dnV0NqejVaSHFzVHBQVU0ycklFc3EyUnpLUE1kS0NFTzdRa3lyaEhOc2RjNzBUc1B4dGV4YjAwNkU0Mm5XQVBpSzVWYkdieUdwWjZvNEhiVGF0UmhpREhoYnRrLXNJNVJTbUJydlQySEQ0ZXlRNXhzakFQLXhhejF5Wk92eWk5a2ttcXFzQ0RoWWtvMEtYQmgxdnVGZTZnNEMwb2hNU1RhblZrREZJOWJXOE1QWnA?oc=5)
-  - TIKR.com · 07:25 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 마이크론의 680억 달러 매출 전망 발표로 AI 칩 랠리 고점 우려가 제기되면서 크레도 테크놀로지 주가는 5% 하락했다. 본문에서는 크레도가 메모리를 판매하지 않으며 마이크론보다 빠른 성장이 예상된다고 언급했다.
-  - 판단: 마이크론 실적 전망에 연동된 AI 섹터 전반의 투자 심리 악화로 인해 단기 주가 하락 압력을 받았다.
-  - 유의: 크레도 자체의 펀더멘털 이슈가 아니며 마이크론과 사업 모델이 다르다는 점이 반대 해석의 여지를 준다.
+- **중립** · [Did AI Optics Optimism Just Shift Credo Technology Group Holding's (CRDO) Investment Narrative?](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNW0wTzY1SVlCdklzVUZyV0JpZEhmMEMwZlpUbUMtaVJGc0JLS3NGOHppcXI3UTloVWgtdXgzRC0yVUtUNHRsa1lMQWxUa3BrblRyX0ZUZEVDbGtPeW5lUWZlVEQxQk5Zdk9ZX29kVmJMVnlXanhaa1hfUzJHUXdPTjA3eEVYa1pydERVSVAtajhPRi1lLUJsUERJaEgzVEVQa1ZmYldISjF3NC12ZmxOQXVWLW1WYzJISVpFdzhrbWoybmxCYXdpLWNIb01waE56LW9Vbm1NOGdaOHJMODV6Vy1uN1Nxa0ZHb0Y00gHwAUFVX3lxTFBpS2JUam1CdHNEWkpuWnY2M2dqTm0xek5UeU9XSnJFRkFheGtPWFE3QlRKbllBYmNiU1k2Uzk3YlFvcEhZa1RBeDUzU1k5YW1JdjBuU3g4MklJU3gyUUFYQVAwMko0V1oyVWtpMTQ4V2lPT1NLLXVpaVVoQVo4YUtfU0I0R2RhbWdaSjZSRk5ZaURYWUt0c2EyM1RWUW1TU0k0Y0hQM2RNd2lEcGx1eDhHOGJLU1hjWnlGOWpGLXFSakFOYy1PRXdvV2Z5VGdxYzhkYVg5aUFWV21GUTc4aVZsQUxkTU9KcmxYS0hWek9rSg?oc=5)
+  - Simply Wall St · 07:09 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 최근 보고서에 따르면 크레도 테크놀로지는 AI 데이터센터용 고속 광 및 전기 연결 장치 공급 역할을 맡고 있다. 시장에서는 광 인터커넥트 아키텍처에 대한 강한 수요를 보이고 있으나 소수 고객 집중도와 경쟁 심화에 대한 우려도 존재한다.
+  - 판단: AI 데이터센터 광 반도체 수요 증가와 경쟁 심화 요인이 동시에 작용하여 단기 방향성을 예단하기 어렵다.
+  - 유의: 고객 다변화와 마진 방어 여부에 따라 실적 영향이 달라질 수 있다.
 
 </details>
 
 <details>
-<summary><b>알파벳 A</b> <code>GOOGL</code> ▲ +0.92% $282.49 — 판단보류 1</summary>
+<summary><b>알파벳 A</b> <code>GOOGL</code> ▲ +0.92% $282.49 — 중립 1</summary>
 
-- [Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZDBmLWFhOUM4VUtxRnBPU1VnT0hJTTN2Uk5MSWZta0hDbV9yWjc5MjNJWHdmR2VQaDNjdEVidnpBRHA0dE1IY3FucUgydXNNdWpKekd1VXJ2UHk2MWplWmYzdnFodWVpYkVLcUs4czk5ZjNTWkFyczdIOEVXeUxlaXdxak9mbURaYUhhc3JJZm9iMWpEaVhLUVd4bWxhRC0zbDRueGxobXdFSjNqMnM5ZmhTN2VKeHBEUy12Yk1MajV1QkhhZ25j?oc=5)
-  - Barchart.com · 05:42 KST · 단일출처(구글 뉴스 RSS)
-  - 제목만 확보(본문 추출 실패 · 구글복원: ValueError) · 요약·판단 보류
+- **중립** · [Alphabet Inc. (GOOA.VI) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVDVhLXFzY2Nva0xCZzUxUFBSY3pLX1E0MEdpNURBeXVKOVNXR0NBQy1Ncm9rSjZ0aDViV1hPLVNpX0hsTUo4dkd4N21yYWJHdTJRbDRn?oc=5)
+  - Yahoo! Finance Canada · 04:23 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 알파벳은 미국, 유럽, 아시아 등 전 세계에서 구글 서비스, 구글 클라우드, 기타 베츠 부문을 통해 다양한 플랫폼과 제품을 제공한다. 구글 서비스에는 검색, 유튜브, 안드로이드, 광고 등이 포함되며 구글 클라우드는 AI 인프라와 제미니 등을 제공한다.
+  - 판단: 기업의 일반적인 사업 구조를 소개하는 개요성 기사로 주가에 미치는 직접적인 영향은 없다.
+  - 유의: 새로운 사건이나 실적 발표가 포함되지 않은 단순 기업 소개 자료이다.
 
 </details>
 
 <details>
 <summary><b>시스코 시스템즈</b> <code>CSCO</code> ▲ +4.59% $130.97 — 악재 1</summary>
 
-- **악재** · [Cisco Systems (CSCO) Warns Of Active Exploitation Of A CVSS 10 Firewall Flaw](https://news.google.com/rss/articles/CBMihwFBVV95cUxONEVPMHJwMzZUWHpNMUVVOV96NmJmelFIX1Zwc1BrYjVQakZBWURDSndoQTdiMGlkd3dzb19JNGk1aDBhVC1kc2lLWTFEekNqakNMRzNxU3A1eWE1RUdnOTUwY3BUQTRCeEtpWW9CaXNMOUktYmpaNUxscGpZV05hcVNSdWFSNTQ?oc=5)
-  - Yahoo Finance Singapore · 08:15 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 시스코 시스템즈는 Secure Firewall ASA 및 FTD 소프트웨어에서 CVSS 10.0 만점의 최대 심각도 취약점이 발견되어 현재 활발한 공격을 받고 있다고 공표했다. 이 취약점은 원격 코드 실행을 허용하며 아직 우회 방안이 없어 즉각적인 소프트웨어 업그레이드가 요구된다.
-  - 판단: 보안 제품의 치명적인 취약점 노출 및 활성 공격으로 인해 기업 평판 훼손 및 긴급 대응 비용 발생 등 부정적 영향이 우려된다.
+- **악재** · [Cisco warns of a 10/10 firewall flaw—and attackers are already using it](https://news.google.com/rss/articles/CBMiREFVX3lxTE9YOEVIbEhleG9KcU9mZU5qYXQwQjNBQjFBcG84enpEbmttYXF2cU1nam1CN0gyTG9CdXZvd1BxUm56dnBJ?oc=5)
+  - Digg · 06:49 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 시스코는 ASA 및 FTD VPN 소프트웨어에서 심각도 10/10의 취약점인 CVE-2026-131524가 발견되어 공격자들이 이미 이를 악용하고 있다고 경고했다. 이번 취약점은 인증 없는 원격 공격자가 루트 권한으로 코드를 실행하여 방화벽을 완전히 장악할 수 있게 하며 우회 해결책이 없는 상태이다.
+  - 판단: 보안 제품의 치명적인 취약점 노출과 실제 공격 악용은 시스코의 제품 신뢰도에 타격을 주며 향후 패치 적용 및 고객 지원 비용 증가로 이어질 수 있다.
 
 </details>
 
 <details>
 <summary><b>버티브 홀딩스</b> <code>VRT</code> ▲ +0.78% $191.81 — 중립 1</summary>
 
-- **중립** · [Vertiv HR Chief Poncheri Accrues 4.82 Dividend-Equivalent Units](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbTI3akV5OGJYa1lXVGZfc3BWZ2dqdko0MC01aE1wXzFDZmhLS0RFYU1ORjVMYVhXNHljWWFRMXpaT2NlWkZ6TGZEMHhrOWpiYlBFcUdRRVF6RHg2N1NmQlF2ckcyMnl5NmFNY1FETzhvdDJmQTBOUExGeUFlQmNuMkp1bEdOdkl3Q1dvcDdTMmpZRldsX2RCNDNFVHpZN0FOX3NkSEpQNkRRS0pScmd1YQ?oc=5)
-  - StockTitan · 06:31 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 기사 본문은 라이프엠디, E-홈, 내비언트, 주피터 뉴로사이언스, 포스트 홀딩스 등 다른 기업들의 소식을 다루고 있다. 보유 종목인 버티브 홀딩스는 제목에 HR 책임자의 배당 상당 단위 취득 내용만 나오고 본문에는 언급이 없다.
-  - 판단: 보유 종목인 버티브 홀딩스의 실적이나 사업에 직접적인 영향을 미치는 핵심 내용이 본문에 존재하지 않는다.
-  - 유의: 본문에 버티브 홀딩스에 대한 실질적인 기사 내용이 없고 타사 소식만 나열된 광고성 또는 모음 기사이다.
+- **중립** · [VERTIV HOL.CL A DL-,0001 (VRT-USD.SW) Q1 FY2026 earnings call transcript](https://news.google.com/rss/articles/CBMingFBVV95cUxQUmJHTXhxWGRiRzNKUXJ0cEV0RW4zbDVaaktKaFpJNC0tcDJiM0dKWWpNOFpWM21yazNkRmw5LWU3ZnQ4dWRnNG83d2h3bXZhaTRBOE1DVFBFWW4tSXBoQkxpVmhLTkZVOWJoMjIyVFBtdXQ1eDZJMUJDMl8yS2Ruc0ZKcmxWV0lKRUJZcFRDNUNrRi1hR25lc3QxREMwQQ?oc=5)
+  - Yahoo Finance · 02:48 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 버티브 홀딩스의 2026년 1회 실적 컨퍼런스 콜 안내문으로, 운영자 소개와 실적 발표 시작을 알리고 있다.
+  - 판단: 본문은 단순한 실적 발표 컨퍼런스 콜 안내문이며 유료 구독이 필요해 구체적인 실적 수치가 포함되어 있지 않아 주가에 직접적인 영향을 주기 어렵다.
+  - 유의: 본문이 사이트 안내문 및 구독 유도 문구로만 이루어져 있어 기사 내용이 없다.
 
 </details>
 
 <details>
-<summary><b>록히드마틴</b> <code>LMT</code> ▲ +3.18% $601.16 — 중립 1</summary>
+<summary><b>록히드마틴</b> <code>LMT</code> ▲ +3.18% $601.16 — 호재 1</summary>
 
-- **중립** · [General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ25RaG9ocDRHN2hfcm8tbDN6UWhaU0tqc0lnSUpGSUNSb3lXREZ5YWl4aVlrMUlrWFpWLU84NU90dkJUVFhZMlo4WUJ3c05HX3BMaTZNNnZCQ2lwbVpRWEtSTUlzcDZhYjYxR2lMR2diT2xvQk53ME1fMkRHNW41dlhycUo3THlNYnRJWTcwc2RySkExbFlSYlFneGllOXI1S2RaY1VHZnZpUmVETFVRazltSl84SnpjWVVCb1VTeUFEeFFsYnVGOWpnNHhCY0xOb3MteU1reS1WRC1May1mNnJNeEJYS2ZyeW1wVTl6NA?oc=5)
-  - 24/7 Wall St. · 03:17 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 모건스탠리의 투자의견 하향 조정을 받은 제너럴 다이내믹스와 달리 록히드마틴은 분기 배당금을 주당 3.60달러로 인상하며 24년 연속 배당 증가 행진을 이어갔다. 두 방위산업체는 정부 예산과 장기 계약에 의존하고 있다.
-  - 판단: 록히드마틴은 배당 성장 지속으로 주주환원 측면의 안정성이 부각되었으나, 본문은 타사와의 비교 중심이어서 직접적인 신규 계약이나 실적 변화를 일으키지는 않는다.
-  - 유의: 경쟁사인 제너럴 다이내믹스의 등급 강하 뉴스가 섞여 있어 방위산업 전반의 투자 심리를 종합적으로 보아야 한다.
-
-</details>
-
-<details>
-<summary><b>마이크로소프트</b> <code>MSFT</code> ▲ +2.95% $452.15 — 약한 호재 1</summary>
-
-- **약한 호재** · [Citi Cuts Microsoft Stock Target to $650 but Remains Bullish](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnR5QmF3dGd4aHBHR20taHlHbUh5Rk5wNG42VGhmVGNndUJfdWVQQTNKYVhJRjZKWjNPcURiOVBOTlVIY3lSMlRJQmZCWWRnaERET1BnNFVGemd1bmM2Zk9ZMVAzTFlJaUttcVdWd2ltUnZrQ1N2bVFWV3U4RmlUQVlmSU5vOUs3Wkh3enhhSmJuVFFNZVJvV3NMU2thZjliM1l4SUlJRTJLSWpXeG1uM05rSnVBR2xlTk1B?oc=5)
-  - TradingView · 03:09 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 씨티는 마이크로소프트의 목표주가를 680달러에서 650달러로 낮추었으나 2027년 잠재력을 언급하며 장기적 강세 전망을 유지했다. 11월 아웃웃 장애로 상업용 클라우드 성장률 전망치를 일부 하향했음에도 전체 클라우드 매출과 사이버 보안 부문은 높은 성장을 보이고 있다.
-  - 판단: 단기 목표가 하향은 부담이나 장기 성장 전망과 견조한 클라우드 및 보안 부문 실적이 주가의 하방을 지지하는 복합적 요인으로 작용한다.
-  - 유의: 단기 목표가 인하와 11월 아웃사이드 장애에 따른 클라우드 성장률 추정치 하향 조정이 존재한다.
+- **호재** · [General Dynamics falls after Morgan Stanley downgrade as Lockheed Martin raises dividend](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHhILVlNUElsbjJqLTU5RGYzUXViaUFRa0pjX3VHaWNWQ1d4SEhVNEp6dTh3NlN3Szg4cXFvLXdtdlNPMDItYlhDb2hKRkhQbFlLM3R4cnJuZUhIWjU5MnNIY0xQMlNCN191ak8tdm4xRHRYeERmMlpQZ21PNVdxSEd6M0xSRHVwcTQtZHRJbkNpcVk1b18tS1dWWkNxMndWcFk5OWZrdGZENkxKcXU0dDd4MGV1RHoyN3VkWUh1WWVNRWp5QlE?oc=5)
+  - JournalArta · 00:26 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 모건스탠리가 제너럴 다이내믹스를 매도 등급으로 하향 조정한 반면, 록히드마틴은 분기 배당금을 주당 3.60달러로 인상하며 24년 연속 연간 배당금 성장 기록을 연장했다.
+  - 판단: 록히드마틴의 배당금 인상과 주주 환원 정책 강화는 투자자들에게 긍정적인 신호로 작용하여 주가에 호재가 된다.
 
 </details>
 
 <details>
-<summary><b>나이키 B</b> <code>NKE</code> ▼ -6.65% $31.75 — 판단보류 1</summary>
+<summary><b>마이크로소프트</b> <code>MSFT</code> ▲ +2.95% $452.15 — 호재 1</summary>
 
-- [Why Is Nike (NYSE:NKE) Stock Falling Today? Revenue Drops 11% as China Sales Plunge 29%](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jVjk5cTYzOVBtVlJDUWFOUWl5d1l6UHdId0RTdElsTjVHTVVOdGZobTl3a2tDNTk4QTd5WkJSYThoNDBmRXV1VmNmWl9vcGRQWXk1UVhmeFFjRWwyTFFSMEVCVnEzNFd0LTk3Rw?oc=5)
-  - Stocks Down Under · 05:56 KST · 단일출처(구글 뉴스 RSS)
-  - 제목만 확보(본문 추출 실패 · 구글복원: HTTPError) · 요약·판단 보류
+- **호재** · [What Microsoft Stock's Analyst Upgrades Mean For Shareholders](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW43OFA3X1MzZ1lrbWdadTdmVWFEdWNFSEN4cTNMRDRSRkRkejAyNEp0SXJCNlNGNXRQUjB2ZDFkS0FtX1FvRkpvV0Y5VUxOZUZtTDloQS1MMXBzaHBKRVB2NjFVZTFZLU1vNjlKbHMyWWJjRENBNzBldDdnbVJPbEtacE5xZUpvX1RSa05mbVpOS2JFT19XTWR4ZmxySVRZSVRLYnViRHBmZ0xfMlhvc1R0ZHAzeDR3c1ZfX2luQ1QzMGNoM0Zv0gHMAUFVX3lxTE9tVHBIandxeVJ6M2pQUUlGNU1EbkpVQU5aRmQ4V0ZJR0pUbms4el9NdzZLMGIwdWhZZXlwZ2huNHNZZXhLcWc0Sk1QS0tFU01kUDN5azNlUU9LV3hVVXp0cUxHNXJYWWl3SkdHblNOQjFRRmpCbXpxQ1V2ZmNRa1k0eXIyVzJpVkZJVndNdjdHYzhHWHBnNkpVV3RiSEUxcGFBNGFla3p6dml4UnJ5MTg5eDhBM1ZXUVJLb1BaZUN1MTlyX09DSXlWbG9RUA?oc=5)
+  - Simply Wall St · 01:11 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 모건스탠리를 비롯한 대형 은행들은 마이크로소프트의 강력한 애저(Azure) 모멘텀, 코파일럿 채택 증가, 사이버보안 및 데이터센터 투자 지출을 강조했다. 마이크로소프트는 막대한 인공지능(AI) 인프라 투자를 지속하면서도 탄탄한 영업 현금 흐름을 창출하는 능력을 보여주고 있다.
+  - 판단: 주요 투자 기관들이 클라우드와 AI 사업의 성장을 긍정적으로 평가하고 있어 마이크로소프트의 실적 성장 기대감과 주가에 긍정적인 영향을 미친다.
 
 </details>
 
 <details>
-<summary><b>노보노디스크 ADR</b> <code>NVO</code> ▼ -4.28% $38.49 — 중립 1</summary>
+<summary><b>나이키 B</b> <code>NKE</code> ▼ -6.65% $31.75 — 악재 1</summary>
 
-- **중립** · [Novo Nordisk AS (NVO)'s True Worth: A Complete Analysis of Its Market Value](https://news.google.com/rss/articles/CBMirwFBVV95cUxPXy0wSHFlZ3JodVQ1OERTb1U4M1VBTmtOTXVOU2MwWVptNk1BVnVwNTVJQ0RjcnctWnJqNGx1UGEyREp4LWlLdVFzbU8wNHBJb1dtcXczYlk4MDdmVklPaUNXX0hqa25aLUl0UEp1T09YLXZyTUsxbUt5NDRhYkVtU0doMTlxaEw2dl8wVW9kVkxkdVdvNGRNVzRCRnVVdThDb3dCa19UWENKX205OVpj?oc=5)
-  - GuruFocus · 08:02 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 노보노디스크(NVO)의 주가는 단기 거래일 기준 4.28%, 최근 3개월간 10.99% 하락하여 2026년 12월 18일 기준 38.49달러를 기록했다. 해당 분석 기사는 회사의 주당순이익(EPS) 3.97달러와 시가총액 1,696억 달러를 바탕으로 내재 가치와 저평가 여부를 검토하고 있다.
-  - 판단: 주가 하락에 따른 밸류에이션 분석 내용을 제공할 뿐 기업의 신약 승인이나 실적 발표 같은 새로운 모멘텀은 포함되어 있지 않다.
-  - 유의: 과거 주가 하락 추세에 대한 일반적인 가치 평가 분석 기사이며 향후 주가 방향을 직접 유발하는 사건은 없다.
+- **악재** · ['Nike is pretending that men are women': Clay Travis rips 'woke' Nike for stock hitting 13-year low](https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGhvR09lX2dJa0stMlZlR1IwMDhrWDBrUV82Tzh1YjJNZ1ZSOHNtWlNhdlU0cEVwSkU3VmkwRlBqaGxEMEVvZUpGaElZLV9qN2tvRHFxOGxFT2pLWmRVa2xzSV9fYUlMcUtGOEVRZDRqWml6cC1QZk9NWXA5enpDOG1LSExjZzRRVGNrbGJGUWtkVlZ6TUVIanpxMks5VHV6eFBTRG9raERHbjNyOEl1WlJsbDNiZGJIY05MZHNPUXhnMkNOU3RSeVV4OA?oc=5)
+  - thecomeback.com · 07:46 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 나이키의 주가는 부진한 실적 발표 여파로 금요일 13년 만에 최저치로 마감했다. 회계연도 2분기 매출은 11% 감소한 110억 2000만 달러를 기록했고 중화권 매출은 29% 급감했으며 주당 순이익은 37센트로 하락했다.
+  - 판단: 매출과 순이익의 동반 부진 및 중국 시장에서의 급격한 매출 감소는 나이키의 실적 악화와 투자 심리 위축을 직접적으로 유발한다.
+
+</details>
+
+<details>
+<summary><b>노보노디스크 ADR</b> <code>NVO</code> ▼ -4.28% $38.49 — 약한 악재 1</summary>
+
+- **약한 악재** · [Glemway Misses the Bar Against Zepbound, So Novo Nordisk Leans on the Price Tag](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOajZUZTJBelRSUlZaTF9vZjdmbEF6R211TlRNX0I2RlN3QVdjQURUTVRyUTFMN1NwSzhxX3Q1ZEJmN3JEX2NBVWRzQmxuM0g5Sk84Um51OTlJVFpJTVdlNnZ6NGE0dDJGdUVlOEFSeG85OFV0TVJFTXJ3d2lxbUxxVXRKUzlFTGtQR1hFTEtvbTRLR2tpeFdoS2lSR1NJc1hKa3VZc0NQUU1hdVF0N1BBTlJBYzBKZ1RYTV9iMmlONUI0MkJobkwzZ1VYRFdMM2NrQ3dVM0JPQ1QySzFIVm5aUWlpZ24?oc=5)
+  - AD HOC NEWS · 02:52 KST · 단일출처(구글 뉴스 RSS)
+  - 요약: 노보노디스크의 새로 승인받은 비만 치료제 글렘웨이가 임상에서 일라이릴리의 제폽바운드 대비 우수한 체중 감량 효과를 증명하지 못해 미국 출시를 앞두고 임상적 우위 대신 가격 경쟁에 의존하게 되었다. FDA는 성인의 체중 감량을 위해 글렘웨이를 승인했으며 REDEFINE 1 임상 시험에서 22.7%의 체중 감량 효과를 보였다.
+  - 판단: 경쟁사인 일라이릴리 제품 대비 임상적 우월성을 입증하지 못하면서 향후 비만 치료제 시장에서의 마켓셰어 확대와 마진율 방어에 부담으로 작용할 수 있다.
+  - 유의: 글렘웨이 자체의 체중 감량 효과나 FDA 승인 사실 자체는 긍정적이나 경쟁사 제품과의 비교 열위가 부각되었다.
 
 </details>
 
@@ -579,7 +580,7 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 - NXT 종가는 넥스트레이드(ATS) 최종 체결가로, 등락률로 역산한 전일 종가가 KRX 전일 종가와 맞을 때만 표시합니다.
 - 해외 종가는 Yahoo 단일 출처이며 독립 검증한 값이 아닙니다.
 - 시장 현지 날짜 기준 당일 일봉은 제외합니다. 실시간·시간외 가격이 아닙니다.
-- 오늘 뉴스 17건 중 교차확인 1건, 본문 확보 14건. 본문을 못 읽은 기사는 요약·판단하지 않습니다.
+- 오늘 뉴스 16건 중 교차확인 2건, 본문 확보 14건. 본문을 못 읽은 기사는 요약·판단하지 않습니다.
 - RSI(14)는 와일더 방식, 볼린저밴드는 이동평균 20일·표준편차 2배(모집단 기준)이며 종가와 같은 데이터로 최근 약 100거래일을 써서 계산합니다. 국내는 KRX 종가 기준입니다.
 - 지표는 참고용이며 투자 자문이 아닙니다.
 
