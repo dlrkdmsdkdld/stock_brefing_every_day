@@ -1,17 +1,105 @@
 {
-  "generated_at": "2026-12-22T11:16:36+09:00",
+  "generated_at": "2026-12-23T09:37:43+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 5051,
-    "output_tokens": 2330
+    "input_tokens": 4371,
+    "output_tokens": 2168
   },
   "skipped": {
-    "본문없음": 5,
+    "본문없음": 7,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "4950만달러투자sk하이닉스ai데이터센터테스트베드짓는다": {
+      "title": "'4950만달러 투자' SK하이닉스, AI 데이터센터 테스트베드 짓는다",
+      "holding": "SK하이닉스",
+      "stance": "호재",
+      "summary": "SK하이닉스가 4950만달러를 투자해 미국 실리콘밸리 산호세 남부에 연면적 약 3100평 규모의 AI 데이터센터 테스트베드인 'SK AI 테스트베드'를 조성한다. 이 시설은 엔비디아와 AMD 등의 GPU를 활용해 1~5㎿급 환경에서 차세대 HBM 등 AI 메모리의 성능을 검증하고 최적의 조합을 도출하는 R&D 거점으로 활용된다.",
+      "impact": "실리콘밸리에 고객 맞춤형 실증 인프라를 구축함으로써 주요 AI 칩셋 제조사들과의 협업을 강화하고 차세대 HBM 등 고부가가치 제품의 완성도와 경쟁력을 높여 장기적인 실적에 긍정적인 영향을 미친다.",
+      "caution": ""
+    },
+    "반도체주급락에도코스피상승출발삼성전자하이닉스강세": {
+      "title": "美반도체주 급락에도 코스피 상승 출발…삼성전자·하이닉스 강세",
+      "holding": "삼성전자",
+      "stance": "약한 호재",
+      "summary": "미국발 반도체주 악재로 뉴욕증시가 하락했음에도 국내 코스피지수는 27.23포인트 상승 출발하며 반등세를 보였다. 특히 삼성전자가 2.91%, SK하이닉스가 2.12% 오르며 지수 상승을 이끌었고 외국인의 순매수세가 유입됐다.",
+      "impact": "미국의 대중국 수출통제 우려와 엔비디아 신용등급 강하 등의 악재가 이미 선반영된 상태에서 저가 매수세가 유입되어 삼성전자 주가 반등과 투자심리 회복에 기여했다.",
+      "caution": "미·중 반도체 갈등 격화 및 미국 반도체주 약세라는 거시적 하방 압력이 여전히 존재하므로 추세적 상승으로 확신하기에는 제한이 있다."
+    },
+    "정기선회장특수선위해동분서주hd현대약한고리기지개켜나": {
+      "title": "정기선 회장, 특수선 위해 동분서주…HD현대 '약한 고리' 기지개 켜나",
+      "holding": "HD현대중공업",
+      "stance": "약한 악재",
+      "summary": "HD현대의 11월 누계 수주 목표는 초과 달성했으나 조선 부문 계열사 중 HD현대중공업의 특수선 사업 연간 수주 목표 달성률은 15.3%에 그쳤다. 2024년과 2025년에 이어 함정 사업 수주가 부진한 흐름을 보이고 있다.",
+      "impact": "상선 부문의 호조로 전체 목표는 채웠으나 특수선 사업의 수주 정체가 지속되면서 사업 포트폴리오 다변화 전략에 부담으로 작용할 수 있다.",
+      "caution": "페루와 캐나다 등 해외 함정 수주 관련 논의가 이어지고 있어 향후 추가 수주 성과에 따라 반등할 여지가 있다."
+    },
+    "delltechnologiesnysedellsharesdown2hereswhathappened": {
+      "title": "Dell Technologies (NYSE:DELL) Shares Down 2% - Here's What Happened",
+      "holding": "델",
+      "stance": "약한 악재",
+      "summary": "델 테크놀로지스(DELL) 주가는 화요일 거래에서 약 2% 하락해 335.33달러를 기록했으며 거래량은 평균치를 밑돌았다. 구체적인 기업별 악재는 확인되지 않았으나 AI 서버 경제성에 대한 우려가 하락 요인으로 거론됐다.",
+      "impact": "AI 서버 수익성과 관련된 시장의 우려가 주가에 단기적인 조정을 유발하며 투자 심리에 부정적인 영향을 미쳤다.",
+      "caution": "직전 분기 매출은 549.4억달러로 전년 동기 대비 103.3% 증가하며 예상치를 상회했고 애널리스트들의 컨센서스는 'Moderate Buy'를 유지하고 있다."
+    },
+    "constellationbrandsstzreaffirmsguidancefollowingaresetinitsfairvaluestory": {
+      "title": "Constellation Brands (STZ) Reaffirms Guidance Following A Reset In Its Fair Value Story",
+      "holding": "컨스텔레이션 브랜즈",
+      "stance": "중립",
+      "summary": "컨스텔레이션 브랜즈(STZ)는 2027년 2월 마감 회계연도의 실적 가이던스를 재확인했으며 맥주 마진 기대치와 최근 판매 모멘텀에 대한 자신감을 나타냈다. 최근 7일간 주가는 5.04% 하락하는 등 주가 상승세가 다소 냉각되는 모습을 보였다.",
+      "impact": "회사가 가이던스를 재확인했으나 단기 주가 수익률이 조정을 받으면서 투자자들의 기대감이 재평가되는 국면에 있다.",
+      "caution": ""
+    },
+    "firstsolarincmarketcapnasdaqfslr": {
+      "title": "First Solar, Inc. Market Cap – NASDAQ:FSLR",
+      "holding": "퍼스트솔라",
+      "stance": "중립",
+      "summary": "2026년 12월 23일 기준 퍼스트솔라의 시가총액은 164억 6000만 달러를 기록했다. 해당 문서는 시가총액 데이터와 관련 주가 정보 제공처를 안내하는 안내문이다.",
+      "impact": "기업의 구체적인 실적 발표나 수주 소식이 없는 단순 시가총액 현황 안내문이므로 보유 종목의 주가 방향성에 직접적인 영향을 주지 않는다.",
+      "caution": "본문에 광고 및 사이트 안내문만 있고 구체적인 기사 내용이 없다."
+    },
+    "bmocapitalmaintainsvistraatoutperformraisespricetargetto201from190": {
+      "title": "BMO Capital maintains Vistra at Outperform, raises price target to $201 from $190",
+      "holding": "비스트라 에너지",
+      "stance": "호재",
+      "summary": "BMO 캐피털은 비스트라 에너지(VST)에 대한 투자의견 'Outperform'을 유지하고 목표주가를 기존 190달러에서 201달러로 상향 조정했다. 이는 12월 21일 종가 대비 약 35.0%의 상승 여력을 시사한다.",
+      "impact": " 주요 투자은행들의 잇따른 목표가 상향과 매수 의견 유지(뱅크오브아메리카 215달러, 번스타인 182달러 등)가 투자 심리를 개선하여 주가 상승 압력으로 작용한다.",
+      "caution": ""
+    },
+    "almontyssangdongconcentratorhandedtometsoafterweekofcontinuousrunning": {
+      "title": "Almonty's Sangdong Concentrator Handed to Metso After Week of Continuous Running",
+      "holding": "알먼티",
+      "stance": "중립",
+      "summary": "알먼티는 한국 상동 텅스텐 선광장의 메소(Metso)사 인도를 마치고 7일 연속 연속 가동에 성공했다고 밝혔다. 다만 생산된 텅스텐 삼산화물 순도는 목표치 60%에 못 미치는 약 58%, 처리량은 설계 용량의 약 55% 수준을 기록했다.",
+      "impact": "연속 가동 진입은 긍정적이나 아직 목표 순도와 처리량에 도달하지 못해 본격적인 공급 물량 확대까지는 생산성 최적화 과정을 지켜봐야 한다.",
+      "caution": "연속 가동 성공은 긍정적 신호이나 실제 공급량 증가 여부는 생산 최적화 결과에 따라 달라지므로 신중한 접근이 필요하다."
+    },
+    "geminipassesopenaiandanthropicindailydeveloperspendingonopenrouteralphabetspricecutsareworking": {
+      "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
+      "holding": "알파벳 A",
+      "stance": "호재",
+      "summary": "알파벳의 제미니(Gemini) 모델이 오픈라우터(OpenRouter)에서 오픈AI와 앤트로픽을 제치고 일일 개발자 지출 1위를 기록했다. 구글 클라우드 매출은 3분기에 전년 동기 대비 103% 증가했으며 영업이익률은 36%로 확대되었다. 구글의 새로운 제미니 헬륨 모델은 코딩 비용을 20%~30% 절감시키며 가격 인하 전략이 효과를 보고 있다.",
+      "impact": "제미니의 개발자 사용량 증가와 구글 클라우드의 고성장은 알파벳의 AI 사업 수익성을 직접적으로 증명하므로 주가에 긍정적이다.",
+      "caution": ""
+    },
+    "lockheedmartinwins193mcontractmodificationforf35upgrades": {
+      "title": "Lockheed Martin wins $193M contract modification for F-35 upgrades",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "록히드마틴은 F-35 전투기 업그레이드 및 개조 작업을 위해 1억 9,280만 달러 규모의 계약 변경을 수주했다. 이번 계약은 미 공군, 해군, 해병대뿐만 아니라 국제 파트너 및 FMS 고객을 지원하며, 2033년 6월까지 텍사스주 포트워스에서 수행된다. 자금은 미 국방 예산 및 해외 고객 자금 1억 6,530만 달러와 FMS 고객 자금 2,750만 달러로 구성된다.",
+      "impact": "방산 부문의 안정적인 대규모 정부 계약 확보는 록히드마틴의 현금 흐름과 실적 가시성을 높여주므로 호재로 작용한다.",
+      "caution": ""
+    },
+    "nikenysenkestockpriceforecast2027wallstreetcutstargetsasrevenuefalls11": {
+      "title": "Nike (NYSE: NKE) stock price forecast 2027: Wall Street cuts targets as revenue falls 11%",
+      "holding": "나이키 B",
+      "stance": "악재",
+      "summary": "나이키의 2027 회계연도 2분기 실적에서 매출이 11% 감소하며 수익성이 악화되었다. 2026년 초 대비 주가는 약 반토막이 났으며 5년 연속 하락세를 향해 가고 있다. 주요 제품 카테고리의 수요 부진과 시장 점유율 상실로 인해 월가는 목표 주가를 하향 조정했다.",
+      "impact": "매출 감소 가속화와 수익성 악화는 나이키의 기업 가치 하락 및 투자 심리 악화로 직접 이어진다.",
+      "caution": ""
+    },
     "대중수출규제우려삼성전자sk하이닉스2하락핫종목": {
       "title": "美 대중 수출규제 우려…삼성전자·SK하이닉스 2% 하락[핫종목]",
       "holding": "SK하이닉스",

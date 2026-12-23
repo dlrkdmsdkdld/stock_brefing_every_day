@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T11:15:12+09:00",
-  "today_kst": "2026-12-22",
+  "fetched_at": "2026-12-23T09:36:44+09:00",
+  "today_kst": "2026-12-23",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
     "국내": [
@@ -14,15 +14,15 @@
   },
   "counts": {
     "종목": 18,
-    "기사": 17,
-    "교차확인": 3,
-    "본문확보": 12,
+    "기사": 18,
+    "교차확인": 1,
+    "본문확보": 11,
     "하단이탈": 0
   },
   "errors": [
     "델/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "컨스텔레이션 브랜즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "퍼스트솔라/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
+    "퍼스트솔라/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "컨스텔레이션 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "비스트라 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "이오스 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
@@ -31,9 +31,8 @@
     "알파벳 A/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "시스코 시스템즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "버티브 홀딩스/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "버티브 홀딩스/구글: HTTPError: HTTP Error 429: Too Many Requests",
     "록히드마틴/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "마이크로소프트/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
+    "마이크로소프트/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "나이키 B/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "노보노디스크 ADR/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
@@ -45,26 +44,21 @@
       "today_count": 82,
       "stories": [
         {
-          "title": "美 대중 수출규제 우려…삼성전자·SK하이닉스 2% 하락[핫종목]",
-          "published_kst": "2026-12-22T09:50+09:00",
+          "title": "'4950만달러 투자' SK하이닉스, AI 데이터센터 테스트베드 짓는다",
+          "published_kst": "2026-12-23T09:32+09:00",
           "relevance": "direct",
           "sources": {
             "네이버 금융": {
-              "publisher": "뉴스1",
-              "url": "https://n.news.naver.com/mnews/article/421/0009358368",
-              "published_kst": "2026-12-22T09:50+09:00"
-            },
-            "구글 뉴스 RSS": {
-              "publisher": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BR205eTdRaUx3TjZCOEtQYXNmeHFfNDBnRmVqWlhUZE1WenZ4ZGU3Y01aalJjYWZCdFBlaEpwcFhVZDA5alZYd3owbFFlT3JyZnhKZFFWOG56dVhDR2NV?oc=5",
-              "published_kst": "2026-12-22T09:50+09:00"
+              "publisher": "이코노미스트",
+              "url": "https://n.news.naver.com/mnews/article/243/0000107508",
+              "published_kst": "2026-12-23T09:32+09:00"
             }
           },
-          "source_count": 2,
-          "verification": "cross_confirmed",
+          "source_count": 1,
+          "verification": "single_source",
           "explainable": true,
-          "importance": 11.5,
-          "body": "22일 오전 서울 중구 하나은행 본점 딜링룸 전광판에 코스피 등 시황이 표시되고 있다. 2026.12.22 ⓒ 뉴스1 박정호 기자 \n\n(서울=뉴스1) 박주평 기자 = 삼성전자(005930)와 SK하이닉스(000660)가 22일 장 초반 2%대 약세다. 미국의 대중국 반도체 수출통제 강화 우려로 간밤 미국 반도체주가 하락하면서 국내 반도체 업종에도 매물이 출회되는 모습이다.\n\n이날 오전 9시 42분 삼성전자는 전 거래일보다 3900원(2.10%) 내린 18만 1500원에 거래되고 있다. SK하이닉스는 3만 6000원(2.89%) 하락한 121만 1000원을 기록 중이다. \n\n반도체 장비주들의 낙폭은 더 크다. 주성엔지니어링(036930)은 4.59% 내린 14만 9600원, 원익아이피에스(240810)는 3.89% 하락한 7만 4200원에 거래되고 있다. 한미반도체(042700)는 3.78% 떨어진 17만 3000원을 나타내고 있다.\n\n미 상원을 통과한 대중국 반도체 수출통제 법안이 신규 장비 판매뿐 아니라 기존 장비의 유지보수까지 제한할 수 있다는 우려가 반도체 업종 투자심리에 부담을 줬다. 장비 수리와 소프트웨어 업데이트, 원격 기술지원 등으로 규제 범위가 확대될 경우 신규 수주와 서비스 매출이 함께 위축될 수 있다는 분석이다.\n\n이 같은 우려에 21일(현지시간) 뉴욕 증시에서 KLA는 3.78%, 어플라이드머티어리얼즈는 3.20%, 램리서치는 3.07% 하락했다. ASML도 1.80% 내렸다. 필라델피아 반도체지수는 장중 2.70%까지 떨어졌다가 낙폭을 줄여 0.68% 하락 마감했다.\n\n메모리 업종에서는 실적 성장세 둔화 우려도 부담으로 작용했다. 마이크론은 매출 증가율 둔화와 수익성 정점 논란 속에 아거스리서치가 목표주가를 낮추면서 0.79% 하락했다. 미국 10년물 국채금리가 ",
+          "importance": 9.0,
+          "body": "산호세 남부서 1~5㎿급 테스트베드 세워...고객 맞춤형 R&D 강화\n엔비디아·AMD GPU로 차세대 HBM 등 시스템 성능 검증 \n\n 경기도 이천시 SK하이닉스 본사 모습. [사진 연합뉴스] \n\n[이코노미스트 정지은 기자] 고대역폭메모리(HBM)를 필두로 한 차세대 인공지능(AI) 메모리 시장에서 고객사별 맞춤형 설계 역량이 핵심 경쟁력으로 떠오른 가운데, SK하이닉스가 글로벌 AI 반도체 기업들이 밀집한 미국 실리콘밸리에 전용 실증 인프라를 구축하며 현지 연구개발(R&D) 보폭을 넓힌다.\n\n23일 업계와 SK하이닉스 미국법인의 채용공고 등에 따르면 회사는 캘리포니아주 산호세 남부에 가칭 'SK AI 테스트베드'를 조성하는 작업을 추진 중이다. 이 시설은 SK하이닉스가 지난 4월 4950만달러에 사들인 연면적 약 3100평 규모의 현지 건물 일부 공간에 마련될 것으로 알려졌다.\n\n이번 테스트베드는 상용 데이터센터와 동일한 조건을 구현해 메모리 반도체가 전체 AI 연산 시스템 효율에 어떤 영향을 미치는지 따져보는 연구 거점으로 운영된다. 회사는 전력 용량 1~5㎿(메가와트)급 규모의 AI 데이터센터 환경을 단계적으로 갖출 방침이며, 엔비디아와 AMD를 포함한 여러 제조사의 그래픽처리장치(GPU) 플랫폼을 교차 활용할 예정이다.\n\n핵심 연구 목표는 실제 거대언어모델(LLM)을 가동하는 조건에서 GPU와 중앙처리장치(CPU), 메모리 간의 가장 이상적인 조합 비율을 도출하는 데 맞춰져 있다. 메모리 용량과 배치 구조 변화에 따른 AI 응답 속도 및 데이터 처리량 추이를 정밀 측정하고, 연산 과정에서 발생하는 시스템 병목 구간을 찾아내 제품 완성도를 끌어올린다는 전략이다.\n\n실증 환경의 현실성을 높이기 위한 기반 설비도 두루 갖춘다. 공랭식과 액체냉각 방식을 함께 적용하고 연료전지, 배터리",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -73,29 +67,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 80,
+      "today_count": 72,
       "stories": [
         {
-          "title": "삼성전자, 내년 CES서 '3단 입체음향' 사운드바 신제품 공개",
-          "published_kst": "2026-12-22T09:29+09:00",
+          "title": "美반도체주 급락에도 코스피 상승 출발…삼성전자·하이닉스 강세",
+          "published_kst": "2026-12-23T09:18+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DWm5vVjZiSnVlWEx2MmZJYjRud2psbzNIeHVGY0FkNllFSUtvQ3E1UE1VdUQxcGZOSjFnSmxtNlQ0RnZHUzU4Q2tObGx1ekxhOVlYWEU4dXlhQTlMdURJOVV1REk4NGU1c0FMWtIBckFVX3lxTE9Qdkh4QUdrMjlUX2VqUWNnUEVTR1Q4bjhQaWlOQ0NuWGlhdFhBazdqaHZRZVY1SDg3RV85NHJlYWkxd2VSdDRjVGNBRHNaR2VNeDloOElnUGpVZlNFRExmNFBZeFNpVHdyVHdaUkptUzZxdw?oc=5",
-              "published_kst": "2026-12-22T09:29+09:00"
+              "publisher": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTjFnUjRfUFlVT0owNnN1dUtZX2I5SEVjSDJWaWcxX25MYWxQZzNUdWhuQ3prS2RMSmtCWm5oc1YzdFctbWZ6cWh0SWY3dXF1YW1YczVRbTd2QQ?oc=5",
+              "published_kst": "2026-12-23T09:18+09:00"
             },
             "네이버 금융": {
-              "publisher": "헤럴드경제",
-              "url": "https://n.news.naver.com/mnews/article/016/0002740245",
-              "published_kst": "2026-12-22T11:09+09:00"
+              "publisher": "한국경제",
+              "url": "https://n.news.naver.com/mnews/article/015/0005368819",
+              "published_kst": "2026-12-23T09:19+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 11.5,
-          "body": "기존 서라운드·상단 사운드에 추가\n‘모듈러 오디오 시스템’ 통해 취향 맞게 구성\n타사 TV도 서라운드 사운드 지원 \n\n 삼성전자 2027년형 사운드바 신제품 ‘HW-Q1000J’ 제품 이미지. [삼성전자 제공] \n\n[헤럴드경제=이정완 기자] 삼성전자가 2027년형 사운드바 신제품을 다음달 4일(현지시간) 미국 라스베이거스에서 개최하는 ‘더 퍼스트룩(The First Look)’ 행사에서 공개한다고 22일 밝혔다.\n\n‘CES 2027’ 개막에 앞서 열리는 ‘더 퍼스트룩’ 행사에서 첫 선을 보이는 사운드바 신제품 ‘HW-Q1000J’는 입체적인 사운드 뿐만 아니라 ‘모듈러 오디오 시스템’을 통해 사용자 취향에 맞춰 주변기기를 구성할 수 있는 확장된 연결성을 제공한다.\n\n‘HW-Q1000J’의 가장 큰 특장점은 기존의 서라운드와 상단 사운드에 하단 채널을 더했다는 것이다. 이를 통해 13.2.4 채널 구성의 3단 입체음향을 구현한다.\n\n하단 채널은 발걸음이나 충격음처럼 아래에서 들릴 때 자연스러운 소리를 정교하게 재생하고 이를 서브우퍼에 탑재된 2.6형 풀레인지 유닛으로 전달해 장면 현장감과 사운드의 생동감을 높인다. 두 대의 서브우퍼에는 각각 8형 듀얼 액티브 유닛을 적용해 깊고 강력한 저음을 지원한다.\n\n‘AI 다이내믹 베이스 컨트롤’ 기술은 AI 기반으로 스피커의 떨림을 실시간으로 미세하게 조절해주는 것이 특징이다. 강력한 저음이 출력될 때 발생하는 스피커 자체의 미세한 떨림과 왜곡을 자동으로 잡아줘 깔끔하고 깊이 있는 저음을 구현한다.\n\n‘HW-Q1000J’에는 새롭게 선보이는 삼성전자 ‘모듈러 오디오 시스템’도 적용된다.\n\n기존 TV 중심의 연결 경험을 사운드바 중심으로 확장해 사용자가 공간과 취향에 맞게 오디오 환경을 유연하게 구성할 수 있도록 지원하는 방식이다.\n\n또 삼성 TV",
+          "body": "사진=연합뉴스 \n미국발 반도체주 악재에 뉴욕증시가 휘청였지만 국내 증시는 정반대 흐름을 보이고 있다. 전날 미국의 대중국 수출통제 강화 우려를 선반영한 데다 낙폭이 컸던 반도체 대형주를 중심으로 저가 매수세가 유입된 영향으로 풀이된다.\n\n23일 코스피지수는 전 거래일보다 27.23포인트(0.53%) 오른 5200.64에 출발했다. 장 초반 상승폭을 키워 오전 9시12분 기준 1.87% 상승하고 있다. 유가증권시장에서는 13거래일 연속 순매도를 이어온 외국인이 순매수로 돌아섰다. 기관도 매수 우위를 보이는 반면 개인은 주식을 팔고 있다.\n\n시가총액 상위 종목 가운데 삼성전자와 SK하이닉스가 각각 2.91%, 2.12% 오르며 지수 상승을 이끌고 있다. 삼성바이오로직스(1.00%), KB금융(2.50%), 현대차(2.37%) 등도 동반 상승세다.\n\n간밤 미국 증시는 미·중 반도체 갈등이 다시 격화할 수 있다는 우려에 일제히 하락했다. 다우존스30산업평균지수는 0.04% 내린 4만9781.23, S&P500지수는 0.42% 하락한 7318.07에 거래를 마쳤다. 기술주 중심의 나스닥지수는 1.08% 떨어진 2만4745.98을 기록했다.\n\n미국 상·하원이 동맹국에도 대중국 반도체 장비 수출통제에 동참하도록 압박하는 법안을 통과시키면서 반도체주 매물이 쏟아졌다. 중국이 맞대응 차원에서 미국산 반도체에 관세를 부과하거나 희토류 등 핵심 광물의 수출 규제를 강화할 수 있다는 우려도 투자심리를 짓눌렀다.\n\n여기에 세계 3대 신용평가사인 S&P글로벌레이팅스가 수출통제 위반 가능성과 관련 조사 등을 이유로 엔비디아의 장기 신용등급을 AA에서 AA-로 낮추면서 엔비디아 주가는 4.6% 하락했다. 필라델피아 반도체지수도 장중 6.23%까지 밀린 뒤 낙폭을 일부 만회했지만 4.57% 하락 마감했다.\n\n증권가",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -104,112 +98,106 @@
       "ticker": "329180",
       "market": "국내",
       "candidates": 90,
-      "today_count": 17,
+      "today_count": 12,
       "stories": [
         {
-          "title": "HD현대重, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
-          "published_kst": "2026-12-22T09:04+09:00",
+          "title": "정기선 회장, 특수선 위해 동분서주…HD현대 '약한 고리' 기지개 켜나",
+          "published_kst": "2026-12-23T00:01+09:00",
           "relevance": "direct",
           "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0hxbHF0dElWMHRfbnVudTJ4LTZFMFprUHZ2cXFmTVBRSXRoMk4tUnJUT0NTbDRlREtsMGFmVk1IaVA4WWhEMnFCbV9hQlBCN2N6Smhsb2JKSENxUm5mZjRYMlZ3RTk4b1BYSlBsQzlwRDl6XzUtNVhpd3p5cGRpRWNmZHfSAZgBQVVfeXFMTzZMTmNoc3JDd3VId2xFMXQxVC12S1pXeUxISmhZbUNkZ0JTRXE3bFdfa1V6UXFNV00zZkUtaVgydEZESDNEc1JuUEgtMzU0Qy1vS0FvTGNFODFOeGszYXVjcnNDUlN0TXMyNmdiRklyU1FYMFU0MDJGYkxJRk9NUnJ4ZkdtZDEzNTE5Y0VMTkY3S2trY2UxeVI?oc=5",
-              "published_kst": "2026-12-22T09:04+09:00"
-            },
             "네이버 금융": {
-              "publisher": "이코노미스트",
-              "url": "https://n.news.naver.com/mnews/article/243/0000107467",
-              "published_kst": "2026-12-22T10:25+09:00"
+              "publisher": "더팩트",
+              "url": "https://n.news.naver.com/mnews/article/629/0000564486",
+              "published_kst": "2026-12-23T00:01+09:00"
             }
           },
-          "source_count": 2,
-          "verification": "cross_confirmed",
+          "source_count": 1,
+          "verification": "single_source",
           "explainable": true,
-          "importance": 9.5,
-          "body": "HD현대중공업이 독자 설계·건조한 8200톤급 차세대 이지스구축함 '다산정약용함'을 해군에 조기 인도했다. 기존 세종대왕급 이지스구축함보다 탄도미사일 대응 능력과 생존성을 높이고 국산 장비 탑재 비중을 늘린 함정이다.\n HD현대중공업은 22일 울산광역시 동구에 있는 울산조선소에서 최상덕 방위사업청 함정사업부장, 황종서 해군 8전단장, 김산 HD현대중공업 함정안전생산 부문장 등이 참석한 가운데 다산정약용함 인도식을 열었다고 밝혔다. \n 다산정약용함은 차세대 이지스구축함인 정조대왕급의 두 번째 함정이다. 2021년 건조 계약을 체결하고 지난해 9월 진수한 뒤 시운전 평가를 거쳤다. 길이 170m, 폭 21m, 경하톤수 8200톤 규모다.\n 최신 이지스 전투체계를 갖춰 탄도미사일을 탐지·추적하는 것은 물론 요격도 가능하다. 향후 함대지탄도유도탄과 장거리 함대공유도탄이 추가로 탑재되면 해상 기반 기동형 3축 체계의 핵심 전력이 될 전망이다.\n\n 국내 기술로 개발한 통합소나체계(수중음파탐지체계)와 한국형 수직발사체계를 탑재해 수중·공중 위협에 대한 탐지 및 대응 능력도 강화했다. 기존 가스터빈 엔진 4대에 보조추진체계 2대를 추가해 연료 소모량과 소음을 줄였다.\n HD현대중공업은 세종대왕급과 정조대왕급 이지스구축함의 기본 설계와 건조를 모두 수행한 국내 유일의 조선사다. 지금까지 해군이 발주한 이지스구축함 6척 가운데 5척을 건조했다.\n 최상덕 방위사업청 함정사업부장은 \"다산정약용함은 다양한 위협에 대응이 가능한 최신예 함정으로, 국가안보의 든든한 수호자 역할을 하게 될 것\"이라며 \"K-해양방산의 함정 건조 역량을 상징하는 핵심 전력으로 자리매김할 것\"이라고 말했다.\n HD현대중공업은 이날 국내 최초 국산 전투함인 울산함의 개발 착수 50주년을 맞아 울산에서 국내외 방산 관계자와 협력사 등이 ",
-          "body_source": "원문 본문 · biz.chosun.com",
-          "article_url": "https://biz.chosun.com/industry/company/2026/12/22/BY3Q4IDE6NBJ3A3B2OJLOL7Y4E/"
+          "importance": 7.0,
+          "body": "11월 누계 함정 수주 달성률 15.3%\n페루 이어 캐나다도 함정 도움 손짓 \n\n 정기선 HD현대 회장이 2025 APEC CEO 서밋 '퓨처 테크 포럼 조선'에서 기조연설을 진행 중인 모습 /HD현대 \n\n[더팩트 | 박성호 기자] 정기선 HD현대 회장이 함정 사업의 신규 수주를 위해 동분서주하고 있다. 그동안 상대적으로 부진했던 특수선 사업이 반등할 조짐을 보이면서 HD현대의 사업 포트폴리오 다변화 전략에도 속도가 붙을 것이란 기대가 커지고 있다.\n\n23일 관련 업계에 따르면 HD현대의 지난 11월 누계 기준 연간 수주 목표 달성률은 116.1%(232억7900만달러)로 연간 목표를 초과 달성했다.\n\n다만 주요 사업 부문별로 보면 실적은 엇갈렸다. 조선 부문 계열사인 HD현대중공업과 HD현대삼호, HD한국조선해양은 모두 올해 수주 목표를 초과 달성했다. 하지만 수주 실적은 핵심 사업인 상선 부문에 집중됐다.\n\n대표적으로 HD현대중공업은 특수선 사업을 운영하고 있지만 해당 부문의 연간 수주 목표 달성률은 15.3%(4억6100만달러)에 그쳤다. 같은 기간 상선 부문이 올해 수주 목표를 초과 달성하며 전체 실적을 견인했다.\n\nHD현대삼호 역시 조선 부문에서 100%를 웃도는 수주 실적을 기록했지만 산업설비 부문은 연간 수주 목표를 채우지 못했다.\n\n특히 HD현대중공업의 특수선 사업 수주는 2024년을 기점으로 정체된 흐름을 보이고 있다.\n\n함정 사업은 2024년 당시 연간 수주 목표의 58.5%에 해당하는 5억7800만달러를 기록하며 성장 기대감을 키웠다. 이후 HD현대중공업은 2025년 수주 목표를 15억6700만달러로 상향했지만 실제 수주액은 4억4400만달러에 그쳤다. 이에 연간 수주 목표 달성률도 28.3%로 낮아졌다.\n\n그럼에도 HD현대중공업은 올해 함정 사업 수주 목표를 전년",
+          "body_source": "네이버 뉴스 본문"
         }
       ]
     },
     "델": {
       "ticker": "DELL",
       "market": "해외",
-      "candidates": 28,
-      "today_count": 15,
+      "candidates": 29,
+      "today_count": 16,
       "stories": [
         {
-          "title": "Dell Technologies (NYSE:DELL) Raises Its Outlook as AI Server Orders Hit a Record",
-          "published_kst": "2026-12-22T08:08+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Kalkine Media",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWMwOEVVRzZSbTJQc2pjSGFWdDhNUzJyM0NIc1ZobkZoXzlsd25rMmhlY0swcTN3YUY0LTdwbmN1RTliNHJnU19vVno5M1g4Tk5OdXVrZ3FZRDZUdGgyZWppY2FVNk9aUE12ZzF4Y1I1ZUd0QzVIXzdlSnJWVWlCOGl5Uks3eWRlMVlpSUsweHB4WHRhS1dWSVZLT09QbW1nbXdiVGdpOGx1QlppS1RPTHdyMG1ZdERrbWhMclkyTy1DQQ?oc=5",
-              "published_kst": "2026-12-22T08:08+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 10.0,
-          "body": "Dell Technologies (NYSE:DELL) Raises Its Outlook as AI Server Orders Hit a Record \n\n DELL\n\n ( \n\n USD \n 354.25 \n\n ↓ \n\n -0.07%\n\n ) \n\n 5 min read | December 21, 2026 03:08 PM PST | By\n Anmol Khazanchi \n\n Google News: \n\n Recent News\n\n Timothy Vanderhook Sells 30,000 Viant Technology Shares on December 18... \n\n December 22, 2026 01:06 PM AEDT | By Nitish Kishor -->\n\n Howard S. Jonas Gifts 6,500 Shares of IDT Corp Class B Stock, Updates... \n\n December 22, 2026 12:57 PM AEDT | By Manish Choudhary -->\n\n Steven L. Berman Amends Report on Sale of 2,891 Dorman Products Shares... \n\n December 22, 2026 12:48 PM AEDT | By Aakashdeep -->\n\n Dorman Products Director Steven Berman Sells 7,909 Shares in December... \n\n December 22, 2026 12:48 PM AEDT | By Aditi Sarkar -->\n\n Make Kalkine Media \n\n My Trusted Source\n\n Highlights Revenue rose at a very sharp pace and far exceeded the company's earlier guidance. ",
-          "body_source": "원문 본문 · kalkinemedia.com",
-          "article_url": "https://kalkinemedia.com/us/stocks/technology/dell-technologies-nysedell-raises-its-outlook-as-ai-server-orders-hit-a-record"
-        }
-      ]
-    },
-    "컨스텔레이션 브랜즈": {
-      "ticker": "STZ",
-      "market": "해외",
-      "candidates": 4,
-      "today_count": 1,
-      "stories": [
-        {
-          "title": "Constellation Brands (NYSE:STZ) Given a $185.00 Price Target by BMO Capital Markets Analysts",
-          "published_kst": "2026-12-22T01:10+09:00",
+          "title": "Dell Technologies (NYSE:DELL) Shares Down 2% - Here's What Happened",
+          "published_kst": "2026-12-23T07:31+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "MarketBeat",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzZzRk9iYjZ6andJaUZaNUg2Nmk1eE84S0ttdFhwaHZoRXdpdmRpZEkwSmFJeUxCUnFGdFNrOTI0VjlsTHhSdU9QVVBwVHRQQS1SazZ6UFVQa2dwcUFmVmhDNTFPVWl6ZWY1Y2VDZUFVelpYdzhpbFR4X29HZGgxTUJERzZScVl6YThOZ3g0dWFsMm1Fbk9zS0tyY0dnVjY4eGVpQ2hoRVRCRGJsU1NJSUk5bDR0ZFk0TmdjQjJTQlYwQjJtZUQ0WlNDZWJZb29iMHFfd25LMXlBLUQwbHptTmlhYUo?oc=5",
-              "published_kst": "2026-12-22T01:10+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body": "Constellation Brands (NYSE:STZ) Given a $185.00 Price Target by BMO Capital Markets Analysts \r\n\n Written by MarketBeat\n December 21, 2026\n\n Add As Preferred Source \n Share \n Share \n\n Share This Article\n Link copied to clipboard.\n\n Close \n\n Key Points \n BMO Capital Markets assigned Constellation Brands a $185 price target and an “outperform” rating , implying 38.69% upside from the prior closing price. \n Analyst views are mixed: the consensus rating is “Hold,” with an average target of $155.67; 12 analysts rate the stock Buy, nine Hold, and two Sell. \n In its latest quarter, Constellation Brands beat earnings and revenue expectations, reporting $3.74 per share and $2.63 billion in revenue; revenue rose 6.1% year over year. \n Five stocks to consider instead of Constellation Brands . \n\n Constellation Brands ( NYSE:STZ - Get Free Report ) received a $185.00 price target from equities researc",
-          "body_source": "원문 본문 · www.marketbeat.com",
-          "article_url": "https://www.marketbeat.com/instant-alerts/analyst-constellation-brands-nyse-stz-given-a-18500-price-target-by-bmo-capital-markets-analysts-2026-12-21/"
-        }
-      ]
-    },
-    "퍼스트솔라": {
-      "ticker": "FSLR",
-      "market": "해외",
-      "candidates": 6,
-      "today_count": 5,
-      "stories": [
-        {
-          "title": "CubicPV Appoints Former First Solar Executive Bruce Sohn as Executive Chairman",
-          "published_kst": "2026-12-22T05:01+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "citybiz",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRFAxdXowN1NvRU5mSXJ1RVBRVGtZMHVSWUVnYzBvQVdudnhfYlhIaTRzV2JDcUJjSlBBSlVocDgwVW5rQl9oaGJ5cmZnLUIwTlNqd1Nxb2JuWnVsdEdKZTd2SnpFX2YzRWttalRsdlFBUmtLZUU3SXQyS3VHR1hHSkNJTTFxRUVybzNuSmhneEtrNUtlUnNDd0MwQ01YSVFGZFE0UzhOd0JleTJWbVpIb1hIZEdIOWNE?oc=5",
-              "published_kst": "2026-12-22T05:01+09:00"
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXdjbm9IN1RGc0JrTGpnNTkzZTR0QXZINUFMbHk1OWlKMEtXNE1LclFMYXA4VThyc2M2MFhtcklWYl8yaTZ1UFo2TXVXTVBiN09BTnJPNW5YNGlOTzJZOXJvMXNDcDBvNHdlV1pyQnh0UHhoeVZJdHRYeDBTZVJIY2NKNzh2TXRndUYyX2NuaFpzRS1VMUl0dHRaRHNkVF8tUmsxOGxNZEtIeVZBSk9yQkdKRF8wYVhZQ1RGUDRn?oc=5",
+              "published_kst": "2026-12-23T07:31+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "Bruce Sohn\n\n CubicPV , a Bedford, Massachusetts-based solar technology company specializing in perovskite and tandem photovoltaics, has appointed longtime board member Bruce Sohn as executive chairman as it advances its technology commercialization strategy.\n\n Sohn brings extensive experience in advanced manufacturing, thin-film photovoltaics and semiconductor technology. As a senior executive at First Solar, he helped scale the company’s manufacturing operations and establish its position in the global solar market.\n\n During his 25-year career at Intel, Sohn contributed to several manufacturing and technology innovations, including the semiconductor industry’s transition to 300-millimeter wafer manufacturing. More recently, he helped expand Phononic’s manufacturing operations to support growing demand from AI hyperscale data centers.\n\n “Bruce brings an exceptional combination of technic",
-          "body_source": "원문 본문 · www.citybiz.co",
-          "article_url": "https://www.citybiz.co/article/950056/cubicpv-appoints-former-first-solar-executive-bruce-sohn-as-executive-chairman/"
+          "body": "Dell Technologies (NYSE:DELL) Shares Down 2% - Here's What Happened \r\n\n Written by MarketBeat\n December 22, 2026\n\n Add As Preferred Source \n Share \n Share \n\n Share This Article\n Link copied to clipboard.\n\n Close \n\n Key Points \n Dell shares fell about 2% in Tuesday’s mid-day trading , reaching as low as $335.33; trading volume was 44% below its average. The article says no company-specific catalyst was confirmed, though it cites AI-server economics concerns as a possible factor. \n Dell reported quarterly revenue of $54.94 billion and EPS of $9.45, beating analyst estimates of $49.32 billion and $6.55, respectively; revenue rose 103.3% year over year. \n Analysts maintain a consensus “Moderate Buy” rating, with an average price target of $524.75. Dell also announced a quarterly dividend of $0.63 per share. \n MarketBeat previews the top five stocks to own by January 1st . \n\n Dell Technologie",
+          "body_source": "원문 본문 · www.marketbeat.com",
+          "article_url": "https://www.marketbeat.com/instant-alerts/price-dell-technologies-nyse-dell-shares-down-2-heres-what-happened-2026-12-22/"
+        }
+      ]
+    },
+    "컨스텔레이션 브랜즈": {
+      "ticker": "STZ",
+      "market": "해외",
+      "candidates": 8,
+      "today_count": 2,
+      "stories": [
+        {
+          "title": "Constellation Brands (STZ) Reaffirms Guidance Following A Reset In Its Fair Value Story",
+          "published_kst": "2026-12-23T03:11+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR013UGRHSW54UjhacndLRmt4Mjlyb3RhS211c21LalZHblU1LXpOOFVQalR5Z2JfRG00Rjc0RGVna0xPWXFNTGh2cThSUXBudUZyWW5vN0ZxWVJ4TENhSEhadUhLc2RJTVU1eFAtR0JabXpLSENFYW5raURjNExTRGk1Q196cEVkXzgzTWR6NEVobl9pT0lkNWpxSUJLdUYwYUxJcjhpX19lQzBjc1VDRXBpZTFOZmZKU3ZoWVhxQ0JfMk5qQldmaUdpR0ZUNEJzWlRCTzltdzhBY1dRQ0RTUFdOZ9IB6AFBVV95cUxOMVQ1TW5qS3c3N3JINHpJb1BTdkVCUnNNTm1mOHJmcWFXY2ZGbUZCOG9qZ1hENmJsaEhsbUVCbGtzeFVTOFlQWTg5UFdmdTVCVEFlV1Z1bnEzZndYY2dKTjg2bVNZYm9pYnZ5cFdhbVAyWDJwNDJCRXpIdUJOSGViNkhhTUxuNHp2VVlUMzY3TGlkbzFxaFdJZ3hjR2xwRUQtR0tNc096RHhTVWRKM1NLM0Y0c0JuMExBWlFnNnN0Tzc5NVBUNG55bHUwSTFYWVJOaDlYMjBpemxEQUN0VW5RNHR4djZhUERK?oc=5",
+              "published_kst": "2026-12-23T03:11+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body": "United States / Beverage / NYSE:STZ Constellation Brands (STZ) Reaffirms Guidance Following A Reset In Its Fair Value Story \n BA\n\n Bailey Pemberton \n December 22, 2026, 18:11 UTC \n\n Add to favorites Share \n\n Constellation Brands (STZ) has reaffirmed its earnings guidance for the year ending February 2027, tying confidence in the higher end of that range to recent sales momentum and beer margin expectations.\n Constellation Brands shares have pulled back recently, with the 7 day share price return down 5.04% and the 30 day share price return down 6.29%, even after a 13.06% share price gain over the past 90 days and a 1 year total shareholder return that is down 3.45%, which points to momentum cooling after a stronger autumn period as investors reassess earnings reassurance and product launches like the Corona Non Alcoholic Dry ish Dispatch against a longer record of weaker multi year total",
+          "body_source": "원문 본문 · simplywall.st",
+          "article_url": "https://simplywall.st/stocks/us/food-beverage-tobacco/nyse-stz/constellation-brands/news/constellation-brands-stz-reaffirms-guidance-following-a-rese"
+        }
+      ]
+    },
+    "퍼스트솔라": {
+      "ticker": "FSLR",
+      "market": "해외",
+      "candidates": 13,
+      "today_count": 6,
+      "stories": [
+        {
+          "title": "First Solar, Inc. Market Cap – NASDAQ:FSLR",
+          "published_kst": "2026-12-23T03:21+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05d1J6SWlwMHV0SEZyU1BIOHNrQVp0bDN6TVVzR2NQaVZhMksyNWhMUjVFbWZwTnBWWGNDQmV6bmdNM181MHpLSGd0M2xaSWFyMkhSbDdHdXVaQXVxSXE3Ykp3U3o2ZUhtUFEwdlBMSjVsWGQ2Rjc2STh3?oc=5",
+              "published_kst": "2026-12-23T03:21+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 4.0,
+          "body": "As of Dec 23, 2026, First Solar, Inc. market cap is ‪16.46 B‬ USD. It moves with the FSLR stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives First Solar, Inc. valuation.\nSelect market data provided by ICE Data Services . Select reference data provided by FactSet. Copyright © 2026 FactSet Research Systems Inc. Copyright © 2026, American Bankers Association. CUSIP Database provided by FactSet Research Systems Inc. All rights reserved. SEC filings and other documents provided by Quartr . © 2026 TradingView, Inc.",
+          "body_source": "원문 본문 · www.tradingview.com",
+          "article_url": "https://www.tradingview.com/symbols/NASDAQ-FSLR/financials-market-cap/"
         }
       ]
     },
@@ -217,26 +205,24 @@
       "ticker": "CEG",
       "market": "해외",
       "candidates": 13,
-      "today_count": 9,
+      "today_count": 5,
       "stories": [
         {
-          "title": "36% Upside for Constellation Energy? BofA Thinks So, and Here’s How",
-          "published_kst": "2026-12-22T10:41+09:00",
+          "title": "Constellation Energy, Chesapeake utilities among four top-rated utilities dividend stocks (XLU)",
+          "published_kst": "2026-12-23T03:01+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNakg0aFRRNXk4VC05S1ZIemJJaHgya3Z2WFQ3QXB6emFKZGI4MXRmS2NUeGxUM08tc092X1pzcTdJTzczUjBEbzNMdkZISktPdUN6Qkx1dDU2SEExNXdtdHhVaVNpNU9TeVhkZkxRVElzeW5jeVJQU00temluN09HRG96YzIzdVEtYXh1VzBBV1JVRnM?oc=5",
-              "published_kst": "2026-12-22T10:41+09:00"
+              "publisher": "Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhqM3dvQWo5RndPbjNNMklJOW1IZmFkQ0VQZlZMR2lqeHNvU1V3T1BRVVNjRmxoYTkyX0hSSUhyVHhTNmI3Z1l0VWhVbjlTSncyVGp1cUY2UngwTEZUSTVyRVhTVnpsUTFSS282MGZfSmpNcWJaV0U3MjF3aHNqN3lES2xsMjgyOFplc3lmZjg1NHVOZ1VWdVNEc0ZKbmwtaW1EeEdSVGF1WWpXYWo1VTM3U2xuRTRZamlZTVlfaFdQeG9s?oc=5",
+              "published_kst": "2026-12-23T03:01+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Key Takeaways \n\n Bank of America raised its Constellation Energy price target to $371 from $346 on Dec. 21 and kept its Buy rating. The new target is 36% above the Dec. 18 close. \n\n BofA ranks Constellation second among power producers, behind Vistra and ahead of Talen Energy, and says regulatory developments don’t undermine the investment thesis. \n\n On 2028 earnings estimates, $371 works out to 22x, below today’s 23x and the stock’s 3-year average of 26x, so the upside rests on earnings growth. \n\n The target looks reachable if 2028 earnings land near the $17.06 consensus. Updated 2028 guidance, due on the year-end call expected around late February, is the next signal. \n\n Constellation Energy ( CEG ) is down 25% from its January closing high, even after a 21% rebound in the week through Dec. 18. Bank of America sees a long way back up. On Dec. 21, BofA analyst Rinny Singh kept a Buy rat",
-          "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/36-upside-for-constellation-energy-bofa-thinks-so-and-heres-how"
+          "importance": 6.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -244,48 +230,50 @@
       "ticker": "VST",
       "market": "해외",
       "candidates": 30,
-      "today_count": 19,
+      "today_count": 16,
       "stories": [
         {
-          "title": "Vistra Jumps on 20-Year Amazon Nuclear Deal, Bolstering AI Power Growth Story",
-          "published_kst": "2026-12-22T10:51+09:00",
+          "title": "BMO Capital maintains Vistra at Outperform, raises price target to $201 from $190",
+          "published_kst": "2026-12-23T01:42+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "NAI500",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUV2YU5BMEREWW55VnRkS1VyYjQ5dE1lUzEtc1RJZWhOTHJmVUhnWTQ2X3VqMXUwUTdLMjRDOVcwYkoyXzNfM3N6SFNja0hJSkk5YjFWNXVlRjVaRlhyZUtLY1QzSEpjNVdSVWY4SjNwRzNGM0cyZGpaZHBjeV9BbmUxTFRLYTJlQl9vcnN1bFZ1VHZoa1V6Vmp6UHVRQ2sza0hUamJub2E2ZXlla2c?oc=5",
-              "published_kst": "2026-12-22T10:51+09:00"
+              "publisher": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUy0zU3BrZU45SG9RTVlNNUlpZWZPTFQ2SDVOdmVRNXZ5YjdfdkJndkZ1djN4WkJxTzkxa3dzNVl3VDZTRTF3b0daTll5TExvdlNxenNyZm9ORldhRWNmNldlZEstZDJnYnNBaWFtOUd0UjlDYkZodFJhUHJuUmQyQ1dpNFB3Ym1hUG94R1Q5Sks1a1F4ZUlXNU9iU3N6Tmkydk1GNE9GdUU4cTVSOWthSGlxZV9IMTFsOWtYWHpuazhHT0h1ekx1WDhBYWw0ZjNPZmVSdmUzUQ?oc=5",
+              "published_kst": "2026-12-23T01:42+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body_error": "본문 추출 실패 · 구글복원: TimeoutError"
+          "importance": 8.0,
+          "body": "BMO Capital maintains Vistra at Outperform, raises price target to $201 from $190 Less than 1 min read \n\n VST \n BMO Capital maintained Vistra at Outperform and raised its price target to $201 from $190, a 5.8% increase. \n The price target implies an upside of 35.0% from the Dec 21 close of $148.90. \n Recent analyst actions on Vistra \n Date Firm Action Rating Price target Dec 22 B of A Securities Maintains Buy $215 Dec 21 Bernstein Reiterates Outperform $182 Dec 4 BMO Capital Maintains Outperform $190 \n\n Read the full article Get unlimited access to analyst updates and every other article on TradingView.\n Keep reading",
+          "body_source": "원문 본문 · www.tradingview.com",
+          "article_url": "https://www.tradingview.com/news/tradingview:769862e2a8f73:0-bmo-capital-maintains-vistra-at-outperform-raises-price-target-to-201-from-190/"
         }
       ]
     },
     "이오스 에너지": {
       "ticker": "EOSE",
       "market": "해외",
-      "candidates": 3,
-      "today_count": 1,
+      "candidates": 21,
+      "today_count": 6,
       "stories": [
         {
-          "title": "BrenX (BRNX) CEO Brenmiller bought 3,960 shares for $2,970 at $0.75",
-          "published_kst": "2026-12-22T05:34+09:00",
-          "relevance": "tagged",
+          "title": "Why Is Eos Energy (NASDAQ:EOSE) Up 2.17% Today as Investors Debate Cash Burn Versus 171% Revenue Growth?",
+          "published_kst": "2026-12-23T02:42+09:00",
+          "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Quantisnow",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcS0zYW1VRG4wY1BfT0tVN0tyaUJFYlR4TDAySktkdUtfS2YxQ2NIeHJOakdZUGdGcF9hd3JYMGhQeFpBQ1lHQUV3clIwUklvanh6R2tMSDlzaGpPMWY3UzQtTjl4WmRBVENWQ0hlb0RZa1lNSWVqVWljNlBUeE8xQVRRWlk2c2VGSlJVUTNITlZ4Vnh3MGg2dHdTVXZkZWZBWUF1WjlHN0lrQWduQ3lPVQ?oc=5",
-              "published_kst": "2026-12-22T05:34+09:00"
+              "publisher": "Kalkine",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFJzRXN2eG5uVE5LUmlTT3FMZGVBQmZ2aDlxN0Uzb2FxTEpBZDg5YVpCaWdKdVdCNVJETGZpNXVEZHBoSnZFZGJDaWpwS055SmlLMnpXZWVVQWc2N3UzcEpkYzUwTU9maWdpaGozcFdRZE9IVEphY0tXWVM0SzlYb2JrOC1ZVDBTb2lPYVJZT0xrcXdHTTd0Qy1XbW9fSFYyS1FfNDQ0RDFzUHNTeWJhTXhVcy1QekkwRnpzS3lQc0ZudmdXbENwd05jT18?oc=5",
+              "published_kst": "2026-12-23T02:42+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 0.0,
+          "importance": 6.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -293,54 +281,52 @@
     "알먼티": {
       "ticker": "ALM",
       "market": "해외",
-      "candidates": 15,
-      "today_count": 7,
+      "candidates": 10,
+      "today_count": 3,
       "stories": [
         {
-          "title": "Why Almonty Industries Stock Is Up 5.1% And What's Next",
-          "published_kst": "2026-12-22T09:13+09:00",
+          "title": "Almonty's Sangdong Concentrator Handed to Metso After Week of Continuous Running",
+          "published_kst": "2026-12-23T05:33+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3BpYlFTY3o1S3c4c2FfWUFTR3NRX19qV0JlLTFJMEk2b1EwcTN5bUlUanRuSGJvd1VRb3h3NWp0NDE3N1duMWlTdm9TcGwtZHJfZTdZRHNVaUhpb2hwaWNwaHBxbW1CaU11bGFxTWYteUptX3ZKUXNkMzJ4b1dvMnYwWVJQU2Z6NTdTTWc3eUFPQXZVNUZiRV9rZnR4Q2dod3VVbUdwWkd3N2lZeGVEcmlZekFGTjNLZXVyQ01xWUdJRF9xcFdPdtIBzgFBVV95cUxPZ1dxTnozYXFKU0dYcnVvNkdDU0h0NG9KazBpQmM0dUxJWlJHR1BlMG9feXdFMFhzQ21tbko3UGh6NldSTW5ySExWbkFIbWdQRWQyZWptOFNVeFVhcjVnLWR0OEJlS2tzek5FRFI4ekd2NXJ1a0R4Zml3UU4tQVZfSDkwUXBKbmJuTnFvWFBDTUExRmZMNFdyQzdGUGEydnVGV1d3MXRsS1c2VlBqcHZlYURwbDZZanRHM28wOTFDZDM5MFVLblNBcG9QX21NUQ?oc=5",
-              "published_kst": "2026-12-22T09:13+09:00"
+              "publisher": "AD HOC NEWS",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNVhYb2dOblVMcDBMa2ROY3hJMHR5SU8xRG5wNUpPa29HS0Y4ckowYjRRclR3dEtNMkU3bWxUSkNXTGdlUDNoWGV0c2FzcDd2M1ppYVdodnVBcGZHeUx2TXV3eTAxUDc4d0dIb3NKejRrX29IVGFNVldwMXBLWjhOTlhGODEzVHYyWlB3WlZCVVp5azBSQTZxSmZXT1NESUZnSGc2ZVZXZ0FQQkxyZGRQV2d4VGFQVlBXbi1GRVh1dFlHakNwOWJ1SmZlLWRJOHhJT1hPbkhmczFwTWR6cUdRZF84cXh6Yk0?oc=5",
+              "published_kst": "2026-12-23T05:33+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "United States / Metals and Mining / NasdaqCM:ALM Why Almonty Industries Stock Is Up 5.1% And What's Next \n BA\n\n Bailey Pemberton \n December 22, 2026, 00:13 UTC \n\n Add to favorites Share \n\n Almonty Industries has completed commissioning at its Sangdong tungsten processing plant in South Korea, reached steady-state operations and is ramping throughput toward design levels with most Phase I output already covered by long-term offtake contracts. The timing of Sangdong’s 24/7 production push lines up with new US defense tungsten sourcing rules, which could make Almonty Industries a more relevant supplier to customers that need transparent, mine-level traceability. Attention now shifts to how Almonty Industries' investment narrative evolves as Sangdong’s steady-state production reshapes contract coverage and execution risk. Scan for other tungsten and critical materials stocks riding similar i",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/materials/nasdaq-alm/almonty-industries/news/why-almonty-industries-stock-is-up-51-and-whats-next"
+          "body": "Almonty's tungsten concentrator at Sangdong in South Korea has moved into a new phase, with Metso taking responsibility for the processing plant under performance guarantees. The handover follows seven straight days of round-the-clock operation, during which the facility settled into stable running.\nOutput quality is not yet at the company's own benchmark. Almonty reported a tungsten trioxide content of roughly 58% in the concentrate produced, against a target of 60%, while throughput reached about 55% of the capacity the plant was designed for. With commissioning now behind it, the focus shifts to optimizing recovery rates and the volume of ore processed.\nFor Western tungsten supply chains, continuous operation marks a step toward more dependable deliveries — though the quantity actually reaching the supply chain depends on output volumes, not operating hours alone. Sangdong began produ",
+          "body_source": "원문 본문 · www.ad-hoc-news.de",
+          "article_url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/almonty-s-sangdong-concentrator-handed-to-metso-after-week-of-continuous-running/70695794"
         }
       ]
     },
     "크레도 테크놀로지": {
       "ticker": "CRDO",
       "market": "해외",
-      "candidates": 6,
-      "today_count": 4,
+      "candidates": 10,
+      "today_count": 9,
       "stories": [
         {
-          "title": "Credo Technology Group (NASDAQ:CRDO) Beats Guidance and Guides Higher on AI Demand",
-          "published_kst": "2026-12-22T07:10+09:00",
+          "title": "Credo Technology Group Holding (CRDO) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards",
+          "published_kst": "2026-12-23T09:22+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Kalkine Media",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2t0M093ZEJmczloOTNTZXJONVhjbUpockdHeVVSTFdhRFptYzdNanE0bWxiNU96b293dmx5U3FfdWduLVItMGo0NURqVXB0V05OT0RtbTlOREJzRWRCMVl2UmR0TURJM2JHZ2R0MDVHRHVmTEFOWmV5TzNKbVItalB6UnZNMDZ6RnV6ZUdOS0RKS2FTSDB3Vm54ckV0ZFY3ZWZ1SEZkUEdDdzZ6UzdPWFUyU051TzVDYmJ5SjFMWDE5Y1U?oc=5",
-              "published_kst": "2026-12-22T07:10+09:00"
+              "publisher": "GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRDBuNlZJdHNWdldNVVIwN0hackYwRGhEbWx1X3VEaldmZ3dnODdNYUZmYWRRelkzeWNZNU04clF4bmxhdk1PcWo1MEVUWG16Sk5oNWxBOXZOXzhlTWNUSEFtN25RZ0RhRXlCWDJsUkpud2RrYjl0akFsMFlWXzVUSWdHM1JyRk1WUzNaLWtxQlU0d0RGT3cwZndldERFN0luS1Z2aVhWZjBUcnJFdkF5Q2tlQnQ0bk9MY1Q4MEpZRjFUelNwT2dUc29ROTU?oc=5",
+              "published_kst": "2026-12-23T09:22+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body": "Credo Technology Group (NASDAQ:CRDO) Beats Guidance and Guides Higher on AI Demand \n\n CRDO\n\n ( \n\n USD \n 102.41 \n\n 0.00%\n\n ) \n\n 5 min read | December 21, 2026 02:10 PM PST | By\n Anmol Khazanchi \n\n Google News: \n\n Recent News\n\n Timothy Vanderhook Sells 30,000 Viant Technology Shares on December 18... \n\n December 22, 2026 01:06 PM AEDT | By Nitish Kishor -->\n\n Howard S. Jonas Gifts 6,500 Shares of IDT Corp Class B Stock, Updates... \n\n December 22, 2026 12:57 PM AEDT | By Manish Choudhary -->\n\n Steven L. Berman Amends Report on Sale of 2,891 Dorman Products Shares... \n\n December 22, 2026 12:48 PM AEDT | By Aakashdeep -->\n\n Dorman Products Director Steven Berman Sells 7,909 Shares in December... \n\n December 22, 2026 12:48 PM AEDT | By Aditi Sarkar -->\n\n Make Kalkine Media \n\n My Trusted Source\n\n Highlights Revenue was above guidance and rose sharply from the previous quarter and a year earlier",
-          "body_source": "원문 본문 · kalkinemedia.com",
-          "article_url": "https://kalkinemedia.com/us/stocks/technology/credo-technology-group-nasdaqcrdo-beats-guidance-and-guides-higher-on-ai-demand"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -348,24 +334,26 @@
       "ticker": "GOOGL",
       "market": "해외",
       "candidates": 30,
-      "today_count": 17,
+      "today_count": 13,
       "stories": [
         {
-          "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-          "published_kst": "2026-12-22T06:30+09:00",
+          "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
+          "published_kst": "2026-12-23T06:10+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2RnZ1FyelBaWDJTNVFZaldTOElTQTIwMzJCa1h5LW43bVNrUnJrX2J4TnpPMUNtcEs4cFR6b0JPLUJWYmhueXhzSk95ekp5Rk1qbkR6MEpoSTRMM3plcnRyd3IxVlQtRHBid09hRy1rajE1VDlzcWFkaUtuT1EwblViVXBsZVpENlViaU1MQWR5eE1oZkMzZGpWT2NOWGNZcnN6VE16YXVzZFNhQUU0?oc=5",
-              "published_kst": "2026-12-22T06:30+09:00"
+              "publisher": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc05wdHpVQVhVUm5nWXdFRkF4OFFDemxsS3A3UXgweWFicDlTVXc?oc=5",
+              "published_kst": "2026-12-23T06:10+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "body": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working \n\n Nikko Henson \n Tue, December 22, 2026 at 3:10 PM CST 5 min read \n\n GOOGN +0.63% \n\n ANT -5.87% \n\n OPAI.PVT \n\n Key Takeaways Alphabet (GOOG) surpassed OpenAI and Anthropic (ANT) in daily developer spending on OpenRouter on Nov. 29. \n Google's new Gemini Helium model reduces estimated coding costs by 20% to 30%, while Anthropic's Claude Opus 5.6 is narrowing the competitive gap. \n Google Cloud revenue grew 103% year over year in the third quarter, while its operating margin expanded to 36%. \n At its Dec. 21 closing price of $285.87, Alphabet looks like a Buy given its more attractive valuation and growing AI business. \n\n Alphabet is giving developers more reasons to spend their AI budgets on Gemini. \n Following the November release of Gemini 4 Neon, Google's models briefly over",
+          "body_source": "원문 본문 · finance.yahoo.com",
+          "article_url": "https://finance.yahoo.com/technology/ai/articles/gemini-passes-openai-anthropic-daily-211014176.html"
         }
       ]
     },
@@ -376,14 +364,39 @@
       "today_count": 20,
       "stories": [
         {
-          "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
-          "published_kst": "2026-12-22T02:46+09:00",
+          "title": "Cisco Options Spot-On: On December 22nd, 48,584 Contracts Were Traded, With 1.01 Million Open Interest",
+          "published_kst": "2026-12-23T06:30+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "GeekWire",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnBxOHhqZl9fSDZiSDU5YTZqTGxrRmMwMEpIMkxDelpXTnZNU2xrVlVsSEdXdTl1TEpVM2RmSlU0UGszNU01NVlhOTJqeWQ3VHhIam96aVlJeDVNa0o1dy1vZ1JHa0xtNEtuM3FEXy1LXzB2UGdTVzdmQ3ZfVVIwV0pGXzZQMEZyamZnbVRRWnhWMW9GRzJxcl9LWmt1bnpoMkZxYmVQZUsxeFh4S3c?oc=5",
-              "published_kst": "2026-12-22T02:46+09:00"
+              "publisher": "Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUTZkc2tXTHgwT19NbFVURkFocmd4SEF6a083Q1BxeVg5TVBham5KYTZFaTVubnlWdFc5S0tlVHJoZEF6U3ZvakpwVWhJeUR0YUxxYVZiTkg5bHRiejMyZ296UHFpbVlGWUxrekltSmJrTTFtYnhzMFJrdVJLWkNSYnRHSG1taC1GOTlhdWs3aUlfcW5KQlZXa1pXMVFSS1Q2eTQtazVB?oc=5",
+              "published_kst": "2026-12-23T06:30+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body_error": "본문 추출 실패 · 구글복원: ValueError"
+        }
+      ]
+    },
+    "버티브 홀딩스": {
+      "ticker": "VRT",
+      "market": "해외",
+      "candidates": 30,
+      "today_count": 18,
+      "stories": [
+        {
+          "title": "Vertiv: AI Infrastructure Hasn't Collapsed (Rating Upgrade) (VRT)",
+          "published_kst": "2026-12-23T01:15+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWpyMmRFSXJXOXlLQl83dTBUQ1RMQXg4SzBHSHdjeGRNVGxmcUFZV3dEMkVVLVlHM1JjN1ZhYWN2TGg1MElFU3FQS0h2MmwyOUxtTEJScURYSnFuUkotQzNtTFJtYjhUb0tqczM0ZHZxLTFZbktXMzl5Yjl6N3VUNmVET0NnM2lwN2dEVnIxQ05FQ1k?oc=5",
+              "published_kst": "2026-12-23T01:15+09:00"
             }
           },
           "source_count": 1,
@@ -394,35 +407,30 @@
         }
       ]
     },
-    "버티브 홀딩스": {
-      "ticker": "VRT",
-      "market": "해외",
-      "candidates": 0,
-      "today_count": 0,
-      "stories": []
-    },
     "록히드마틴": {
       "ticker": "LMT",
       "market": "해외",
       "candidates": 30,
-      "today_count": 16,
+      "today_count": 10,
       "stories": [
         {
-          "title": "UTSA set for Lockheed Martin Armed Forces Bowl matchup with Air Force",
-          "published_kst": "2026-12-22T08:04+09:00",
+          "title": "Lockheed Martin wins $193M contract modification for F-35 upgrades",
+          "published_kst": "2026-12-23T07:16+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "UTSA Athletics",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVng5MXpIZnY2dVBjRHR2SUdHaUxwU2szRWtMdnZYckRCZDFpdV9Nc0sxNUtWQ3h6SXJjUjdqN3A2VXc1RXdLNWl6TXRWYWsyLXp0Vkt4UmNqNkV4aTRXZjlGVmpxTXNYMkdTdXE4Z0hBTVh2a01oc0xUbWtOaDAzbGY2N1M1NWdRMHdiZjlhVXV5aWJaZjVNaVZqY0xiVEpBZWxRbDJobw?oc=5",
-              "published_kst": "2026-12-22T08:04+09:00"
+              "publisher": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmxEMDdaLVhMdFJNbzNDQ2dEQ2JKQkRpdkQwVlhna3prcXA2YVhLQ3dkaXN0R1dvcDZSdnVfR3pFM0tHbWRIaXNKUDZBcWdDN0NvNGt5cjgwSEk1M0FiUEsta0pNYzZwMFo3RVFuNVdMeWwzQzBrWDJFZjEzLUY1X2FRdjl5SWgyY0NJMk8tT1dTZjNzTk9FTE5MT3MxV2c2Nl9OT0s1WGJzR1pTOEhIX0ZreW00X0tnN0dpbVpRUzJvX3NYSEQw?oc=5",
+              "published_kst": "2026-12-23T07:16+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body_error": "본문 추출 실패 · 구글복원: ValueError"
+          "importance": 8.0,
+          "body": "Lockheed Martin wins $193M contract modification for F-35 upgrades Less than 1 min read \n\n LMT \n Key points:\n Lockheed Martin , via its Aeronautics unit, wins a $192.8M contract modification to continue F-35 Joint Strike Fighter upgrades and retrofit work. The work includes aircraft upgrades, engineering support, installation of modifications, and procurement of upgrade kits, tooling, and test equipment. The upgrades support the U.S. Air Force, Navy, Marine Corps, international partners, and FMS customers. The contract includes $165.3M in U.S. and international defense funding, including $27.5M from FMS customers. The work will be performed in Fort Worth, Texas, and is expected to be completed by June 2033 The contract was awarded by Naval Air Systems Command. \n Disclaimer Content provided by Seeking Alpha is intended for information purposes only, and that Seeking Alpha does not offer a",
+          "body_source": "원문 본문 · www.tradingview.com",
+          "article_url": "https://www.tradingview.com/news/seekingalpha:0f07837be094b:0-lockheed-martin-wins-193m-contract-modification-for-f-35-upgrades/"
         }
       ]
     },
@@ -430,26 +438,24 @@
       "ticker": "MSFT",
       "market": "해외",
       "candidates": 30,
-      "today_count": 14,
+      "today_count": 9,
       "stories": [
         {
-          "title": "Microsoft Stock Climbs Nearly 3% After Satya Nadella Warns AI Is Making Software Flaws Easier to Exploit",
-          "published_kst": "2026-12-22T01:00+09:00",
+          "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions",
+          "published_kst": "2026-12-23T00:54+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "International Business Times Australia",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGNLVXVPVktMVUltN2hTQTR6ZjFubkpMTEF0OWFvMTBZNnF3Yzd2X1ctSm9pd3M3anpTT0J4NWd6Y1dHWUxlal95TWY2U3EyeGFiMHJpLURXa190SnVKd1U5cUpEWmtqSGQ5OU9kdWJray04b19zd1ptYjZXYnhfdnY5cG54ejE0c2V0MnBHNGEyV3M?oc=5",
-              "published_kst": "2026-12-22T01:00+09:00"
+              "publisher": "kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5",
+              "published_kst": "2026-12-23T00:54+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "NEW YORK — Microsoft Corp. shares rose nearly 3% on Monday after Chief Executive Satya Nadella warned that artificial intelligence is making software vulnerabilities easier to find and exploit. He called on the technology industry to give cybersecurity defenders early, low-cost access to the most advanced AI models.\n The stock rose 2.81% to $464.87 in morning trading.\n NADELLA'S CYBERSECURITY WARNING \n The rally followed comments Nadella made over the weekend. He posted the statement on X on Sunday, and financial media picked it up widely on Monday. It positioned Microsoft as both a leading voice on AI-driven security threats and a major provider of the tools to address them.\n Nadella said AI is creating a \"tax\" on businesses: a steady rise in cybersecurity costs. He called for the most advanced AI models to be made available early, and at cost, to the people defending against attacks.\n ",
-          "body_source": "원문 본문 · www.ibtimes.com.au",
-          "article_url": "https://www.ibtimes.com.au/microsoft-shares-rise-nadella-ai-cybersecurity-warning-1881379"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -457,26 +463,26 @@
       "ticker": "NKE",
       "market": "해외",
       "candidates": 30,
-      "today_count": 17,
+      "today_count": 24,
       "stories": [
         {
-          "title": "Nike Shares: Williams Trading Cuts to Sell With $21 Price Target",
-          "published_kst": "2026-12-22T07:24+09:00",
+          "title": "Nike (NYSE: NKE) stock price forecast 2027: Wall Street cuts targets as revenue falls 11%",
+          "published_kst": "2026-12-23T03:31+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "AskTraders.com",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTVCXzh0cFlxUnpWXzZpNG91YXpRdWNOaWdNeUY4Vk42R2pFVUJlMHFhZE4zWm1XX0g4RHJJdEdpeFFTTUtEcVZUQ2NyWDJGYzNHc3NvWER0ZWlnWm9MUDlnczd2OHhJdF9jQnN1endZMmJwaWl5VUVHTnhDeXZ1MDBxYkVSQmc4dDNjTWFXMzBLaFp3TUZQLVhGX3FUQzdv?oc=5",
-              "published_kst": "2026-12-22T07:24+09:00"
+              "publisher": "Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTluOUdyVkJfRnZhMGk5UUNEN2pNNHhqQzRQREdWdndfa3ZRMDBPWHFRSzZOd2xUcjUxQk93STh1ZHdCWHFyTlRFb2Y3V1pCaDcyNG1mdmJIZEsyRnZlX0RJVWZvR0lXUVBSYXdrYjZnSm05R1htLXk2V1hFMkFvblBvNVQweVZDSjhJRWE1TQ?oc=5",
+              "published_kst": "2026-12-23T03:31+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 8.0,
-          "body": "Williams Trading cut Nike (NYSE: NKE) to Sell from Hold on Monday, warning that mounting pressures may cause the company to miss its outlook for the 2027 financial year. The broker lowered its price target on the athletic footwear and apparel company to $21 from $28.\n\n NKE.US\n\n 1M \n 3M \n 6M \n 1Y \n 5Y \n\n Williams said second-quarter results were broadly in line with consensus, the average analyst expectation, and Nike left both its 2027 outlook and its longer-term 2031 targets unchanged.\n\n The concern is what lies ahead: higher input costs, currency moves, rising tariffs, shipping delays to North America and retailers leaning increasingly on promotions. The broker said the North American outlook was “shakier” than it had expected.\n\n Sponsored content \n Ready to put what you’ve learned into practice? \n\nTry IG’s platform with £10,000 in virtual funds and practise trading\nwithout putting you",
-          "body_source": "원문 본문 · www.asktraders.com",
-          "article_url": "https://www.asktraders.com/analysis/nike-shares-williams-trading-cuts-to-sell-with-21-price-target/"
+          "body": "Nike stock price forecast and analyst consensus Nike financial results: Revenue falls 11% as profitability deteriorates Nike earnings and revenue forecasts for 2027-2028 Nike targets profitability recovery by 2031 Nike stock valuation scenarios Major risks to Nike’s stock price forecast \n\n Nike (NYSE: NKE) shares traded at $32.26 on December 22, 2026, down 0.4% as of 1:04 p.m. ET, giving the company a market capitalization of approximately $47.9 bn.\n\n The stock fell 6.65% following the release of second-quarter fiscal 2027 results before recovering partially on Monday. Shares have lost approximately half their value since the beginning of 2026 and are heading toward a fifth consecutive annual decline.\n\n The latest earnings report showed accelerating revenue contraction, weak demand across major product categories and continued market share losses.\n\n Nike shares are trading near their low",
+          "body_source": "원문 본문 · beinsure.com",
+          "article_url": "https://beinsure.com/news/nike-nyse-nke-stock-price-forecast-wall-street-cuts-targets/"
         }
       ]
     },
@@ -484,26 +490,24 @@
       "ticker": "NVO",
       "market": "해외",
       "candidates": 30,
-      "today_count": 9,
+      "today_count": 13,
       "stories": [
         {
-          "title": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
-          "published_kst": "2026-12-22T06:53+09:00",
+          "title": "Novo Nordisk Receives Glemway Approval as AstraZeneca Acquires Rhythm Pharmaceuticals for $10.1 Billion",
+          "published_kst": "2026-12-23T06:54+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWp2S3pZWW9xVGlPZHhBT2N2andzRHJvUzh4YzV3N1BNX3dVMVpzYThoYktjWUhuYjRvT0VCRTk0NFUyS1dYRXJXS2JncnM0UVB0UUwweVFObjBTZmhZU0d5Z1ZvRGJYUDk3N2FHbjRDc0NxbmM4ZXFqaHFsUGN2MXBNdm1FYUY3S0c3QU9JRW9Nc2xDOWww?oc=5",
-              "published_kst": "2026-12-22T06:53+09:00"
+              "publisher": "GeneOnline",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWlxM0dNbGZ2Um1OQjNPY2lsUEFCbDZXSlZqdDNPSmExLVV2b01CQlNhbjk0V3lUUnl2dzRRM3NpTWN4ck1IRThnSkluOEtUZzloenNmREJNNFdzX1lMOTFNU0xOckZlbXY4eXJnQnZvQmR2VWlscDVFWExyTW9TbTBBd0tjODdVX0ZMV0xmdDJVV0RwQWxPV1k1SmNGYlhmdjFaWVdiNHFlLXJIQ1NGZTlCdE9fMmt1cjFMUl9nd09QQll2NFRJOTBR?oc=5",
+              "published_kst": "2026-12-23T06:54+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy? \n\n Omor Ibne Ehsan \n Mon, December 21, 2026 at 2:53 PM MST 3 min read \n\n LLY +0.28% \n\n NVO -0.62% \n\n NVO -0.62% \n\n Quick Read Lilly holds the edge over Novo despite a pricier multiple, as Novo's 11 times earnings flatters a profit inflated by a one-time rebate reversal. \n Lilly's third-quarter revenue jumped 39% as volume climbed 53%, outrunning a 15% price drop, while Novo's sales grew just 4%. \n Glemway lost to Zepbound in a head-to-head trial, 20% weight loss versus 24%, leaving Novo unable to win on price alone. \n Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and Eli Lilly didn't make the cut. See the names that beat LLY. The report is free. See if any of your stocks made the cut. \n The FDA approved Glemway, a new weight-loss shot, on Thur",
-          "body_source": "원문 본문 · finance.yahoo.com",
-          "article_url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stock-11-times-215327884.html"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     }
