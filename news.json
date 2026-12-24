@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T09:36:44+09:00",
-  "today_kst": "2026-12-23",
+  "fetched_at": "2026-12-24T09:31:55+09:00",
+  "today_kst": "2026-12-24",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
     "국내": [
@@ -14,15 +14,16 @@
   },
   "counts": {
     "종목": 18,
-    "기사": 18,
-    "교차확인": 1,
-    "본문확보": 11,
+    "기사": 17,
+    "교차확인": 2,
+    "본문확보": 6,
     "하단이탈": 0
   },
   "errors": [
     "델/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "컨스텔레이션 브랜즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "퍼스트솔라/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "퍼스트솔라/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
+    "퍼스트솔라/구글: HTTPError: HTTP Error 429: Too Many Requests",
     "컨스텔레이션 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "비스트라 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "이오스 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
@@ -32,7 +33,7 @@
     "시스코 시스템즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "버티브 홀딩스/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "록히드마틴/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "마이크로소프트/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "마이크로소프트/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "나이키 B/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "노보노디스크 ADR/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
@@ -41,24 +42,29 @@
       "ticker": "000660",
       "market": "국내",
       "candidates": 90,
-      "today_count": 82,
+      "today_count": 62,
       "stories": [
         {
-          "title": "'4950만달러 투자' SK하이닉스, AI 데이터센터 테스트베드 짓는다",
-          "published_kst": "2026-12-23T09:32+09:00",
+          "title": "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자",
+          "published_kst": "2026-12-24T07:43+09:00",
           "relevance": "direct",
           "sources": {
             "네이버 금융": {
-              "publisher": "이코노미스트",
-              "url": "https://n.news.naver.com/mnews/article/243/0000107508",
-              "published_kst": "2026-12-23T09:32+09:00"
+              "publisher": "헤럴드경제",
+              "url": "https://n.news.naver.com/mnews/article/016/0002741208",
+              "published_kst": "2026-12-24T07:43+09:00"
+            },
+            "구글 뉴스 RSS": {
+              "publisher": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5",
+              "published_kst": "2026-12-24T07:44+09:00"
             }
           },
-          "source_count": 1,
-          "verification": "single_source",
+          "source_count": 2,
+          "verification": "cross_confirmed",
           "explainable": true,
-          "importance": 9.0,
-          "body": "산호세 남부서 1~5㎿급 테스트베드 세워...고객 맞춤형 R&D 강화\n엔비디아·AMD GPU로 차세대 HBM 등 시스템 성능 검증 \n\n 경기도 이천시 SK하이닉스 본사 모습. [사진 연합뉴스] \n\n[이코노미스트 정지은 기자] 고대역폭메모리(HBM)를 필두로 한 차세대 인공지능(AI) 메모리 시장에서 고객사별 맞춤형 설계 역량이 핵심 경쟁력으로 떠오른 가운데, SK하이닉스가 글로벌 AI 반도체 기업들이 밀집한 미국 실리콘밸리에 전용 실증 인프라를 구축하며 현지 연구개발(R&D) 보폭을 넓힌다.\n\n23일 업계와 SK하이닉스 미국법인의 채용공고 등에 따르면 회사는 캘리포니아주 산호세 남부에 가칭 'SK AI 테스트베드'를 조성하는 작업을 추진 중이다. 이 시설은 SK하이닉스가 지난 4월 4950만달러에 사들인 연면적 약 3100평 규모의 현지 건물 일부 공간에 마련될 것으로 알려졌다.\n\n이번 테스트베드는 상용 데이터센터와 동일한 조건을 구현해 메모리 반도체가 전체 AI 연산 시스템 효율에 어떤 영향을 미치는지 따져보는 연구 거점으로 운영된다. 회사는 전력 용량 1~5㎿(메가와트)급 규모의 AI 데이터센터 환경을 단계적으로 갖출 방침이며, 엔비디아와 AMD를 포함한 여러 제조사의 그래픽처리장치(GPU) 플랫폼을 교차 활용할 예정이다.\n\n핵심 연구 목표는 실제 거대언어모델(LLM)을 가동하는 조건에서 GPU와 중앙처리장치(CPU), 메모리 간의 가장 이상적인 조합 비율을 도출하는 데 맞춰져 있다. 메모리 용량과 배치 구조 변화에 따른 AI 응답 속도 및 데이터 처리량 추이를 정밀 측정하고, 연산 과정에서 발생하는 시스템 병목 구간을 찾아내 제품 완성도를 끌어올린다는 전략이다.\n\n실증 환경의 현실성을 높이기 위한 기반 설비도 두루 갖춘다. 공랭식과 액체냉각 방식을 함께 적용하고 연료전지, 배터리",
+          "importance": 11.5,
+          "body": "헤럴드경제 언론사 구독되었습니다. \n메인 뉴스판에서 주요뉴스를 \n 볼 수 있습니다. \n 보러가기 \n 닫기\n이동 통신망을 이용하여 음성을 재생하면 별도의 데이터 통화료가 부과될 수 있습니다.\nCopyright ⓒ 헤럴드경제. All rights reserved. 무단 전재 및 재배포 금지.\n기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다. 언론사는 개별 기사를 2개 이상 섹션으로 중복 분류할 수 있습니다.\n헤럴드경제 구독하고 메인에서 바로 만나보세요! 구독하고 메인에서 만나보세요!\n언론사의 주요 뉴스를 메인에서 바로 만나보세요! 주요 뉴스를 메인에서 만나보세요!\n이 기사를 본 이용자들이 함께 많이 본 기사, 해당 기사와 유사한 기사, 관심 기사 등을 자동 추천합니다\n로그인 \n\n 전체서비스 \n\n 서비스안내 \n\n 오류신고 \n\n 고객센터 \n\n 기사배열 책임자 : 김수향 \n 청소년 보호 책임자 : 이정규 \n\n 각 언론사가 직접 콘텐츠를 편집합니다.\n ⓒ 헤럴드경제 \n\n 이 콘텐츠의 저작권은 저작권자 또는 제공처에 있으며, 이를 무단 \n이용하는 경우 저작권법 등에 따라 법적 책임을 질 수 있습니다.\n\n NAVER\n{{officeName}} 언론사 알림이 설정되었습니다.{{#isSupportedNaverappNotificationSetting}} 네이버앱 전체 푸시 알림도 활성화된 상태입니다.{{/isSupportedNaverappNotificationSetting}}",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -67,29 +73,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 72,
+      "today_count": 80,
       "stories": [
         {
-          "title": "美반도체주 급락에도 코스피 상승 출발…삼성전자·하이닉스 강세",
-          "published_kst": "2026-12-23T09:18+09:00",
+          "title": "삼성전자·보스턴다이내믹스가 고객…주가 20% 급등한 부품사",
+          "published_kst": "2026-12-24T09:23+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "한국경제",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTjFnUjRfUFlVT0owNnN1dUtZX2I5SEVjSDJWaWcxX25MYWxQZzNUdWhuQ3prS2RMSmtCWm5oc1YzdFctbWZ6cWh0SWY3dXF1YW1YczVRbTd2QQ?oc=5",
-              "published_kst": "2026-12-23T09:18+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12eXpRVEt0Z2RPQmx1a1h6ZEJOa3R3dGVrcUpqWGFaWW54MkU0eEpUQThWLUVWZUxLS0xVZE1vZ21pLVVSYUI4MnloakdlY0tRVEFsMTA0UnBYZw?oc=5",
+              "published_kst": "2026-12-24T09:23+09:00"
             },
             "네이버 금융": {
               "publisher": "한국경제",
-              "url": "https://n.news.naver.com/mnews/article/015/0005368819",
-              "published_kst": "2026-12-23T09:19+09:00"
+              "url": "https://n.news.naver.com/mnews/article/015/0005369315",
+              "published_kst": "2026-12-24T09:24+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 11.5,
-          "body": "사진=연합뉴스 \n미국발 반도체주 악재에 뉴욕증시가 휘청였지만 국내 증시는 정반대 흐름을 보이고 있다. 전날 미국의 대중국 수출통제 강화 우려를 선반영한 데다 낙폭이 컸던 반도체 대형주를 중심으로 저가 매수세가 유입된 영향으로 풀이된다.\n\n23일 코스피지수는 전 거래일보다 27.23포인트(0.53%) 오른 5200.64에 출발했다. 장 초반 상승폭을 키워 오전 9시12분 기준 1.87% 상승하고 있다. 유가증권시장에서는 13거래일 연속 순매도를 이어온 외국인이 순매수로 돌아섰다. 기관도 매수 우위를 보이는 반면 개인은 주식을 팔고 있다.\n\n시가총액 상위 종목 가운데 삼성전자와 SK하이닉스가 각각 2.91%, 2.12% 오르며 지수 상승을 이끌고 있다. 삼성바이오로직스(1.00%), KB금융(2.50%), 현대차(2.37%) 등도 동반 상승세다.\n\n간밤 미국 증시는 미·중 반도체 갈등이 다시 격화할 수 있다는 우려에 일제히 하락했다. 다우존스30산업평균지수는 0.04% 내린 4만9781.23, S&P500지수는 0.42% 하락한 7318.07에 거래를 마쳤다. 기술주 중심의 나스닥지수는 1.08% 떨어진 2만4745.98을 기록했다.\n\n미국 상·하원이 동맹국에도 대중국 반도체 장비 수출통제에 동참하도록 압박하는 법안을 통과시키면서 반도체주 매물이 쏟아졌다. 중국이 맞대응 차원에서 미국산 반도체에 관세를 부과하거나 희토류 등 핵심 광물의 수출 규제를 강화할 수 있다는 우려도 투자심리를 짓눌렀다.\n\n여기에 세계 3대 신용평가사인 S&P글로벌레이팅스가 수출통제 위반 가능성과 관련 조사 등을 이유로 엔비디아의 장기 신용등급을 AA에서 AA-로 낮추면서 엔비디아 주가는 4.6% 하락했다. 필라델피아 반도체지수도 장중 6.23%까지 밀린 뒤 낙폭을 일부 만회했지만 4.57% 하락 마감했다.\n\n증권가",
+          "body": "비에이치 베트남 2공장 전경 / 사진=비에이치 \n비에이치가 24일 장 초반 상승세다. 삼성전자와 북미 휴머노이드 업체를 신규 고객사로 확보해 내년 로봇 부품 매출이 본격화할 것이란 증권가 전망이 투자심리를 자극한 것으로 풀이된다. 기존 스마트폰 부품 사업에 로봇을 새로운 성장축으로 더하면서 실적 개선과 기업가치 재평가 기대가 커지고 있다.\n\n이날 오전 9시12분 비에이치는 전 거래일 대비 19.12% 오른 1만9310원에 거래되고 있다. 증권가에서 비에이치의 로봇 사업에 대한 긍정적인 평가를 내린 영향이란 분석이다. 대신증권은 이날 비에이치에 대해 2027년 로봇 사업을 본격화하면서 실적 성장과 기업가치 재평가가 기대된다고 분석했다. 투자의견 '매수'와 목표주가 2만6000원을 유지했다.\n\n이 증권사 박강호 연구원은 보고서에서 \"삼성전자와 북미 휴머노이드 업체를 신규 고객으로 확보해 로봇 관련 매출이 가시화될 것\"이라고 내다봤다. 로봇 사업의 핵심은 무선충전모듈시스템(BMS)과 연성인쇄회로기판(RF PCB) 공급이다.\n\n비에이치는 올해 보스턴다이내믹스에 BMS를 공급한 데 이어 2027년 삼성전자와 북미 휴머노이드 업체로 공급망을 확대할 것으로 예상된다. 삼성전자가 2027년 휴머노이드 공개를 추진하는 가운데 BMS뿐 아니라 디스플레이용 RF PCB 공급 가능성도 거론된다.\n\n북미 휴머노이드 업체와는 손가락과 관절, 액추에이터 등에 들어가는 연성PCB 공급을 추진하고 있다. 샘플 공급 이후 양산 단계에 진입하면 기존 스마트폰 부품 사업에 이은 새로운 매출원이 될 수 있다는 게 대신증권의 분석이다. 애플의 폴더블 아이폰 생산 확대와 삼성전자의 갤럭시Z폴드8 판매 호조도 기존 사업의 성장 요인으로 꼽힌다.\n\n대신증권은 비에이치의 2026년 4분기 매출과 영업이익을 각각 5610억원, 42",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -98,24 +104,24 @@
       "ticker": "329180",
       "market": "국내",
       "candidates": 90,
-      "today_count": 12,
+      "today_count": 7,
       "stories": [
         {
-          "title": "정기선 회장, 특수선 위해 동분서주…HD현대 '약한 고리' 기지개 켜나",
-          "published_kst": "2026-12-23T00:01+09:00",
+          "title": "정기선 HD현대 회장 “AI 활용 넘어 일하는 방식 바꿔야”",
+          "published_kst": "2026-12-24T08:51+09:00",
           "relevance": "direct",
           "sources": {
             "네이버 금융": {
-              "publisher": "더팩트",
-              "url": "https://n.news.naver.com/mnews/article/629/0000564486",
-              "published_kst": "2026-12-23T00:01+09:00"
+              "publisher": "헤럴드경제",
+              "url": "https://n.news.naver.com/mnews/article/016/0002741233",
+              "published_kst": "2026-12-24T08:51+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": true,
           "importance": 7.0,
-          "body": "11월 누계 함정 수주 달성률 15.3%\n페루 이어 캐나다도 함정 도움 손짓 \n\n 정기선 HD현대 회장이 2025 APEC CEO 서밋 '퓨처 테크 포럼 조선'에서 기조연설을 진행 중인 모습 /HD현대 \n\n[더팩트 | 박성호 기자] 정기선 HD현대 회장이 함정 사업의 신규 수주를 위해 동분서주하고 있다. 그동안 상대적으로 부진했던 특수선 사업이 반등할 조짐을 보이면서 HD현대의 사업 포트폴리오 다변화 전략에도 속도가 붙을 것이란 기대가 커지고 있다.\n\n23일 관련 업계에 따르면 HD현대의 지난 11월 누계 기준 연간 수주 목표 달성률은 116.1%(232억7900만달러)로 연간 목표를 초과 달성했다.\n\n다만 주요 사업 부문별로 보면 실적은 엇갈렸다. 조선 부문 계열사인 HD현대중공업과 HD현대삼호, HD한국조선해양은 모두 올해 수주 목표를 초과 달성했다. 하지만 수주 실적은 핵심 사업인 상선 부문에 집중됐다.\n\n대표적으로 HD현대중공업은 특수선 사업을 운영하고 있지만 해당 부문의 연간 수주 목표 달성률은 15.3%(4억6100만달러)에 그쳤다. 같은 기간 상선 부문이 올해 수주 목표를 초과 달성하며 전체 실적을 견인했다.\n\nHD현대삼호 역시 조선 부문에서 100%를 웃도는 수주 실적을 기록했지만 산업설비 부문은 연간 수주 목표를 채우지 못했다.\n\n특히 HD현대중공업의 특수선 사업 수주는 2024년을 기점으로 정체된 흐름을 보이고 있다.\n\n함정 사업은 2024년 당시 연간 수주 목표의 58.5%에 해당하는 5억7800만달러를 기록하며 성장 기대감을 키웠다. 이후 HD현대중공업은 2025년 수주 목표를 15억6700만달러로 상향했지만 실제 수주액은 4억4400만달러에 그쳤다. 이에 연간 수주 목표 달성률도 28.3%로 낮아졌다.\n\n그럼에도 HD현대중공업은 올해 함정 사업 수주 목표를 전년",
+          "body": "HD현대, 10개사 ‘체인지 리더’와 소통행사\n정 회장, 5회 연속 함께하며 혁신 주문\nAI 전환에 초점…기술활용→조직문화 혁신\n“AI라는 금맥에 집착 말고 변화 고민해야” \n\n 정기선 HD현대 회장이 23일 경기 성남시 판교 글로벌R&D센터에서 기업문화 개선 아이디어를 나누는 ‘하이파이브데이(HI-5 DAY)’에서 발언하고 있다. [HD현대 제공] \n\n[헤럴드경제=김용재 기자] “이 일을 꼭 지금처럼 해야 하는 것일까?”\n\n정기선 HD현대 회장이 직원들과 만난 자리에서 던진 변화와 혁신의 화두다. 정 회장은 인공지능(AI)을 업무 효율화 수단으로만 쓸 것이 아니라 일하는 사고와 방식까지 바꿔야 한다고 주문했다. AI 전환의 초점을 기술 도입에서 조직문화 혁신으로 넓혀야 한다는 메시지다.\n\nHD현대는 지난 23일 경기 성남시 판교 HD현대 글로벌R&D센터에서 정 회장이 참석한 가운데 기업문화 개선 아이디어를 공유하는 ‘하이파이브데이(HI-5 DAY)’를 열었다고 24일 밝혔다.\n\n행사에는 HD한국조선해양, HD현대중공업, HD건설기계, HD현대오일뱅크, HD현대일렉트릭 등 그룹 10개 계열사의 ‘체인지 리더(Change Leader)’ 100여명이 참석했다. 체인지 리더는 조직의 변화와 혁신을 이끌고 이를 전사로 확산하는 역할을 맡는다.\n\n하이파이브데이는 구성원이 관행에서 벗어나 새 해법을 찾고 미래를 주도하도록 회사가 뒷받침해야 한다는 정 회장의 경영 철학에서 출발했다. 2024년 하반기 첫 행사 이후 이번 5회차까지 정 회장이 꾸준히 참석했다. 참여 대상도 MZ세대 직원에서 연구·설계 직책자, 생산관리자 등으로 넓어졌다.\n\n참석자들은 그룹 공통 과제인 AI 에이전트 개발 우수 사례를 공유하고, 올해 목표의 실천 방안과 성공·실패 경험을 논의했다. 성과뿐 아니라 시행착오까지 계열사 ",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -124,98 +130,76 @@
       "ticker": "DELL",
       "market": "해외",
       "candidates": 29,
-      "today_count": 16,
+      "today_count": 19,
       "stories": [
         {
-          "title": "Dell Technologies (NYSE:DELL) Shares Down 2% - Here's What Happened",
-          "published_kst": "2026-12-23T07:31+09:00",
+          "title": "Dell Stock Up 186% in 2026 With $202B Revenue Outlook",
+          "published_kst": "2026-12-24T07:17+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "MarketBeat",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXdjbm9IN1RGc0JrTGpnNTkzZTR0QXZINUFMbHk1OWlKMEtXNE1LclFMYXA4VThyc2M2MFhtcklWYl8yaTZ1UFo2TXVXTVBiN09BTnJPNW5YNGlOTzJZOXJvMXNDcDBvNHdlV1pyQnh0UHhoeVZJdHRYeDBTZVJIY2NKNzh2TXRndUYyX2NuaFpzRS1VMUl0dHRaRHNkVF8tUmsxOGxNZEtIeVZBSk9yQkdKRF8wYVhZQ1RGUDRn?oc=5",
-              "published_kst": "2026-12-23T07:31+09:00"
+              "publisher": "JournalArta",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcjNWQ3Q0ejhwV0ppRDdRck0zbDZYd1NLeGI1dzMxbGU5d2hLT0RwRkRIdUpnX2s0Z1UxV2pyX0NpVjhZUjNsckRHaGhhUDdXLXFuQzJqNVlYRVZraXJXR1NrUnhnYV9HSFRLR1NxUmdoY2t3bkF6VFRUdVJNTVJPVGQwNC03c1RxaDBZVUhZMElfN0RkVzVNR3RaS1ZsWlBiOTNkSXcwMWFaVWdBLUxSaU9n?oc=5",
+              "published_kst": "2026-12-24T07:17+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Dell Technologies (NYSE:DELL) Shares Down 2% - Here's What Happened \r\n\n Written by MarketBeat\n December 22, 2026\n\n Add As Preferred Source \n Share \n Share \n\n Share This Article\n Link copied to clipboard.\n\n Close \n\n Key Points \n Dell shares fell about 2% in Tuesday’s mid-day trading , reaching as low as $335.33; trading volume was 44% below its average. The article says no company-specific catalyst was confirmed, though it cites AI-server economics concerns as a possible factor. \n Dell reported quarterly revenue of $54.94 billion and EPS of $9.45, beating analyst estimates of $49.32 billion and $6.55, respectively; revenue rose 103.3% year over year. \n Analysts maintain a consensus “Moderate Buy” rating, with an average price target of $524.75. Dell also announced a quarterly dividend of $0.63 per share. \n MarketBeat previews the top five stocks to own by January 1st . \n\n Dell Technologie",
-          "body_source": "원문 본문 · www.marketbeat.com",
-          "article_url": "https://www.marketbeat.com/instant-alerts/price-dell-technologies-nyse-dell-shares-down-2-heres-what-happened-2026-12-22/"
+          "importance": 8.0,
+          "body": "Analysis · Markets · Stocks \n Dell’s 186% Stock Rally Rides on AI Servers and a $202 Billion Sales Outlook Dell's stock has gained 186% this year on the AI boom, and management now expects $202 billion in full-year revenue. Chip export curbs and higher Treasury yields cloud the wider AI trade.\n\n By Matthew Jonathan \n Dec 23, 2026, 5:17 PM ET · 2 min read \n\n Follow us on Google \n\n Dell Technologies' 186% gain this year appears to rest on AI servers, and its next leg may depend on how long that demand holds. The climb has been steeper: at its high point in 2026, the year-to-date advance reached 373%.\n The company (NYSE: DELL) supplies servers, storage systems and networking equipment that integrate Nvidia's advanced AI chips. Management now expects full-year revenue to jump 78% to $202 billion, compared with its previous guidance of $192 billion.\n\n Advertisement\n\n Quarterly revenue more th",
+          "body_source": "원문 본문 · journalarta.com",
+          "article_url": "https://journalarta.com/en/2026/12/24/dells-186-stock-rally-rides-on-ai-servers-and-a-202-billion-sales-outlook/"
         }
       ]
     },
     "컨스텔레이션 브랜즈": {
       "ticker": "STZ",
       "market": "해외",
-      "candidates": 8,
+      "candidates": 7,
       "today_count": 2,
       "stories": [
         {
-          "title": "Constellation Brands (STZ) Reaffirms Guidance Following A Reset In Its Fair Value Story",
-          "published_kst": "2026-12-23T03:11+09:00",
+          "title": "McCormick or Constellation Brands: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+          "published_kst": "2026-12-24T06:54+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR013UGRHSW54UjhacndLRmt4Mjlyb3RhS211c21LalZHblU1LXpOOFVQalR5Z2JfRG00Rjc0RGVna0xPWXFNTGh2cThSUXBudUZyWW5vN0ZxWVJ4TENhSEhadUhLc2RJTVU1eFAtR0JabXpLSENFYW5raURjNExTRGk1Q196cEVkXzgzTWR6NEVobl9pT0lkNWpxSUJLdUYwYUxJcjhpX19lQzBjc1VDRXBpZTFOZmZKU3ZoWVhxQ0JfMk5qQldmaUdpR0ZUNEJzWlRCTzltdzhBY1dRQ0RTUFdOZ9IB6AFBVV95cUxOMVQ1TW5qS3c3N3JINHpJb1BTdkVCUnNNTm1mOHJmcWFXY2ZGbUZCOG9qZ1hENmJsaEhsbUVCbGtzeFVTOFlQWTg5UFdmdTVCVEFlV1Z1bnEzZndYY2dKTjg2bVNZYm9pYnZ5cFdhbVAyWDJwNDJCRXpIdUJOSGViNkhhTUxuNHp2VVlUMzY3TGlkbzFxaFdJZ3hjR2xwRUQtR0tNc096RHhTVWRKM1NLM0Y0c0JuMExBWlFnNnN0Tzc5NVBUNG55bHUwSTFYWVJOaDlYMjBpemxEQUN0VW5RNHR4djZhUERK?oc=5",
-              "published_kst": "2026-12-23T03:11+09:00"
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2dYNWRCOEcwbE4yMUdDMFI1Q05xNTFERDlwUTdrTXNCRmRpTTJIV09KRmVBTmd6UERmY0ZQRTlZeTBlbUtKYWFGQ0JJRkQyVktrU0lsTzgwUVZvZG95RzhJMERob2lzVWtqbFVJd085OVdrVVRIOGZzVUVFM3ctZ0VHY3BEelBGN1JEWnFiejMza2s2LVZlVXR3UHNadDhrTnQxX2ZMX3FzWlozbzYyN1FZVmdtVzY0aWdRNGJmVmxRTHdodG1v?oc=5",
+              "published_kst": "2026-12-24T06:54+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "United States / Beverage / NYSE:STZ Constellation Brands (STZ) Reaffirms Guidance Following A Reset In Its Fair Value Story \n BA\n\n Bailey Pemberton \n December 22, 2026, 18:11 UTC \n\n Add to favorites Share \n\n Constellation Brands (STZ) has reaffirmed its earnings guidance for the year ending February 2027, tying confidence in the higher end of that range to recent sales momentum and beer margin expectations.\n Constellation Brands shares have pulled back recently, with the 7 day share price return down 5.04% and the 30 day share price return down 6.29%, even after a 13.06% share price gain over the past 90 days and a 1 year total shareholder return that is down 3.45%, which points to momentum cooling after a stronger autumn period as investors reassess earnings reassurance and product launches like the Corona Non Alcoholic Dry ish Dispatch against a longer record of weaker multi year total",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/food-beverage-tobacco/nyse-stz/constellation-brands/news/constellation-brands-stz-reaffirms-guidance-following-a-rese"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "퍼스트솔라": {
       "ticker": "FSLR",
       "market": "해외",
-      "candidates": 13,
-      "today_count": 6,
-      "stories": [
-        {
-          "title": "First Solar, Inc. Market Cap – NASDAQ:FSLR",
-          "published_kst": "2026-12-23T03:21+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05d1J6SWlwMHV0SEZyU1BIOHNrQVp0bDN6TVVzR2NQaVZhMksyNWhMUjVFbWZwTnBWWGNDQmV6bmdNM181MHpLSGd0M2xaSWFyMkhSbDdHdXVaQXVxSXE3Ykp3U3o2ZUhtUFEwdlBMSjVsWGQ2Rjc2STh3?oc=5",
-              "published_kst": "2026-12-23T03:21+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "As of Dec 23, 2026, First Solar, Inc. market cap is ‪16.46 B‬ USD. It moves with the FSLR stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives First Solar, Inc. valuation.\nSelect market data provided by ICE Data Services . Select reference data provided by FactSet. Copyright © 2026 FactSet Research Systems Inc. Copyright © 2026, American Bankers Association. CUSIP Database provided by FactSet Research Systems Inc. All rights reserved. SEC filings and other documents provided by Quartr . © 2026 TradingView, Inc.",
-          "body_source": "원문 본문 · www.tradingview.com",
-          "article_url": "https://www.tradingview.com/symbols/NASDAQ-FSLR/financials-market-cap/"
-        }
-      ]
+      "candidates": 0,
+      "today_count": 0,
+      "stories": []
     },
     "컨스텔레이션 에너지": {
       "ticker": "CEG",
       "market": "해외",
-      "candidates": 13,
-      "today_count": 5,
+      "candidates": 10,
+      "today_count": 4,
       "stories": [
         {
-          "title": "Constellation Energy, Chesapeake utilities among four top-rated utilities dividend stocks (XLU)",
-          "published_kst": "2026-12-23T03:01+09:00",
+          "title": "MASSIVE POWER DEAL: Google Enters Massive 3.6-GW Power Deal with Constellation Energy",
+          "published_kst": "2026-12-24T06:49+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVhqM3dvQWo5RndPbjNNMklJOW1IZmFkQ0VQZlZMR2lqeHNvU1V3T1BRVVNjRmxoYTkyX0hSSUhyVHhTNmI3Z1l0VWhVbjlTSncyVGp1cUY2UngwTEZUSTVyRVhTVnpsUTFSS282MGZfSmpNcWJaV0U3MjF3aHNqN3lES2xsMjgyOFplc3lmZjg1NHVOZ1VWdVNEc0ZKbmwtaW1EeEdSVGF1WWpXYWo1VTM3U2xuRTRZamlZTVlfaFdQeG9s?oc=5",
-              "published_kst": "2026-12-23T03:01+09:00"
+              "publisher": "EnergyNow.com",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXRoQ2ZLWk1oemNaN2ozYkdBdTAyV2VjbGNEOGZxMDEyVTBCQndvTmxWQU5ESkdKcVBGSTVmcHhBOWwxbzRGZFpmekF0YzVhNnVDcnhIcHFQUjNhcWVMZWlmNXQydUlsQU5kMnFjejVnODJnaHhBLU83MThTbzByTVFJdXFkR1dTTzdhcExFVURkUm5BYV84dWlFUWI?oc=5",
+              "published_kst": "2026-12-24T06:49+09:00"
             }
           },
           "source_count": 1,
@@ -230,44 +214,69 @@
       "ticker": "VST",
       "market": "해외",
       "candidates": 30,
-      "today_count": 16,
+      "today_count": 11,
       "stories": [
         {
-          "title": "BMO Capital maintains Vistra at Outperform, raises price target to $201 from $190",
-          "published_kst": "2026-12-23T01:42+09:00",
+          "title": "Vistra (VST) Could Be 9% Undervalued As Amazon Nuclear Deal Lifts Its Story",
+          "published_kst": "2026-12-24T05:08+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUy0zU3BrZU45SG9RTVlNNUlpZWZPTFQ2SDVOdmVRNXZ5YjdfdkJndkZ1djN4WkJxTzkxa3dzNVl3VDZTRTF3b0daTll5TExvdlNxenNyZm9ORldhRWNmNldlZEstZDJnYnNBaWFtOUd0UjlDYkZodFJhUHJuUmQyQ1dpNFB3Ym1hUG94R1Q5Sks1a1F4ZUlXNU9iU3N6Tmkydk1GNE9GdUU4cTVSOWthSGlxZV9IMTFsOWtYWHpuazhHT0h1ekx1WDhBYWw0ZjNPZmVSdmUzUQ?oc=5",
-              "published_kst": "2026-12-23T01:42+09:00"
+              "publisher": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMnBNQjFDOHpmaDctUWhrSWRmQkpYcW1hNVE3SkpPNzh2YjdDS010QzZrU3ZIc25yRDVxcENoc2RzNVd2eTdSNHJFaDNmbmF0MUlUNHNiM29lcy13bXZkWTBjR1J6eU5vejJDT2poMUE4UDZvZGtLM2RiSFRKYUh2RmhEQndHQ0VjMEZCZ1BPMFlnZ1ZkOWMwd2ZsV180QzFOdGt6YUVncVVpNDFSU2wtd2tpUVE0VUxGVWN2akxvQWPSAcYBQVVfeXFMTWRTV2xROGNsVWYzRGt4aGpkRnhZMHZmVno0cmlsSVI2WFVlNXJrWmwzZlU3cXVCZjllbWxITWxreVBDVXNEUmN3UWNiTUl3X1ZUSGg1YzBPeE1KMWhMWEU2dnJrWTBmSEFhbzRYV3ZHV2lqaXhndzhTdlBkVHIySWVIOThTSkx1bkxDRGlITUtlU2lDU3h2QTZQVVM2eW1RU3NJd1ZMWlN6bkIxWTduYWhxczBqVzRibVVvOEZ5QXVrNFBRNFln?oc=5",
+              "published_kst": "2026-12-24T05:08+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body": "BMO Capital maintains Vistra at Outperform, raises price target to $201 from $190 Less than 1 min read \n\n VST \n BMO Capital maintained Vistra at Outperform and raised its price target to $201 from $190, a 5.8% increase. \n The price target implies an upside of 35.0% from the Dec 21 close of $148.90. \n Recent analyst actions on Vistra \n Date Firm Action Rating Price target Dec 22 B of A Securities Maintains Buy $215 Dec 21 Bernstein Reiterates Outperform $182 Dec 4 BMO Capital Maintains Outperform $190 \n\n Read the full article Get unlimited access to analyst updates and every other article on TradingView.\n Keep reading",
-          "body_source": "원문 본문 · www.tradingview.com",
-          "article_url": "https://www.tradingview.com/news/tradingview:769862e2a8f73:0-bmo-capital-maintains-vistra-at-outperform-raises-price-target-to-201-from-190/"
+          "importance": 6.0,
+          "body": "United States / Renewable Energy / NYSE:VST Vistra (VST) Could Be 9% Undervalued As Amazon Nuclear Deal Lifts Its Story \n BA\n\n Bailey Pemberton \n December 23, 2026, 20:08 UTC \n\n Add to favorites Share \n\n Amazon nuclear deal puts Vistra in the spotlight Vistra (VST) has just locked in a 20 year deal to supply Amazon with carbon free power from its Beaver Valley nuclear plant, while also pursuing a new small modular reactor project with Amazon and X energy.\n Investors have reacted quickly to the Amazon news, with Vistra’s 7 day share price return of 14.53% and 30 day gain of 28.61% helping offset a year to date decline of 10.29%, while a very large 5 year total shareholder return of about 7x signals longer term momentum remains strong.\n Scan the nuclear and AI power theme beyond Vistra by reviewing a hand-picked 16 nuclear energy infrastructure stocks that are already tied into the grid bu",
+          "body_source": "원문 본문 · simplywall.st",
+          "article_url": "https://simplywall.st/stocks/us/utilities/nyse-vst/vistra/news/vistra-vst-could-be-9-undervalued-as-amazon-nuclear-deal-lif"
         }
       ]
     },
     "이오스 에너지": {
       "ticker": "EOSE",
       "market": "해외",
-      "candidates": 21,
-      "today_count": 6,
+      "candidates": 14,
+      "today_count": 7,
       "stories": [
         {
-          "title": "Why Is Eos Energy (NASDAQ:EOSE) Up 2.17% Today as Investors Debate Cash Burn Versus 171% Revenue Growth?",
-          "published_kst": "2026-12-23T02:42+09:00",
+          "title": "Eos Energy (EOSE) Rises on $165M Tax Credit Sale",
+          "published_kst": "2026-12-24T04:09+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Kalkine",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFJzRXN2eG5uVE5LUmlTT3FMZGVBQmZ2aDlxN0Uzb2FxTEpBZDg5YVpCaWdKdVdCNVJETGZpNXVEZHBoSnZFZGJDaWpwS055SmlLMnpXZWVVQWc2N3UzcEpkYzUwTU9maWdpaGozcFdRZE9IVEphY0tXWVM0SzlYb2JrOC1ZVDBTb2lPYVJZT0xrcXdHTTd0Qy1XbW9fSFYyS1FfNDQ0RDFzUHNTeWJhTXhVcy1QekkwRnpzS3lQc0ZudmdXbENwd05jT18?oc=5",
-              "published_kst": "2026-12-23T02:42+09:00"
+              "publisher": "GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTFYWnFoYmxCS3dmSnp0Qm9aaEdKVzJlVU1GMkZTOGFkM2ZrMEFfZXVZZDlIdjhOdnBycl8zekwyMnUwTnB2eW1NRlRSbXpodGVwbDNBMnpaclhNOWRvdUNKeF9Hai0xZ3hoMktDVnExX3pRVkpfVVllTFFTS1F4VGhYeHpJR3lnSTh3bA?oc=5",
+              "published_kst": "2026-12-24T04:09+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+        }
+      ]
+    },
+    "알먼티": {
+      "ticker": "ALM",
+      "market": "해외",
+      "candidates": 18,
+      "today_count": 10,
+      "stories": [
+        {
+          "title": "Almonty Industries surges as Sangdong mine hits steady-state",
+          "published_kst": "2026-12-24T03:45+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaVNIMlo4UkNRMVJsVUFxSFUzOG9XUk9VdGFISlZ1YnpPSklCUm9Mcm15ak9jQ2NmNVZtUHVKYzV5VWw1Vm5YX1ZzbzZPVWRKZERMQnJENEFQemItVFpnSExpRlpXUVdQbkxWUFZ1TmpqOGI0ZW9YWUcxMFUwSUZiWUJwOHV5Tl8tNl9WZWh2clhaTG13ejB3cmU2TkwwWTVlbnR0dmMxQ1JkQzhQUkFDTHdSQ3RTUFU?oc=5",
+              "published_kst": "2026-12-24T03:45+09:00"
             }
           },
           "source_count": 1,
@@ -278,54 +287,27 @@
         }
       ]
     },
-    "알먼티": {
-      "ticker": "ALM",
-      "market": "해외",
-      "candidates": 10,
-      "today_count": 3,
-      "stories": [
-        {
-          "title": "Almonty's Sangdong Concentrator Handed to Metso After Week of Continuous Running",
-          "published_kst": "2026-12-23T05:33+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "AD HOC NEWS",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNVhYb2dOblVMcDBMa2ROY3hJMHR5SU8xRG5wNUpPa29HS0Y4ckowYjRRclR3dEtNMkU3bWxUSkNXTGdlUDNoWGV0c2FzcDd2M1ppYVdodnVBcGZHeUx2TXV3eTAxUDc4d0dIb3NKejRrX29IVGFNVldwMXBLWjhOTlhGODEzVHYyWlB3WlZCVVp5azBSQTZxSmZXT1NESUZnSGc2ZVZXZ0FQQkxyZGRQV2d4VGFQVlBXbi1GRVh1dFlHakNwOWJ1SmZlLWRJOHhJT1hPbkhmczFwTWR6cUdRZF84cXh6Yk0?oc=5",
-              "published_kst": "2026-12-23T05:33+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "Almonty's tungsten concentrator at Sangdong in South Korea has moved into a new phase, with Metso taking responsibility for the processing plant under performance guarantees. The handover follows seven straight days of round-the-clock operation, during which the facility settled into stable running.\nOutput quality is not yet at the company's own benchmark. Almonty reported a tungsten trioxide content of roughly 58% in the concentrate produced, against a target of 60%, while throughput reached about 55% of the capacity the plant was designed for. With commissioning now behind it, the focus shifts to optimizing recovery rates and the volume of ore processed.\nFor Western tungsten supply chains, continuous operation marks a step toward more dependable deliveries — though the quantity actually reaching the supply chain depends on output volumes, not operating hours alone. Sangdong began produ",
-          "body_source": "원문 본문 · www.ad-hoc-news.de",
-          "article_url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/almonty-s-sangdong-concentrator-handed-to-metso-after-week-of-continuous-running/70695794"
-        }
-      ]
-    },
     "크레도 테크놀로지": {
       "ticker": "CRDO",
       "market": "해외",
-      "candidates": 10,
-      "today_count": 9,
+      "candidates": 18,
+      "today_count": 12,
       "stories": [
         {
-          "title": "Credo Technology Group Holding (CRDO) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards",
-          "published_kst": "2026-12-23T09:22+09:00",
+          "title": "Credo more than doubled quarterly revenue to $5...",
+          "published_kst": "2026-12-24T04:18+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRDBuNlZJdHNWdldNVVIwN0hackYwRGhEbWx1X3VEaldmZ3dnODdNYUZmYWRRelkzeWNZNU04clF4bmxhdk1PcWo1MEVUWG16Sk5oNWxBOXZOXzhlTWNUSEFtN25RZ0RhRXlCWDJsUkpud2RrYjl0akFsMFlWXzVUSWdHM1JyRk1WUzNaLWtxQlU0d0RGT3cwZndldERFN0luS1Z2aVhWZjBUcnJFdkF5Q2tlQnQ0bk9MY1Q4MEpZRjFUelNwT2dUc29ROTU?oc=5",
-              "published_kst": "2026-12-23T09:22+09:00"
+              "publisher": "Pluang",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc3JfU1FhQ3FieWppTjR0XzJfUFY4X2hwNGRDWVVJTjZQdUJwUkdvOHA4dW4yaFJISUl0blFuZGE1Q0ZlN3oweDVhLVE1aF9abDZXUVBDc3RHTkpQQm1HWnVkeUJlOHBVRkJ2MGI2SDFKaUtTWEdXVG9TMUxjV1BnVXFwaWhnUldDR213?oc=5",
+              "published_kst": "2026-12-24T04:18+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
+          "importance": 6.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -334,26 +316,24 @@
       "ticker": "GOOGL",
       "market": "해외",
       "candidates": 30,
-      "today_count": 13,
+      "today_count": 17,
       "stories": [
         {
-          "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
-          "published_kst": "2026-12-23T06:10+09:00",
+          "title": "Form 4 Alphabet Inc Class C For: 23 December By Investing.com",
+          "published_kst": "2026-12-24T09:13+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc05wdHpVQVhVUm5nWXdFRkF4OFFDemxsS3A3UXgweWFicDlTVXc?oc=5",
-              "published_kst": "2026-12-23T06:10+09:00"
+              "publisher": "Investing.com Canada",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV1VwajctOUpJRXY5QklnejIwLXU2U011QXlrWXNNMzUtREJaemdkSzV4V01CX0lBbDJ6TzlBaV9qbzFsd0p5NHlKMnNjUjVaWWZJVDNZMFFNZ2N0RDY5Tl9ROWZMc204Q3NTTC1MY3dSWXc4bms0WUJSUHFlLTI0YnVhaEFrWWYtMW9JaW5HUXBPdlhzRndsdUtvSW9MOXZMbEFTY3BqZw?oc=5",
+              "published_kst": "2026-12-24T09:13+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working \n\n Nikko Henson \n Tue, December 22, 2026 at 3:10 PM CST 5 min read \n\n GOOGN +0.63% \n\n ANT -5.87% \n\n OPAI.PVT \n\n Key Takeaways Alphabet (GOOG) surpassed OpenAI and Anthropic (ANT) in daily developer spending on OpenRouter on Nov. 29. \n Google's new Gemini Helium model reduces estimated coding costs by 20% to 30%, while Anthropic's Claude Opus 5.6 is narrowing the competitive gap. \n Google Cloud revenue grew 103% year over year in the third quarter, while its operating margin expanded to 36%. \n At its Dec. 21 closing price of $285.87, Alphabet looks like a Buy given its more attractive valuation and growing AI business. \n\n Alphabet is giving developers more reasons to spend their AI budgets on Gemini. \n Following the November release of Gemini 4 Neon, Google's models briefly over",
-          "body_source": "원문 본문 · finance.yahoo.com",
-          "article_url": "https://finance.yahoo.com/technology/ai/articles/gemini-passes-openai-anthropic-daily-211014176.html"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -361,42 +341,17 @@
       "ticker": "CSCO",
       "market": "해외",
       "candidates": 30,
-      "today_count": 20,
+      "today_count": 12,
       "stories": [
         {
-          "title": "Cisco Options Spot-On: On December 22nd, 48,584 Contracts Were Traded, With 1.01 Million Open Interest",
-          "published_kst": "2026-12-23T06:30+09:00",
+          "title": "Cisco Options Spot-On: On December 23rd, 57,932 Contracts Were Traded, With 1.03 Million Open Interest",
+          "published_kst": "2026-12-24T06:30+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "Moomoo",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUTZkc2tXTHgwT19NbFVURkFocmd4SEF6a083Q1BxeVg5TVBham5KYTZFaTVubnlWdFc5S0tlVHJoZEF6U3ZvakpwVWhJeUR0YUxxYVZiTkg5bHRiejMyZ296UHFpbVlGWUxrekltSmJrTTFtYnhzMFJrdVJLWkNSYnRHSG1taC1GOTlhdWs3aUlfcW5KQlZXa1pXMVFSS1Q2eTQtazVB?oc=5",
-              "published_kst": "2026-12-23T06:30+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body_error": "본문 추출 실패 · 구글복원: ValueError"
-        }
-      ]
-    },
-    "버티브 홀딩스": {
-      "ticker": "VRT",
-      "market": "해외",
-      "candidates": 30,
-      "today_count": 18,
-      "stories": [
-        {
-          "title": "Vertiv: AI Infrastructure Hasn't Collapsed (Rating Upgrade) (VRT)",
-          "published_kst": "2026-12-23T01:15+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWpyMmRFSXJXOXlLQl83dTBUQ1RMQXg4SzBHSHdjeGRNVGxmcUFZV3dEMkVVLVlHM1JjN1ZhYWN2TGg1MElFU3FQS0h2MmwyOUxtTEJScURYSnFuUkotQzNtTFJtYjhUb0tqczM0ZHZxLTFZbktXMzl5Yjl6N3VUNmVET0NnM2lwN2dEVnIxQ05FQ1k?oc=5",
-              "published_kst": "2026-12-23T01:15+09:00"
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVHpRLXUzeFJVMm5aRTVGSzRuOEQ2U24tbzJuN0YyUFFUMHBfSEVkaHRQOGJvUUV6eERqZUJsbjVOMXRqMWs0THRoaDVHLS1FeXlVXzdMakF5cVE1RjI3bjBVQmhjSVVTVVpKSUNFYWxFeEtnRUVzZmx2OTBYTjladGdRSGkwbWhDSHBOQUlYenhST1h6aGt6R0hFTlBnSUo4eU80YzRR?oc=5",
+              "published_kst": "2026-12-24T06:30+09:00"
             }
           },
           "source_count": 1,
@@ -407,30 +362,53 @@
         }
       ]
     },
-    "록히드마틴": {
-      "ticker": "LMT",
+    "버티브 홀딩스": {
+      "ticker": "VRT",
       "market": "해외",
-      "candidates": 30,
-      "today_count": 10,
+      "candidates": 14,
+      "today_count": 8,
       "stories": [
         {
-          "title": "Lockheed Martin wins $193M contract modification for F-35 upgrades",
-          "published_kst": "2026-12-23T07:16+09:00",
+          "title": "Form 144 | Vertiv Holdings(VRT.US) Officer Proposes to Sell 19.55 Million in Common Stocks",
+          "published_kst": "2026-12-24T07:55+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmxEMDdaLVhMdFJNbzNDQ2dEQ2JKQkRpdkQwVlhna3prcXA2YVhLQ3dkaXN0R1dvcDZSdnVfR3pFM0tHbWRIaXNKUDZBcWdDN0NvNGt5cjgwSEk1M0FiUEsta0pNYzZwMFo3RVFuNVdMeWwzQzBrWDJFZjEzLUY1X2FRdjl5SWgyY0NJMk8tT1dTZjNzTk9FTE5MT3MxV2c2Nl9OT0s1WGJzR1pTOEhIX0ZreW00X0tnN0dpbVpRUzJvX3NYSEQw?oc=5",
-              "published_kst": "2026-12-23T07:16+09:00"
+              "publisher": "Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNenV5aVFRMXllSjI4NUk1SkZ2X3d6NVIyOGdZTWVqWUpHYjltbTdtWXgybjVYVmhyb21DcGtITGpBbVF6b09ldU51OFpWN2RhZS0wNG40bWU3UmtRVEE5dnZ5WTV0SV9pR085cnV5U0xidzNGdHlWbWdta3pJZEdCOWdMY3docUVLelNYeFNOQmlMc20xc1JULXpFZm8ySm1GWWpjN2pB?oc=5",
+              "published_kst": "2026-12-24T07:55+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body": "Lockheed Martin wins $193M contract modification for F-35 upgrades Less than 1 min read \n\n LMT \n Key points:\n Lockheed Martin , via its Aeronautics unit, wins a $192.8M contract modification to continue F-35 Joint Strike Fighter upgrades and retrofit work. The work includes aircraft upgrades, engineering support, installation of modifications, and procurement of upgrade kits, tooling, and test equipment. The upgrades support the U.S. Air Force, Navy, Marine Corps, international partners, and FMS customers. The contract includes $165.3M in U.S. and international defense funding, including $27.5M from FMS customers. The work will be performed in Fort Worth, Texas, and is expected to be completed by June 2033 The contract was awarded by Naval Air Systems Command. \n Disclaimer Content provided by Seeking Alpha is intended for information purposes only, and that Seeking Alpha does not offer a",
-          "body_source": "원문 본문 · www.tradingview.com",
-          "article_url": "https://www.tradingview.com/news/seekingalpha:0f07837be094b:0-lockheed-martin-wins-193m-contract-modification-for-f-35-upgrades/"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: ValueError"
+        }
+      ]
+    },
+    "록히드마틴": {
+      "ticker": "LMT",
+      "market": "해외",
+      "candidates": 30,
+      "today_count": 15,
+      "stories": [
+        {
+          "title": "Lockheed Martin receives $271m in F-35 and Aegis contract modifications",
+          "published_kst": "2026-12-24T05:29+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "Naval Technology",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tbThVTG4zUC1yYXNzRkxIb2g1WW4tbGtFbHpKbWJNX2Zwb3BQMWdIQV81aHFuTnZTN3ByMGhoTHRCZkNibUZ6ZlRwLTM0YVhqS2ZuejRFb0hUS0YxQ0EtcEt0NGhNbHhIZlo2NERaeVZiZFlfUHE2UXJXcUJhY2M?oc=5",
+              "published_kst": "2026-12-24T05:29+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -438,23 +416,23 @@
       "ticker": "MSFT",
       "market": "해외",
       "candidates": 30,
-      "today_count": 9,
+      "today_count": 12,
       "stories": [
         {
-          "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions",
-          "published_kst": "2026-12-23T00:54+09:00",
+          "title": "Microsoft CEO flags a costly new threat facing businesses",
+          "published_kst": "2026-12-24T04:17+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5",
-              "published_kst": "2026-12-23T00:54+09:00"
+              "publisher": "TheStreet",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdF82emVIVUdWWUNRQUw4UjBvZmhoQ2NZcVNhamVNcWhNQkNjZE0zSlo0OFB5WTMxR0hlZkZuMTNFNE5laWJyRUowVExkTE9xdWwySDl0QUt1RVBNalIwQjFmQ3B6S0NOZFd1SmJsZXhKMDFnNTczd2s2bU40b3A0a0pCTU9kbXpD?oc=5",
+              "published_kst": "2026-12-24T04:17+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
+          "importance": 4.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -463,44 +441,44 @@
       "ticker": "NKE",
       "market": "해외",
       "candidates": 30,
-      "today_count": 24,
+      "today_count": 7,
       "stories": [
         {
-          "title": "Nike (NYSE: NKE) stock price forecast 2027: Wall Street cuts targets as revenue falls 11%",
-          "published_kst": "2026-12-23T03:31+09:00",
+          "title": "LeBron James Turned Down a $10 Million Reebok Check at 18 and Later Said He ‘Still Can’t Believe’ It. The Nike Deal He Chose Became a Contract for Life, and Nike Reportedly Just Weighed Ending It",
+          "published_kst": "2026-12-24T07:41+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Beinsure",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTluOUdyVkJfRnZhMGk5UUNEN2pNNHhqQzRQREdWdndfa3ZRMDBPWHFRSzZOd2xUcjUxQk93STh1ZHdCWHFyTlRFb2Y3V1pCaDcyNG1mdmJIZEsyRnZlX0RJVWZvR0lXUVBSYXdrYjZnSm05R1htLXk2V1hFMkFvblBvNVQweVZDSjhJRWE1TQ?oc=5",
-              "published_kst": "2026-12-23T03:31+09:00"
+              "publisher": "The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPNkVtUGNfM0lCVkJyZ1pjdlFvVHR4MTNCUGxXSmR0SkdTX0VwaGlLYzAtS3VLVTdwV2xEY2RkSmRiMmtWaWNwQjdGRVBLVVN0MlNuMm9MblVYX1lCajVRSTVZUzlDWTJBRWJHMUNVSDVJbTNDemx0cG5qSjFGZGdVSnRHb3pzcEFoWGZvRlpxTUdGNk5vYUJuUkpjVGdJRTRkYl9adDBWdlBoeVZCcXZ3YnBPRGhZczhOOV9RR3N1dTBUSGpqMzBvdWVzYXpWZ1JyUnU4OGtFR1M2N0s2V2R4UTZpd0hJaWhJcTBUc2kzVlp0NkkxM2FIWlVUbnVZdVlfSHFTZTBFYTEzWFVVVjdoak5QdG52eG5nbTVZMEhRYk5rU2tjdTdrMTNicXhZYVhBNjBCb2ZZX3VsTWlVWXJ4WmhGN3MtaGpuVWlWbUEzbTBUNi0zeVdkWUczd1hDd2o1S3V4ZVg3RHROb2tFZ0MwVlZrSldIdVl6N0F6ZzFXRFlFVE9XTHIzWg?oc=5",
+              "published_kst": "2026-12-24T07:41+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 8.0,
-          "body": "Nike stock price forecast and analyst consensus Nike financial results: Revenue falls 11% as profitability deteriorates Nike earnings and revenue forecasts for 2027-2028 Nike targets profitability recovery by 2031 Nike stock valuation scenarios Major risks to Nike’s stock price forecast \n\n Nike (NYSE: NKE) shares traded at $32.26 on December 22, 2026, down 0.4% as of 1:04 p.m. ET, giving the company a market capitalization of approximately $47.9 bn.\n\n The stock fell 6.65% following the release of second-quarter fiscal 2027 results before recovering partially on Monday. Shares have lost approximately half their value since the beginning of 2026 and are heading toward a fifth consecutive annual decline.\n\n The latest earnings report showed accelerating revenue contraction, weak demand across major product categories and continued market share losses.\n\n Nike shares are trading near their low",
-          "body_source": "원문 본문 · beinsure.com",
-          "article_url": "https://beinsure.com/news/nike-nyse-nke-stock-price-forecast-wall-street-cuts-targets/"
+          "body": "LeBron James was 18 and still in high school in 2003 when the head of Reebok wrote him a check for $10 million and slid it down a boardroom table. He left it there. He signed with Nike instead, and in 2015 the company turned that contract into a deal for life.\nThis week showed what a deal for life asks of him. On Monday, Nike ended its lifetime contract with Kevin Durant, who says the cause was his investment in a new youth basketball league. James backs the same league. On Tuesday, Bloomberg reported that the company spent the past two weeks weighing whether to drop him too, and that he is in talks to sell his stake.\nEnding one lifetime deal and weighing the end of another reads as a warning that money promised for life lasts only while its terms are kept; the limit is that the company has given no public reason for ending Durant’s deal, and the reports about James rest on unnamed sourc",
+          "body_source": "원문 본문 · www.theglobeandmail.com",
+          "article_url": "https://www.theglobeandmail.com/investing/markets/stocks/NKE/pressreleases/9420006/lebron-james-turned-down-a-10-million-reebok-check-at-18-and-later-said-he-still-cant-believe-it-the-nike-deal-he-chose-became-a-contract-for-life-and-nike-reportedly-just-weighed-ending-it/"
         }
       ]
     },
     "노보노디스크 ADR": {
       "ticker": "NVO",
       "market": "해외",
-      "candidates": 30,
-      "today_count": 13,
+      "candidates": 25,
+      "today_count": 5,
       "stories": [
         {
-          "title": "Novo Nordisk Receives Glemway Approval as AstraZeneca Acquires Rhythm Pharmaceuticals for $10.1 Billion",
-          "published_kst": "2026-12-23T06:54+09:00",
+          "title": "Novo Nordisk Faces Twin Test: Doctors Lean Toward Wegovy Pill While Earnings Forecasts Slide",
+          "published_kst": "2026-12-24T05:33+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "GeneOnline",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWlxM0dNbGZ2Um1OQjNPY2lsUEFCbDZXSlZqdDNPSmExLVV2b01CQlNhbjk0V3lUUnl2dzRRM3NpTWN4ck1IRThnSkluOEtUZzloenNmREJNNFdzX1lMOTFNU0xOckZlbXY4eXJnQnZvQmR2VWlscDVFWExyTW9TbTBBd0tjODdVX0ZMV0xmdDJVV0RwQWxPV1k1SmNGYlhmdjFaWVdiNHFlLXJIQ1NGZTlCdE9fMmt1cjFMUl9nd09QQll2NFRJOTBR?oc=5",
-              "published_kst": "2026-12-23T06:54+09:00"
+              "publisher": "AD HOC NEWS",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZkx1cXFGZVBCOHkxcDNWZTZVNDZBQXNnT1VVcW9aUnJfVm02eE1ONFlEWE9HeklVbEJFc0FQWXkwX0tORW5lajlYbEZwSnh5LUVUSlQzU1BONGVNYUY2QnVna3R6b19xNGVHVU1naTU2Z3c0N1pyVzZvUEhsbjdhOGxZRVRXLXZMUUJUdjBIYlBVSDdSZGRDekhpVTdjdHg2ekVkd1VHSXB2N1hVR2NYRk5uY0JJQV9rOXgtQ1lCM29TdDA2WXFjNlJPTHBnZnEwVGg0d1h2MVplZHA1NVVIdjRNMlZZQ2ZsVzhZaWdTZ3haaXlDdEE?oc=5",
+              "published_kst": "2026-12-24T05:33+09:00"
             }
           },
           "source_count": 1,

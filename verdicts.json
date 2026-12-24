@@ -1,17 +1,65 @@
 {
-  "generated_at": "2026-12-23T09:37:43+09:00",
+  "generated_at": "2026-12-24T09:32:36+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 4371,
-    "output_tokens": 2168
+    "input_tokens": 2663,
+    "output_tokens": 1175
   },
   "skipped": {
-    "본문없음": 7,
+    "본문없음": 11,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "속보sk하이닉스ai반도체펀드에13조원투자": {
+      "title": "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자",
+      "holding": "SK하이닉스",
+      "stance": "중립",
+      "summary": "본문은 헤럴드경제의 구독 안내문 및 사이트 이용 약관, 고객센터 정보 등을 담고 있으며 SK하이닉스의 13조원 투자 관련 구체적인 기사 본문은 포함되어 있지 않다.",
+      "impact": "보유 종목인 SK하이닉스가 제목에 언급되었으나, 실제 기사 본문이 광고 및 사이트 안내문으로만 채워져 있어 주가나 기업 가치에 미치는 직접적인 영향은 없다.",
+      "caution": "기사 본문에 실제 뉴스 내용이 전혀 없고 사이트 안내문만 포함되어 있어 중립으로 처리함."
+    },
+    "삼성전자보스턴다이내믹스가고객주가20급등한부품사": {
+      "title": "삼성전자·보스턴다이내믹스가 고객…주가 20% 급등한 부품사",
+      "holding": "삼성전자",
+      "stance": "중립",
+      "summary": "부품사 비에이치가 삼성전자와 북미 휴머노이드 업체를 신규 고객사로 확보해 내년 로봇 부품 매출이 본격화될 것이라는 전망에 주가가 급등했다. 삼성전자는 2027년 휴머노이드 공개를 추진하며 비에이치로부터 무선충전모듈시스템 및 연성인쇄회로기판 공급을 받을 것으로 예상된다.",
+      "impact": "삼성전자가 로봇 사업의 주요 고객사이자 협력 대상으로 언급되었으나, 기사의 핵심 내용은 부품사인 비에이치의 주가 상승과 사업 전망에 관한 것이다.",
+      "caution": "보유 종목인 삼성전자가 직접 분석의 대상이 아니라 협력사 기사에서 언급된 것이므로 중립으로 분류함."
+    },
+    "정기선hd현대회장ai활용넘어일하는방식바꿔야": {
+      "title": "정기선 HD현대 회장 “AI 활용 넘어 일하는 방식 바꿔야”",
+      "holding": "HD현대중공업",
+      "stance": "약한 호재",
+      "summary": "정기선 HD현대 회장이 23일 판교 글로벌R&D센터에서 열린 하이파이브데이에서 AI를 활용한 일하는 방식의 변화와 조직문화 혁신을 주문했다. 이번 행에는 HD현대중공업을 포함한 10개 계열사 체인지 리더 100여명이 참석해 AI 에이전트 개발 우수 사례 등을 공유했다.",
+      "impact": "그룹 최고경영자가 주도하는 AI 기반 조직문화 혁신과 계열사 협력은 HD현대중공업의 장기적인 업무 효율성 및 기술 경쟁력 강화에 긍정적인 영향을 미친다.",
+      "caution": "구체적인 재무적 수치나 단기 실적 개선으로 직결되는 내용은 아니므로 약한 호재로 평가함."
+    },
+    "dellstockup186in2026with202brevenueoutlook": {
+      "title": "Dell Stock Up 186% in 2026 With $202B Revenue Outlook",
+      "holding": "델",
+      "stance": "호재",
+      "summary": "델은 AI 붐에 힘입어 올해 주가가 186% 상승했으며, 경영진은 연간 매출 전망치를 기존 192억 달러에서 78% 증가한 202억 달러로 상향 조정했다. 회사는 엔비디아의 고급 AI 칩을 탑재한 서버, 스토리지 시스템 등을 공급하고 있다.",
+      "impact": "강력한 AI 서버 수요와 대규모 매출 전망 상향 조정은 델의 실적 성장을 직접적으로 견인하여 주가에 강한 호재로 작용한다.",
+      "caution": "향후 칩 수출 규제나 미 국채 금리 상승 등이 전체적인 AI 관련 시장에 변동성을 줄 여지가 있다."
+    },
+    "vistravstcouldbe9undervaluedasamazonnucleardealliftsitsstory": {
+      "title": "Vistra (VST) Could Be 9% Undervalued As Amazon Nuclear Deal Lifts Its Story",
+      "holding": "비스트라 에너지",
+      "stance": "중립",
+      "summary": "비스트라 에너지는 아마존과 비버 밸리 원전의 탄소 무배출 전력을 공급하는 20년 계약을 체결했으며, 아마존 및 X에너지와 소형모듈원자로 프로젝트를 추진하고 있다. 이 소식으로 비스트라의 7일간 주가는 14.53% 상승했다.",
+      "impact": "보유 종목인 비스트라 에너지와 직접 관련이 없는 타사(아마존 및 비스트라)의 계약 소식으로, 보유 종목 관점에서의 직접적인 영향은 제한적이다.",
+      "caution": "보유 종목이 직접 언급되지 않고 타 기업(Vistra)의 동향을 다룬 기사임."
+    },
+    "lebronjamesturneddowna10millionreebokcheckat18andlatersaidhestillcantbelieveitthenikedealhechosebecameacontractforlifeandnikereportedlyjustweighedendingit": {
+      "title": "LeBron James Turned Down a $10 Million Reebok Check at 18 and Later Said He ‘Still Can’t Believe’ It. The Nike Deal He Chose Became a Contract for Life, and Nike Reportedly Just Weighed Ending It",
+      "holding": "나이키 B",
+      "stance": "중립",
+      "summary": "나이키가 케빈 듀랜트와의 종신 계약을 종료한 가운데, 르브론 제임스와의 계약 유지 여부를 지난 2주간 검토했다는 블룸버그의 보도가 나왔다. 르브론 제임스는 2003년 나이키와 계약한 뒤 2015년 종신 계약으로 전환한 바 있다.",
+      "impact": "나이키의 계약 관련 리스크와 불확실성이 제기되었으나, 이는 주요 스폰서십 관리 차원의 이슈로 단기 실적이나 주가에 미치는 영향은 불확실하다.",
+      "caution": "르브론 제임스 관련 보도가 아직 익명의식 소식통에 근거하고 있어 확신할 수 없으므로 중립으로 처리함."
+    },
     "4950만달러투자sk하이닉스ai데이터센터테스트베드짓는다": {
       "title": "'4950만달러 투자' SK하이닉스, AI 데이터센터 테스트베드 짓는다",
       "holding": "SK하이닉스",
