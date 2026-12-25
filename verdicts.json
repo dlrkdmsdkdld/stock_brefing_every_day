@@ -1,17 +1,129 @@
 {
-  "generated_at": "2026-12-24T09:32:36+09:00",
+  "generated_at": "2026-12-25T09:25:57+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 2663,
-    "output_tokens": 1175
+    "input_tokens": 6287,
+    "output_tokens": 2881
   },
   "skipped": {
-    "본문없음": 11,
+    "본문없음": 4,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "산타는언제쯤올까고점대비반토막난삼성전자sk하이닉스": {
+      "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
+      "holding": "삼성전자",
+      "stance": "약한 악재",
+      "summary": "삼성전자는 연중 최고가인 37만4500원 대비 51.7% 하락한 18만800원에 거래되며 부진한 흐름을 이어가고 있다. 12월 1일부터 20일까지 반도체 수출액이 393억달러로 전년 동기 대비 237.3% 급증했음에도 불구하고, 외국인의 지속적인 수급 이탈이 주가 발목을 잡고 있다.",
+      "impact": "견조한 반도체 수출 실적에도 불구하고 대규모 외국인 순매도세가 주가 상승을 제한하고 투자 심리를 위축시킨다.",
+      "caution": "장기 실적 전망은 여전히 낙관적이며 수급 요인에 기인한 하락 성격이 강하다."
+    },
+    "해양방산50년hd현대글로벌함정명가도약전략은biz플러스": {
+      "title": "‘해양방산 50년’ HD현대重, 글로벌 함정 명가 도약 전략은[biz-플러스...",
+      "holding": "HD현대중공업",
+      "stance": "호재",
+      "summary": "HD현대중공업은 해양방산 사업 50주년을 맞아 2035년까지 방산 매출 10조 원을 달성하겠다는 4대 성장 전략을 공개했다. 동시에 8200톤급 차세대 이지스구축함인 다산정약용함을 예정보다 앞서 해군에 인도하는 성과를 거두었다.",
+      "impact": "무인함정 시장 선점과 글로벌 방산 벨트 구축 등 구체적인 성장 비전과 생산 인프라 확대를 통해 중장기 외형 성장이 기대된다.",
+      "caution": "장기 목표 달성 여부는 향후 글로벌 수주와 실행력에 달려 있다."
+    },
+    "dellstockriseswith132billioninaiordershowfastcanitship": {
+      "title": "Dell Stock Rises With $132 Billion in AI Orders. How Fast Can It Ship?",
+      "holding": "델",
+      "stance": "호재",
+      "summary": "델 테크놀로지스는 러셀 탑 50 지수 편입 효과에 힘입어 주가가 2.89% 상승한 371.20달러를 기록했다. 최근 마감 분기 매출이 103% 증가한 549억 달러를 기록했으며, 이 중 AI 서버 매출이 22억 달러에 달하고 602억 달러어치의 신규 주문이 접수되었다.",
+      "impact": "지수 편입에 따른 패시브 자금 유입과 함께 AI 서버 부문의 폭발적인 주문 및 매출 성장이 기업 가치를 직접적으로 끌어올리고 있다.",
+      "caution": "급증하는 AI 서버 주문을 얼마나 빠르게 생산하고 인도할 수 있는지 공급망 능력에 대한 지속적인 확인이 필요하다."
+    },
+    "shouldibuyconstellationenergystockafteritsfall": {
+      "title": "Should I Buy Constellation Energy Stock After Its Fall?",
+      "holding": "컨스텔레이션 에너지",
+      "stance": "중립",
+      "summary": "컨스텔레이션 에너지는 구글 및 아마존과 장기 전력 공급 계약을 체결했음에도 불구하고 매출이 최근 1년간 약 40% 증가한 반면 주가는 연초 이후 약 19.8% 하락하는 디커플링을 겪었다. 오랜 기간에 걸쳐 전력 가격을 고정하는 장기 계약 구조를 통해 향후 발전소 수익을 안정적으로 확보하고 있다.",
+      "impact": "장기 계약을 통한 안정적 매출 확보라는 펀더멘털 요인과 최근의 주가 하락세가 엇갈리고 있어 단기적인 주가 방향성은 중립적이다.",
+      "caution": "주가와 실적의 방향이 일치하지 않는 원인에 대한 추가적인 시장 분석이 필요하다."
+    },
+    "pjmsceowarnsofalegitimatereliabilitythreatandpossibleoutagesin2027thatspricingpowerforconstellationandvistra": {
+      "title": "PJM’s CEO Warns of a “Legitimate Reliability Threat” and Possible Outages in 2027. That’s Pricing Power for Constellation and Vistra",
+      "holding": "비스트라 에너지",
+      "stance": "호재",
+      "summary": "PJM 인터코넥션의 전력 용량 경매가 신뢰성 요건에 미달하면서 2027년 여름 전력 공급 차질 우려가 제기되었다. 이로 인해 컨스텔레이션 에너지와 비스트라 에너지 같은 대형 전력 생산 기업들의 가격 결정권과 수혜가 예상되고 있다.",
+      "impact": "전력 수급 부족에 따른 가격 상승 압력이 전력 공급사의 수익성 개선과 장기 계약 가치 상승으로 이어져 긍정적인 영향을 준다.",
+      "caution": "규제 환경이나 향후 전력 시장 정책 변화에 따라 변동성이 생길 수 있다."
+    },
+    "almontyindustriesnasdaqalmsharesgapdownhereswhathappened": {
+      "title": "Almonty Industries (NASDAQ:ALM) Shares Gap Down - Here's What Happened",
+      "holding": "알먼티",
+      "stance": "약한 악재",
+      "summary": "알먼티 인더스트리스는 주가가 8.98달러로 하락 개장한 후 9.168달러에 거래되며 전일 종가 9.21달러 대비 약세를 보였다. 잭스 리서치가 '강한 매도'로 등급을 내렸고 B.리일리와 스티펠이 목표주가를 하향 조정한 반면, 모건스탠리는 3분기 지분을 287.1% 확대해 277만 주를 보유 중이다.",
+      "impact": "일부 증권사의 투자의견 하향 조정과 목표가 인하가 단기적으로 투자 심리에 부정적인 영향을 미친다.",
+      "caution": "모건스탠리의 대규모 지분 확대 등 기관의 매수세도 공존하고 있어 엇갈린 신호를 보인다."
+    },
+    "credotechnologyappointsrichardsondirectoraslamresigns": {
+      "title": "Credo Technology Appoints Richardson Director as Lam Resigns",
+      "holding": "크레도 테크놀로지",
+      "stance": "중립",
+      "summary": "크레도 테크놀로지 홀딩스는 팟-퉁 람이 COO직에서 사임하고 아시아태평양 및 중국 총괄 제너럴 매니저로 이동하면서 이사직을 사임했다고 공시했다. 회사는 이에 대한 후임으로 D. 제프리 리처드슨을 독립 이사로 선임했다.",
+      "impact": "이번 경영진의 보직 변경 및 이사 교체는 회사의 공식적인 전략적 불화에 따른 것이 아니어서 보유 종목의 핵심 비즈니스에 미치는 직접적인 영향은 제한적이다.",
+      "caution": "이사진 변동 외에 실적이나 사업 성과에 직접적인 변화를 주는 내용은 포함되어 있지 않다."
+    },
+    "hereshowmuchalphabetsstakeinspacexandanthropicisworthnowhintitsasignificantpartofitsmarketcap": {
+      "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+      "holding": "알파벳 A",
+      "stance": "약한 호재",
+      "summary": "알파벳은 스페이스X와 앤트로픽에 대한 지분을 보유하고 있으며, SEC 공시에 따르면 이들 기업의 가치가 알파벳 시가총액에서 상당한 비중을 차지한다. 특히 앤트로픽 지분은 알파벳 주가에 상승 여력을 제공하는 요인으로 작용한다.",
+      "impact": "스페이스X와 앤트로픽의 기업 가치 상승이나 주요 변동이 알파벳 주가에 직접적인 영향을 미칠 수 있다.",
+      "caution": ""
+    },
+    "ciscostockhassurged73in2026butitsdividendgrewjust24": {
+      "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
+      "holding": "시스코 시스템즈",
+      "stance": "중립",
+      "summary": "시스코 시스템즈는 2026년 12월 23일 종가 131.09달러를 기록하며 연초 대비 73.29% 급등했다. 배당금은 2026년 4월부터 주당 0.41달러에서 0.42달러로 인상되어 15년 연속 인상 기록을 이어갔으나, 주가 급등으로 선행 배당수익률은 약 1.28%로 낮아졌다.",
+      "impact": "강한 주가 상승세와 꾸준한 배당 인상은 기업의 재무적 건전성을 보여주지만, 이미 주가에 상당 부분 반영되어 있어 단기 주가에 미치는 추가적인 호재 강도는 제한적이다.",
+      "caution": ""
+    },
+    "vertivnysevrtstockfalls13timetosell": {
+      "title": "Vertiv (NYSE:VRT) Stock Falls 1.3% - Time to Sell?",
+      "holding": "버티브 홀딩스",
+      "stance": "약한 악재",
+      "summary": "버티브 홀딩스 주가는 2026년 12월 24일 장중 1.3% 하락한 약 184.51달러를 기록했으며 거래량은 평균 대비 78% 적었다. 최근 분기 실적은 주당 순이익 2.21달러와 매출 43억 1000만 달러로 예상치를 상회했으나, 일부 애널리스트의 중립 등급 하향 및 높은 밸류에이션 리스크가 제기되었다.",
+      "impact": "실적 호조에도 불구하고 고평가 우려와 일부 투자의견 하향 조정으로 인해 단기적인 주가 조정을 받고 있다.",
+      "caution": ""
+    },
+    "lockheedmartinnyselmtwinsfreshnavymoneytoupgradeitswarshipshield": {
+      "title": "Lockheed Martin (NYSE:LMT) Wins Fresh Navy Money To Upgrade Its Warship Shield",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "록히드마틴은 미 해군으로부터 군함 방어 쉴드인 이지스 시스템을 업그레이드하기 위한 새로운 계약 변경 건을 수주했다. 해당 계약은 2026년 12월 24일 기준 관련 사업의 개발을 포함한다.",
+      "impact": "방산 부문의 신규 계약 확보는 안정적인 매출과 현금 흐름 창출에 기여하여 주가에 긍정적으로 작용한다.",
+      "caution": ""
+    },
+    "microsoftstockgains146assignalscomplicatedailyoutlook": {
+      "title": "Microsoft stock gains 1.46% as signals complicate daily outlook",
+      "holding": "마이크로소프트",
+      "stance": "중립",
+      "summary": "마이크로소프트 주가는 2026년 12월 24일 전 거래일 대비 1.46% 상승한 466.81달러로 마감했다. 단기적으로는 20일 지수이동평균 위에 위치해 있으나 50일 및 200일 평균 아래에 있고 시간외 과매수 신호가 겹쳐 중립적인 일간 전망을 보이고 있다.",
+      "impact": "소폭의 주가 상승이 있었으나 기술적 지표들이 혼조세를 보여 단방향의 강한 추세를 형성하기보다는 관망세를 유발한다.",
+      "caution": ""
+    },
+    "cankevindurantrebuildhisbrandafterniketerminatedhislifetimedealoverarivalyouthleague": {
+      "title": "Can Kevin Durant Rebuild His Brand After Nike Terminated His Lifetime Deal Over a Rival Youth League?",
+      "holding": "나이키 B",
+      "stance": "악재",
+      "summary": "나이키는 라이벌 유소년 리그인 FBL과 연관된 케빈 듀랜트와의 종신 계약을 즉각 해지했다. 이로써 19년 동안 유지된 파트너십과 시그니처 라인이 중단되었다.",
+      "impact": "핵심 아선수와의 장기 파트너십 파기는 브랜드 이미지 타격 및 관련 제품 매출 감소로 이어져 주가에 부정적인 영향을 미친다.",
+      "caution": ""
+    },
+    "k배터리ess로버티고lfp로바꾼다삼성sdisk온lg엔솔총력전": {
+      "title": "K배터리, ESS로 버티고 LFP로 바꾼다…삼성SDI·SK온·LG엔솔 총력전",
+      "holding": "에코프로",
+      "stance": "중립",
+      "summary": "삼성SDI, SK온, LG에너지솔루션 등 배터리 3사가 ESS 수주 확대와 LFP 전환에 총력전을 펼치고 있으며, 에코프로비엠도 오창 공장에 LFP 양극재 생산능력을 갖추고 확장을 추진 중이다. 다만 미국과 EU의 규제 범위가 확정되지 않아 구체적인 수익성은 아직 미지수다.",
+      "impact": "LFP 양극재 생산능력 확대와 ESS 시장 성장은 중장기 성장 동력이지만, 규제 불확실성으로 인해 단기 실적 가시성은 낮다.",
+      "caution": "기사의 주된 내용은 국내 배터리 3사의 동향이며 에코프로비엠은 LFP 양극재 생산 확대 추진 기업 중 하나로 언급됨."
+    },
     "속보sk하이닉스ai반도체펀드에13조원투자": {
       "title": "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자",
       "holding": "SK하이닉스",
