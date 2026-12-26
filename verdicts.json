@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T09:25:57+09:00",
+  "generated_at": "2026-12-26T09:17:55+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 6287,
-    "output_tokens": 2881
+    "input_tokens": 5868,
+    "output_tokens": 2743
   },
   "skipped": {
     "본문없음": 4,
@@ -12,6 +12,110 @@
     "호출실패": []
   },
   "verdicts": {
+    "오라클과70억달러수출계약이미취소asml매출10타격": {
+      "title": "美오라클, 中과 70억달러 수출계약 이미 취소… “ASML, 매출 10% 타격...",
+      "holding": "SK하이닉스",
+      "stance": "약한 악재",
+      "summary": "미국의 대중국 반도체 수출 통제 여파로 서버 출하 보류와 AI 서버 출하량 증가율 전망치 하향(28~29%)이 이어졌고, 오라클이 텐센트와의 70억 달러 계약을 취소했다. 삼성전자와 SK하이닉스의 중국 공장 운영 불확실성이 커졌으며 내년 하반기 인프라 구축 지연 가능성이 제기된다.",
+      "impact": "수출 규제로 인한 AI 서버 인프라 투자 위축과 대중국 공급 차질은 메모리 반도체 수요에 부정적 영향을 미친다.",
+      "caution": "중국 경쟁사들의 부담이 커져 경쟁 구도 면에서는 일부 반사이익을 볼 여지도 있다."
+    },
+    "hbm4가바꾼판도내년1위탈환노리는삼성전자": {
+      "title": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자",
+      "holding": "삼성전자",
+      "stance": "호재",
+      "summary": "카운터포인트리서치는 삼성전자가 내년 글로벌 HBM 출하량 점유율 40%를 기록해 SK하이닉스를 제치고 1위를 탈환할 것으로 전망했다. 3분기 삼성전자의 HBM 매출액 점유율은 35%로 상승했으며, 구글 등 빅테크의 TPU 물량 확대가 핵심 동력으로 꼽힌다.",
+      "impact": "HBM4 전환을 계기로 점유율과 매출이 동반 상승하면서 실적 개선 및 시장 지배력 강화로 이어질 수 있다.",
+      "caution": "전망치에 기반한 내용이며 실제 공급 물량과 수익성 증명 여부를 계속 지켜봐야 한다."
+    },
+    "올해신용등급상향우위에도곳곳서경고음기업신용도희비": {
+      "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
+      "holding": "에코프로",
+      "stance": "약한 악재",
+      "summary": "2026년 국내 기업 신용도는 상향이 우세했으나 이차전지와 석유화학 업종에서는 등급 하향이 이어졌다. 특히 이차전지 부문에서 SKIET와 LG화학 등이 고전하며 업종 전반의 신용도 희비가 엇갈렸다.",
+      "impact": "이차전지 업종 전반의 신용도 하방 압력과 업황 부진 우려가 부각되면서 동일 업종에 속한 에코프로의 투자 심리에도 부정적인 영향을 미칠 수 있다.",
+      "caution": "본문에서 에코프로 기업명이 직접 언급되지는 않았고 이차전지 업종 전반의 흐름으로 언급되었다."
+    },
+    "dellistherealwinnerinspacexsreported250billionnvidiaorder": {
+      "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+      "holding": "델",
+      "stance": "호재",
+      "summary": "스페이스X가 2027년까지 약 250억 달러 규모의 엔비디아 칩을 구매할 예정인 가운데, 델은 콜로서스 1 서버를 구축한 이력이 있어 대형 구매자의 수혜를 입을 후보로 꼽힌다. 이 물량의 10%만 유입되어도 25억 달러로, 이는 AI 서버 분기 매출을 넘어서는 규모다.",
+      "impact": "스페이스X의 대규모 엔비디아 칩 구매 계획에 연계되어 델의 AI 서버 백로그와 매출이 급증할 수 있는 강력한 모멘텀이 된다.",
+      "caution": "스페이스X의 250억 달러 칩 구매 계획은 아직 공식 확인되지 않은 언론 보도 내용이다."
+    },
+    "constellationbrandsvsenergytransferwhichdividendstockpaysyoumorein10years": {
+      "title": "Constellation Brands vs. Energy Transfer: Which Dividend Stock Pays You More in 10 Years?",
+      "holding": "컨스텔레이션 브랜즈",
+      "stance": "중립",
+      "summary": "컨스텔레이션 브랜즈의 배당수익률은 3.1%이며 최근 12개월간 잉여현금흐름의 39%를 배당으로 지급했으나 직전 회계연도 배당금 인상률은 1%에 그쳤다. 에너지 트랜스퍼와의 배당 투자 매력도를 비교하는 내용이다.",
+      "impact": "보유 종목의 배당 및 재무 현황을 다루고 있으나 특정 주가 상승을 견인할 만한 새로운 사업적 호재나 악재는 포함되어 있지 않다.",
+      "caution": ""
+    },
+    "almontyindustriesnasdaqcmalmjustgaveinvestorssomethingtothinkabout": {
+      "title": "Almonty Industries (NasdaqCM:ALM) Just Gave Investors Something To Think About",
+      "holding": "알먼티",
+      "stance": "약한 호재",
+      "summary": "알먼티 인스트럭리즈는 한국 상동 텅스텐 광산에서 24시간 안정적인 생산 체제(steady-state)에 진입했으며 2027년까지 광석 처리 용량을 거의 두 배로 늘리는 2단계 인프라에 착수했다. 최근 7일간 18.06%, 30일간 38.11%의 주가 반등을 기록했다.",
+      "impact": "생산 안정화와 처리 용량 확대로 실적 성장 기대감이 커지며 주가 모멘텀이 회복되는 경로다.",
+      "caution": "최근 러셀 지수 등에서 제외되는 등 지수 리밸런싱 요인도 함께 발생해 변동성에 유의해야 한다."
+    },
+    "appliedoptoelectronicsisdown14inaweekwhatwillittaketogetaaoistockbackto37": {
+      "title": "Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?",
+      "holding": "크레도 테크놀로지",
+      "stance": "약한 악재",
+      "summary": "마이크론의 실적 부진 전망과 미 의회의 칩 수출 규제 여파로 에이플러스 옵토일렉트로닉스를 포함한 AI 하드웨어 주식이 타격을 입었으며, 크레도 테크놀로지도 이 영향을 받았다. 크레도 자체의 독자적인 개별 뉴스는 없었다.",
+      "impact": "매크로 이슈와 섹터 전반의 투자심리 위축으로 인해 주가가 동반 하락하는 압력을 받는다.",
+      "caution": "기사의 주된 대상은 다른 회사이며 보유 종목인 크레도 테크놀로지는 섹터 분위기에 연동되어 언급만 되었다."
+    },
+    "stanleydruckenmillerbought6billionoftechstocksinmarch2000andlost3billionin6weeksin2026hesoldoutofamdandalphabetbeforeaistocksfellandsaysimnotplaying": {
+      "title": "Stanley Druckenmiller Bought $6 Billion of Tech Stocks in March 2000 and Lost $3 Billion in 6 Weeks. In 2026, He Sold Out of AMD and Alphabet Before AI Stocks Fell and Says 'I'm Not Playing'",
+      "holding": "알파벳 A",
+      "stance": "중립",
+      "summary": "스탠리 드러켄밀러가 과거 2000년 닷컴 버블 당시 겪었던 투자 손실 일화를 회고하며, 2026년에는 AI 주식 하락 전에 AMD와 알파벳 주식을 전량 매도했다고 밝혔다. 인과관계나 실적 발표가 아닌 과거 매매 회고 성격의 기사이다.",
+      "impact": "거물 투자자의 과거 매각 사실이 시장 심리에 간접적인 영향을 줄 수 있으나 알파벳 자체의 펀더멘털 변화나 직접적인 실적 악재를 의미하지는 않는다.",
+      "caution": "알파벳이 언급되었으나 투자자의 과거 회고와 매각 이력을 다룬 일반 가십성 기사다."
+    },
+    "opiniontheres160gigawattsofdemandandonly43ofsupplyperdanivesnvidiasceilingispower": {
+      "title": "Opinion: There’s “160 Gigawatts of Demand” and Only 43 of Supply, per Dan Ives. Nvidia’s Ceiling Is Power",
+      "holding": "버티브 홀딩스",
+      "stance": "약한 호재",
+      "summary": "댄 아이브스는 AI 데이터센터 수요가 160기가와트에 달하지만 공급은 43기가와트에 불과하다고 분석했다. 전력 부족이 엔비디아 성장의 제약 요인인 동시에, 버티브 홀딩스의 주문 역시 이러한 전력 및 타이밍 리스크에 직면해 있다.",
+      "impact": "AI 인프라 전력 부족 문제로 인해 데이터센터 전력 및 냉각 설비를 공급하는 버티브 홀딩스의 수혜 가능성과 함께 시장의 높은 관심이 부각된다.",
+      "caution": "본문에서는 버티브 홀딩스의 주문이 타이밍 리스크에 직면해 있다고도 언급하여 단기적 불확실성이 존재한다."
+    },
+    "pentagonpicksnavylabtoleadengineeringofjointlaserweaponsystem": {
+      "title": "Pentagon Picks Navy Lab to Lead Engineering of Joint Laser Weapon System",
+      "holding": "록히드마틴",
+      "stance": "약한 호재",
+      "summary": "펜타곤은 500킬로와트 규모로 확장 가능한 통합 레이저 무기 체계(Joint Laser Weapon System)의 엔지니어링 및 군수 지원을 위해 해군 연구소를 선정했다. 록히드마틴과 nLIGHT가 해당 무기 설계를 담당하고 있다.",
+      "impact": "록히드마틴이 미 국방부의 레이저 무기 체계 설계에 참여하고 있어 방산 부문의 기술력과 장기적 계약 진행에 긍정적인 영향을 미친다.",
+      "caution": "해당 기사는 해군 연구소의 역할에 주로 초점을 맞추고 있으며 록히드마틴의 구체적인 재무적 기여 규모는 명시되어 있지 않다."
+    },
+    "microsoftstockgains14asairevenuecasebuilds": {
+      "title": "Microsoft Stock Gains 1.4% as AI Revenue Case Builds",
+      "holding": "마이크로소프트",
+      "stance": "호재",
+      "summary": "마이크로소프트(MSFT) 주가는 2026년 12월 24일 1.40% 상승한 466.63달러를 기록하며 5거래일 동안 6.25% 상승했다. AI 매출 성장 전망이 주가 반등을 지지하고 있으나, 낮은 거래량으로 인해 추세 지속성은 좀 더 지켜봐야 한다.",
+      "impact": "AI 사업 부문의 매출 성장이 실제 주가 회복을 이끌고 있음을 보여주어 투자 심리에 긍정적으로 작용한다.",
+      "caution": "최근 20거래일 동안은 여전히 4.76% 하락한 상태이며 낮은 거래량으로 인해 반등의 지속성에 한계가 있을 수 있다."
+    },
+    "nikesswooshflycutsplatelayerstobringracedaytechinat145": {
+      "title": "Nike’s Swooshfly Cuts Plate Layers to Bring Race-Day Tech in at $145",
+      "holding": "나이키 B",
+      "stance": "중립",
+      "summary": "나이키는 145달러 가격대에 레이스용 기술을 적용하기 위해 탄소섬유 판의 레이어 수를 기존 8개에서 5개로 줄인 '스우시플라이(Swooshfly)' 러닝화를 소개했다. 이 신발은 5K부터 마라톤까지의 거리를 위해 설계되었다.",
+      "impact": "나이키가 가성비를 높인 새로운 레이싱화를 통해 러닝 시장 공략을 시도하고 있으나 주가에 즉각적인 대형 모멘텀을 주기는 어렵다.",
+      "caution": "신제품 출시 정보에 대한 내용일 뿐 구체적인 판매 실적이나 재무적 영향은 아직 나타나지 않았다."
+    },
+    "notelilillynotnovonordiskthiscouldbethebiggestwinnerofthenextwaveofobesitydrugs": {
+      "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
+      "holding": "노보노디스크 ADR",
+      "stance": "중립",
+      "summary": "바이킹 테라퓨틱스의 비만 치료 후보물질이 중기 임상에서 뛰어난 체중 감량 효과를 보이며 시장의 주목을 받고 있다. 만성 체중 관리 의약품 시장은 아직 초기 단계로 성장 잠재력이 크다.",
+      "impact": "보유 종목인 노보노디스크가 직접 언급되지 않고 경쟁사인 일라이릴리 및 소형 바이오기업 바이킹 테라퓨틱스의 신약 후보가 언급되었다.",
+      "caution": "보유 종목인 노보노디스크가 아닌 바이킹 테라퓨틱스에 대한 기사이며, 노보노디스크는 경쟁 위협 요인으로만 간접적으로 연관될 수 있다."
+    },
     "산타는언제쯤올까고점대비반토막난삼성전자sk하이닉스": {
       "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
       "holding": "삼성전자",
