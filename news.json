@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T09:16:58+09:00",
-  "today_kst": "2026-12-26",
+  "fetched_at": "2026-12-27T08:48:12+09:00",
+  "today_kst": "2026-12-27",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
     "국내": [
@@ -14,9 +14,9 @@
   },
   "counts": {
     "종목": 19,
-    "기사": 18,
-    "교차확인": 2,
-    "본문확보": 14,
+    "기사": 17,
+    "교차확인": 3,
+    "본문확보": 13,
     "하단이탈": 1
   },
   "errors": [
@@ -41,24 +41,29 @@
       "ticker": "000660",
       "market": "국내",
       "candidates": 90,
-      "today_count": 35,
+      "today_count": 43,
       "stories": [
         {
-          "title": "美오라클, 中과 70억달러 수출계약 이미 취소… “ASML, 매출 10% 타격...",
-          "published_kst": "2026-12-26T01:43+09:00",
-          "relevance": "tagged",
+          "title": "SK하이닉스, 차세대 HBM4E 8단 조기 양산 돌입",
+          "published_kst": "2026-12-27T08:38+09:00",
+          "relevance": "direct",
           "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91Tk1obUwwcFlCQ1ZVb0NPWFpNQ1Z2cUdVVUQwTjVPaDdlSzBlZnFNbUNvY2JldVFpNTVWSGZlRFh3dHhTVFIxaUVzTQ?oc=5",
+              "published_kst": "2026-12-27T08:38+09:00"
+            },
             "네이버 금융": {
-              "publisher": "동아일보",
-              "url": "https://n.news.naver.com/mnews/article/020/0003772597",
-              "published_kst": "2026-12-26T01:43+09:00"
+              "publisher": "전자신문",
+              "url": "https://n.news.naver.com/mnews/article/030/0003500906",
+              "published_kst": "2026-12-27T08:44+09:00"
             }
           },
-          "source_count": 1,
-          "verification": "single_source",
+          "source_count": 2,
+          "verification": "cross_confirmed",
           "explainable": true,
-          "importance": 7.0,
-          "body": "[美中 무역갈등 재점화] ‘對中 반도체 수출통제법’ 여파 확산\n서버 제조업체 일부, 제품 출하 보류\n내년 생산량 전망치도 잇달아 하향\n삼전닉스, 中과 경쟁 부담 덜지만\nAI인프라 투자 위축 ‘양날의 검’ \n\n AP/뉴시스 미국의 대중국 반도체 수출 통제 여파로 일부 서버 제조업체들이 제품 출하를 보류하고, 내년 세계 인공지능(AI) 서버 출하량 증가율 전망치도 이달에만 두 차례 낮아졌다. 반도체 제조장비 수출 규제 강화까지 예고되면서 삼성전자와 SK하이닉스의 중국 공장 운영을 둘러싼 불확실성도 커지고 있다.\n\n 25일 대만 시장조사업체 트렌드포스는 10월 36%에 육박했던 내년 세계 AI 서버 출하량 증가율 전망치를 이달 4일 30% 안팎으로 낮춘 데 이어 23일 28∼29%로 재차 하향 조정했다. 2028년에는 8% 안팎에 그칠 것으로 내다봤다. 미국의 대중국 수출 통제 강화와 고대역폭메모리(HBM), 중앙처리장치(CPU) 등 핵심 부품 공급 부족이 주된 이유다.\n\n 중국 기업들은 미국의 수출 규제로 엔비디아의 첨단 AI 반도체 확보가 어려워지자 해외 데이터센터의 연산 능력을 빌려 AI를 학습시켜 왔다. 하지만 미 정부가 이 같은 우회로까지 규제하면서 대규모 계약이 무산되고 있다. 영국 파이낸셜타임스(FT)는 지난달 4일 미국 오라클이 백악관의 압박으로 중국 텐센트와 맺은 70억 달러 규모의 계약을 취소했다고 보도했다. 텐센트가 동남아 데이터센터의 AI 반도체 최대 10만 개를 5년간 이용하는 계약이었다. 트렌드포스는 “중국 고객사에 배정했던 연산 능력을 다른 고객사에 재배정하는 데 시간이 걸려 내년 하반기 일부 인프라 구축 사업이 지연될 수 있다”고 분석했다.\n\n 최근 미 의회를 통과한 수출통제법안에는 한국, 일본, 네덜란드 등 동맹국에도 미국과 같은 수준의 대중국 반도체 장비 수",
+          "importance": 11.5,
+          "body": "HBM4E. 출처=SK하이닉스 \nSK하이닉스가 차세대 인공지능(AI)용 초고성능 D램 신제품인 'HBM4E' 개발을 완료하고 조기 양산에 돌입한다.\n\nSK하이닉스는 27일 HBM4E 8단(32GB) 제품 양산을 시작했다고 밝혔다. 지난 6월 HBM4E 12단(48GB) 샘플을 공급한 데 이어, 시장 수요 변화에 선제적으로 대응해 8단 제품 양산 시점을 당초 계획보다 앞당겼다.\n\nHBM4E는 6세대 고대역폭메모리(HBM4)의 데이터 처리 속도와 전력 효율을 한층 끌어올린 확장(Extended) 버전이다. 여기서 8단과 12단은 D램 단품 칩을 수직으로 각각 8개, 12개 쌓아 올린 적층 구조를 의미한다.\n\n이번 8단 제품 조기 양산은 AI 인프라 환경 변화에 따른 전략적 판단이다. 최근 AI 알고리즘 고도화로 시스템 구축 효율성이 높아지면서, AI 가속기 대규모 확장에 필요한 HBM 큐브(단품을 수직 적층해 패키징한 개별 모듈) 수요가 급증하고 있다. 이에 따라 고객사 요구가 32Gb(기가비트) D램 단품 칩 8개를 쌓은 32GB 제품 중심으로 재편되는 추세다.\n\nHBM4E 8단 제품은 초기 샘플 단계부터 글로벌 빅테크 고객사들과 진행한 검증 과정에서 기대를 웃도는 성능과 안정성을 인정받았다. 이전 세대인 HBM4 대비 데이터 처리 속도와 전력 효율을 모두 끌어올렸다. 핀당 16Gbps 이상의 데이터 처리 속도를 구현했으며, 전력 효율은 20% 이상 개선했다.\n\n핵심 공정에는 SK하이닉스의 최신 기술이 집약됐다. 10나노급 6세대(1c) 공정 기반의 32Gb D램 단품 칩에 12나노 베이스 다이(Base Die), 어드밴스드(Advanced) MR-MUF 공정을 적용했다.\n\n특히 HBM 최하단에서 데이터 전송을 제어하는 베이스 다이에는 양산 안정성과 신뢰성이 검증된 12나노 공정을 채택",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -67,29 +72,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 50,
+      "today_count": 48,
       "stories": [
         {
-          "title": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자",
-          "published_kst": "2026-12-26T09:00+09:00",
+          "title": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
+          "published_kst": "2026-12-27T07:30+09:00",
           "relevance": "direct",
           "sources": {
             "네이버 금융": {
-              "publisher": "아시아경제",
-              "url": "https://n.news.naver.com/mnews/article/277/0005861078",
-              "published_kst": "2026-12-26T09:00+09:00"
+              "publisher": "뉴스1",
+              "url": "https://n.news.naver.com/mnews/article/421/0009366003",
+              "published_kst": "2026-12-27T07:30+09:00"
             },
             "구글 뉴스 RSS": {
-              "publisher": "아시아경제",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83cDNpSnNmSWxCbWQwSmk3Q3pCdm9IOVZMNUY1ZnBEdldzQVNkaVVZMTdLTjF2ZVFNbEpJZU4wa3FuM0VscDlOelljOFhWR19mNmNodE1ocTFRVVJ6bDk4cg?oc=5",
-              "published_kst": "2026-12-26T09:00+09:00"
+              "publisher": "뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16dEp5bDRSeW5SbjVhWU1CRURZWUdxYzlyZEl4a21valN5aW5GckNTNmV0TGtQQXVId1RWLVhjcTdOX2lPSDI1UllEMjE5MWM2Uk41QlZtNnRTT2NKWlFlb3oyMFQ?oc=5",
+              "published_kst": "2026-12-27T07:30+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 9.5,
-          "body": "\"내년 출하량 점유율, 삼성 40%·SK 37%\"\n빅테크 자체 칩 TPU 확대, 공급처 다변화 수혜\n파운드리 시너지에 HBM4E 등 차세대 준비 내년 고대역폭메모리(HBM) 시장의 판도가 뒤바뀔 수 있다는 전망이 잇달아 나오고 있다. SK하이닉스가 선두를 지키던 시장에서 삼성전자가 HBM4 전환을 계기로 1위를 탈환할 것이란 관측이다.\n\n26일 시장조사업체 카운터포인트리서치에 따르면 글로벌 HBM 출하량 기준 점유율에서 삼성전자는 올해 31%로 2위에 머물겠지만, 내년 40%로 9%포인트 상승하며 1위에 오를 것으로 예상됐다. 반면 올해 46%로 1위를 기록할 것으로 보이는 SK하이닉스는 내년 37%로 9%포인트 하락할 전망이다. 마이크론은 올해 22%에서 내년 23%로 소폭 오를 것으로 관측된다.\n\n실제 매출을 봐도 이미 삼성전자의 회복세는 뚜렷하다. KB증권에 따르면 지난 3분기 삼성전자의 글로벌 HBM 매출액 기준 점유율은 35%로 전년 동기(23%) 대비 12%포인트 상승했다. 이에 따라 SK하이닉스와의 출하량 점유율 격차도 올해 -15%포인트에서 내년 3%포인트로 뒤집힐 것이라는 분석이 나온다.\n\n 달라진 시장 수요가 만든 기회 \n\n이처럼 1년 새 순위가 바뀔 것으로 예상되는 배경에는 차세대 제품인 HBM4 시장의 본격적인 개화가 있다. 올해 3분기부터 삼성전자와 SK하이닉스, 마이크론 3사 모두 HBM4 매출이 발생하기 시작했고, 내년에는 각 사의 전체 매출에서 HBM4가 두 자릿수 비중을 차지할 전망이다.\n\n이 과정에서 구글 등 빅테크(대형 정보기술 기업)의 자체 AI 칩인 텐서처리장치(TPU) 물량 확대가 삼성전자의 점유율 상승을 이끄는 핵심 동력으로 꼽힌다. 기존 엔비디아향 공급에서는 SK하이닉스가 우위를 점해 왔지만, HBM4를 계기로 TPU 수요가 커지면 공급처가 ",
+          "body": "4Q 삼성전자 영업익 128조·SK하이닉스 103조원…사상 최대\n내년 성적표 HBM4 경쟁·출하량 조정·환율 등 변수 \n\n ⓒ 뉴스1 김초희 디자이너 \n\n(서울=뉴스1) 김진희 기자 = 삼성전자(005930)와 SK하이닉스(000660)가 메모리 반도체 가격 상승에 힘입어 올해 4분기에도 역대 최대 실적을 기록할 전망이다. 양사의 합산 영업이익은 231조 5000억 원에 달할 것으로 추산된다. 하루 평균 약 2조 5000억 원의 영업이익을 거두는 셈이다.\n\n인공지능(AI) 데이터센터 투자 확대에 따른 메모리 공급 부족과 범용 D램·낸드플래시 가격 강세가 실적을 뒷받침하고 있다. 내년에도 메모리 호황이 이어질 것으로 예상되는 상황에서 차세대 고대역폭메모리(HBM) 시장을 둘러싼 기술·공급 경쟁은 더욱 치열해질 전망이다.\n\n다만 최근 일부 증권사들이 메모리 출하량과 가격 전망을 조정하면서 실적 눈높이를 낮추고 있다. 환율 변동과 스마트폰·PC 수요 둔화, 삼성전자 완제품 사업의 수익성 악화 등도 향후 실적의 주요 변수로 꼽힌다. 삼성·SK 4분기 영업익 231조 돌파 전망…범용 메모리 가격 강세가 견인\n27일 와이즈리포트에 따르면 삼성전자의 올해 4분기 연결 기준 실적 전망치는 매출 약 219조 원, 영업이익 약 128조 원이다. 전년 동기 대비 각각 133.29%, 536.58% 증가한 규모다.\n\n사상 최대였던 올해 3분기 매출 195조 2532억 원, 영업이익 107조 4405억 원을 한 분기 만에 다시 넘어설 전망이다. 직전 분기와 비교하면 매출은 약 12%, 영업이익은 약 19% 늘어나는 셈이다.\n\n특히 AI 서버용 메모리 수요 확대와 가격 상승이 반도체 부문의 실적을 견인할 것으로 예상된다. 글로벌 빅테크 기업들의 AI 데이터센터 투자가 이어지면서 HBM뿐 아니라 서버용 D램과 ",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -97,30 +102,30 @@
     "HD현대중공업": {
       "ticker": "329180",
       "market": "국내",
-      "candidates": 71,
+      "candidates": 73,
       "today_count": 7,
       "stories": [
         {
-          "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
-          "published_kst": "2026-12-26T07:10+09:00",
+          "title": "글로벌 잠수함 교체 바람에 K조선 30조 수주 기회 열린다",
+          "published_kst": "2026-12-27T08:10+09:00",
           "relevance": "tagged",
           "sources": {
             "네이버 금융": {
-              "publisher": "연합뉴스",
-              "url": "https://n.news.naver.com/mnews/article/001/0016520670",
-              "published_kst": "2026-12-26T07:10+09:00"
+              "publisher": "머니투데이",
+              "url": "https://n.news.naver.com/mnews/article/008/0005460431",
+              "published_kst": "2026-12-27T08:10+09:00"
             },
             "구글 뉴스 RSS": {
-              "publisher": "연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FVUpheVZzR2E2d3ZCLU12amtBWkpqQUZXS1MyX21XRFZ5a0Npcm9IYjAyOHJ3VFNWZWNxWDhTU2lhTDJILWkwVF9SQ2lzVmJmYjZTNFp1bTBjTnVfYUxLR9IBYEFVX3lxTE9FVUpheVZzR2E2d3ZCLU12amtBWkpqQUZXS1MyX21XRFZ5a0Npcm9IYjAyOHJ3VFNWZWNxWDhTU2lhTDJILWkwVF9SQ2lzVmJmYjZTNFp1bTBjTnVfYUxLRw?oc=5",
-              "published_kst": "2026-12-26T07:10+09:00"
+              "publisher": "머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xN0hCUUxuVloxbGluNFRkRjVjQUVHVEx3ZmFEWE1ZVk56d0xGVC1pajBxUDUwTDR3WXhvSkg3NzB6Q3BRdlZybWhhM1RfbnY4anR1SWhIZDQzemstTTlyYldhNEV6VUdqeTBLStIBckFVX3lxTFBUMkIyaXh6N24ycDRIeTI3WWp4MnptS0Z0OS1WMkhMZW9rYURNaF81YVllNnB2Z1gzUmZsSEhEUjNZNnVCOHFud3FudzVqWnBYT25JNDlXSmZhVTNwUTZMYVN2V2NscTVMOXlpVF8xVEt4UQ?oc=5",
+              "published_kst": "2026-12-27T08:10+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 7.5,
-          "body": "신평 3사 모두 등급 상향 우위…단기 신용도 CP에서 하향 두드러져\n조선·방산 호황에 HD현대 신용도 개선…SKIET·LG화학 이차전지 고전\n투자적격등급 기업서 12년 만에 부도…내년에도 석화·건설 부담 \n\n 서울 도심 기업.\n연합뉴스. \n\n(서울=연합뉴스) 정회인 기자 = 올해 국내 기업의 신용도는 상향이 하향을 웃돌았으나 업종과 기업별로 신용도의 희비가 엇갈렸다.\n\n 반도체와 조선·방산 등 주력 수출산업을 중심으로 기업 신용도가 개선된 반면 석유화학과 이차전지 업종에서는 등급 하향이 이어졌다. 투자등급을 보유했던 기업이 투기등급으로 추락하는 사례도 잇따랐다.\n\n 26일 신용평가업계에 따르면 국내 신평 3사(NICE신용평가·한국신용평가·한국기업평가) 모두 올해 신용등급(선순위 무보증 회사채 기준) 조정 과정에서 등급 상향이 하향보다 많았다.\n\n 나신평의 등급 상향과 하향 조정은 각각 27건, 24건이었으며, 한신평은 각각 17건, 6건이었다. 한기평도 상향 20개사, 하향 14개사로 상향이 우세했다.\n\n 한신평이 별도로 집계한 올해 등급 상하향 배율(등급 상향 기업 수를 하향 기업 수로 나눈 값)은 2.83배로 작년 동기(0.44배)보다 크게 높아졌다. 상하향 배율이 1배를 웃돌면 등급 상향이 우세하다는 의미다.\n\n 장기 신용등급의 개선 흐름과 달리 단기 자금조달 수단인 기업어음(CP)에서는 등급 하향이 상대적으로 두드러졌다.\n\n 나신평의 CP 등급 하향은 11건으로 상향(2건)의 5배를 웃돌았으며 한신평도 하향(7건)이 상향(6건)보다 많았다. 한기평은 상향 9개사, 하향 6개사였다.\n\n 특히 나신평의 CP 등급 하향 11건 중 7건은 중앙일보와 JTBC, 대동 등 3개사의 연쇄적인 신용도 급락이 하향 건수를 끌어올렸다.\n\n 조선·방산 호황에 지주사도 수혜…계열사 간 신용도 희비 ",
+          "body": "페루·사우디·그리스 등 전세계 해군 전력 현대화 가속 \n\n HD현대중공업의 윤봉길함 /사진=뉴스1 국내 조선업계의 잠수함 사업이 내년 분수령을 맞을 전망이다. 세계 각국의 노후 잠수함 교체 수요가 확대되는데다 한·미 간 핵추진잠수함 도입 논의도 다시 본격화되면서다.\n\n27일 관련업계에 따르면 내년 해외 잠수함 시장의 발주 규모는 약 30조원을 웃돌 것으로 예상된다. 아시아와 중동, 유럽 등 세계 곳곳에서 해군 전력 현대화를 위한 신규 잠수함 도입 사업을 추진하고 있기 때문이. 상당수 사업의 입찰과 사업자 선정 절차가 내년부터 2028년 사이 진행될 예정이어서 HD현대중공업과 한화오션의 해외 수주전에도 불이 붙을 것을 보인다.\n\n첫 결실이 기대되는 곳은 페루다. HD현대중공업은 지난 17일 페루 카야오 시마(SIMA)조선소에서 양국 정상이 참석한 가운데 차세대 잠수함 사업 협력 연장 합의서를 체결했다. 1600톤급 잠수함 두 척을 페루 현지에서 공동 건조하는 사업으로 내년 착수가 목표다. 전체 사업 규모는 약 2조원으로 추산된다.\n\n본계약이 체결되면 HD현대중공업의 첫 잠수함 수출이자 한국산 잠수함의 첫 중남미 진출 사례가 된다. 현지 시마조선소가 건조를 담당하고 HD현대중공업이 설계와 기자재 공급, 기술 지원을 맡는 방식이 될 것으로 보인다. 국내 조선소 도크를 비워두지 않고도 해외 함정 사업에서 추가 매출을 올릴 수 있는 구조인 셈이다. 여기에 페루가 총 4척의 신조 잠수함 도입을 계획하고 있는 만큼 추가 수주 가능성도 열려 있다.\n\n 한화오션이 건조한 장보고-III 잠수함의 모습 /사진=뉴스1 중동과 동남아시아에서도 내년 조 단위 잠수함 수주전이 예고돼있다. 사우디아라비아는 해군 전력 증강을 위해 잠수함 4~6척(약 5조원)과 6000톤급 호위함 5척(약 3조원) 도입을 검토하고 ",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -128,27 +133,25 @@
     "델": {
       "ticker": "DELL",
       "market": "해외",
-      "candidates": 7,
-      "today_count": 5,
+      "candidates": 15,
+      "today_count": 4,
       "stories": [
         {
-          "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
-          "published_kst": "2026-12-26T03:48+09:00",
+          "title": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue?",
+          "published_kst": "2026-12-27T02:30+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk1oN1pxX0ZOX0o5WHJieGZKUTZHWl9weHRDQmVEZnFVcVpNVG02eFFrNlNJS244azNOS3lNc1YtelhkNF9iMy1PSl9PYVNCdEJNQjVKcUxLdTRBaVQyRjJIV1RsS21kLUdFaFhCS1lqck5zaDRfSEFNbTJlQm84akJkSGtCMzZSTWNhUzBCeWhJLTdCU3hXVkt4aw?oc=5",
-              "published_kst": "2026-12-26T03:48+09:00"
+              "publisher": "Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUVBd3FFMW5FZHlzVjFWZWNiY3ZYUWNXbGNoZEdSMW1qY2xPZk9EWVVNaER6blhpOVFUS1JoS2IxQWFsNFlLUFduWk1iYVAwMHIwQWVqV1E1MnZlVmVMRzhPRWg4VUhmRWdtZDNDZmNfWmpvT18zY0dXMnNmMkRxTDUyX1hoUk15SktXb1B4LUdEZFlUa0Z1QnJrbjR2aWRPWGstVnJNMEZCOGxGRW1RWWYzUkdZdEptODY5U1c3OE1sc2dWUS1zZHZXdGt4Q2p6VEd3?oc=5",
+              "published_kst": "2026-12-27T02:30+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "Key Takeaways \n\n SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. \n\n Dell, which built servers for SpaceX’s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does. \n\n A tenth of the order running through Dell would be $25 billion, more than a full quarter of its AI server sales and nearly a fifth of its $132.3 billion AI backlog. \n\n AI servers earn thin margins, but at 11x forward earnings Dell’s stock prices in little of a SpaceX windfall, and its late-February outlook is the next thing to watch. \n\n SpaceX ( SPCX ) is on track to buy about $250 billion of Nvidia ( NVDA ) chips in 2027, The New York Times reported on Dec. 23, citing an unnamed source. Neither company has confirmed it.\n\n On CNBC’s Halftime Report on Dec. 24, Investment Committee member Jim Lebenthal cited the news. He then said that while “the next year looks pretty we",
-          "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -156,75 +159,77 @@
       "ticker": "STZ",
       "market": "해외",
       "candidates": 6,
-      "today_count": 3,
+      "today_count": 4,
       "stories": [
         {
-          "title": "Constellation Brands vs. Energy Transfer: Which Dividend Stock Pays You More in 10 Years?",
-          "published_kst": "2026-12-26T06:56+09:00",
+          "title": "Better Dividend Stock for Retirees: PepsiCo vs. Constellation Brands",
+          "published_kst": "2026-12-27T01:18+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZV9FTVFFS1hSVVZmTHEyeUNmeDdVUno5dUZzX1dwbUxTVU9aSlpYcTBXTktnOFc2RXJjLV9WZDlWelpqYi1mQUhxc1Nvc09KanFwcGM1WVNVWi03VUl6RXF0MUEycVoxS0FTb0IwNEZIeHJqV2RDV0FvQkFsNkk2aHJjNjFDaFhkOUsxbF82ZU9maDRCeEhBaXctQk1IODNyNFJTOFpBQWc0WFNhbXpqdlB3?oc=5",
-              "published_kst": "2026-12-26T06:56+09:00"
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmx3bERjSFZtQXdGMFFWbG9kNTdzakJwdTBhZTRaaDNvNnZNTC1uelZoeU5KWE5mTDlpRWdSYTFnRm56SXljcWs2Z1cxTFpxUW5HaDhCV3ZVUzd5RnNPTnNhMU9fQVVGNkVwdHNORDRSY0s4dFZOVlZJNUdwWGJrV25YSk0wRTNsOHdReG9RWk1DSzNMUWFJ?oc=5",
+              "published_kst": "2026-12-27T01:18+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "Key Takeaways \n\n Energy Transfer yields 7.0% and Constellation Brands 3.1%, so $10,000 pays $698 a year in Energy Transfer today against $308 in Constellation Brands. \n\n Energy Transfer’s distributable cash flow covered its 2025 distribution 1.8x, and analysts expect 2.1x in 2026 after the partnership raised its EBITDA guidance. \n\n Constellation Brands paid out 39% of its free cash flow over the 12 months to Aug. 31, 2026, but its dividend rose just 1% in its latest fiscal year. \n\n The thing to watch is whether Energy Transfer’s cash flow keeps up as its growth spending climbs to about $7 billion in 2027. \n\n A 7.0% yield is hard for an income investor to ignore, and Energy Transfer ( ET ) pays it while its cash flow climbs. On Nov. 3, it raised its 2026 adjusted EBITDA guidance to $19.7 billion to $19.9 billion, from $18.8 billion to $19.1 billion.\n\n Constellation Brands ( STZ ) yields 3",
+          "body": "Key Takeaways \n\n PepsiCo yields 4.2% and Constellation Brands yields 3.1%, so $10,000 pays $417 a year in PepsiCo and $308 in Constellation. \n\n PepsiCo’s dividend took 75% of its free cash flow over the last twelve months, after 101% in fiscal 2024 and 100% in fiscal 2025, while Constellation’s took 39%. \n\n PepsiCo faces a reported CEO search and a renewed activist push from Elliott Management, while Constellation’s latest quarterly dividend is a penny above last year’s. \n\n Any retiree hunting for dividend income in consumer staples is going to look at PepsiCo ( PEP ) . It yields 4.2% at today’s prices, and it’s in the middle of a shake-up. The Wall Street Journal reported on Dec. 12 that the board is weighing a replacement for Chairman and CEO Ramon Laguarta, and Elliott Management is reportedly laying the groundwork for a board fight.\n\n Constellation Brands ( STZ ) offers the opposite ",
           "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/constellation-brands-vs-energy-transfer-which-dividend-stock-pays-you-more-in-10-years"
+          "article_url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-pepsico-vs-constellation-brands"
         }
       ]
     },
     "퍼스트솔라": {
       "ticker": "FSLR",
       "market": "해외",
-      "candidates": 8,
+      "candidates": 9,
       "today_count": 1,
       "stories": [
         {
-          "title": "Solar bids are easy. Citicore does the harder part: delivering",
-          "published_kst": "2026-12-26T07:55+09:00",
+          "title": "They spent 20 million dollars roofing 2 irrigation canals with solar panels. An Arizona tribal community had already built the country's first one, a year earlier",
+          "published_kst": "2026-12-27T03:50+09:00",
           "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Manila Bulletin",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0ZBNVA2UzFIVEwwd2RJWnNZQmMyOWQwQ0ZhbVVINXdSeXo3UWF3TjhjX3poVGpfazZYWFNoZzM2Tm1OaENMS2JVTlVBcEotbld0RHpTMEEwaGUwWWl3NnZUVlM3Zk1wcVFlZ0JqS3kzQW5Uc0w0MW1FZW9tTnM5Z0IzaTRac3NodGhRM1hVSWxHdnhwdEowSEM5b2c0MDh1UE5FcTl4LW9OMndycGJ4MHBoLUhyamFzS2NOZHJR?oc=5",
-              "published_kst": "2026-12-26T07:55+09:00"
+              "publisher": "Energies Media",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5weVZ2R2M0YWpFM1B1RkloZWkxVU1RSnJVT1pyMWNScDhxNjcwak4yRWVvR0ZrV1RMQ2ZOc3JXaUFEdWZKcjVyWVprTGl6ZjBqQ3pxRUU0eEJfZ3NOZzh1V1FsNUk4a2x4TnFoQnlIemQzZVU?oc=5",
+              "published_kst": "2026-12-27T03:50+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 0.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "body": "A steel canopy arches over a working irrigation canal outside Hickman, in the flat farm country east of Modesto.\nThe water underneath keeps moving exactly as it did before.\nThis is not a rooftop and not a desert array.\nConstruction crept along for years and the full system went live at the end of April 2026 , a pilot paid for with 20 million dollars of state money.\nSo what does a state actually learn by putting solar panels over moving water?\nStart with heat rather than land. A panel loses efficiency as it warms, and a canopy over flowing water sits in a cooler pocket of air than the same panel bolted to bare dirt.\nThe trade runs both ways. Shade over the channel means less water lost to evaporation before it reaches a field or a tap, and less light reaching the algae and weed mats that crews otherwise have to dredge out.\nSo the pitch was never only megawatts. It was two returns from one",
+          "body_source": "원문 본문 · energiesmedia.com",
+          "article_url": "https://energiesmedia.com/hickman-california-1-solar-panels-span/"
         }
       ]
     },
     "컨스텔레이션 에너지": {
       "ticker": "CEG",
       "market": "해외",
-      "candidates": 6,
+      "candidates": 5,
       "today_count": 2,
       "stories": [
         {
-          "title": "Constellation Energy (CEG) All PJM Power Plants Clear 2029-2030",
-          "published_kst": "2026-12-26T03:32+09:00",
-          "relevance": "direct",
+          "title": "Rising power needs from Joby’s eVTOLs could ben...",
+          "published_kst": "2026-12-27T02:03+09:00",
+          "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzdvNjlUMUgzRnlpN1pPQkhNTU1QdXpiSXlJVFhwd29ZcmVhNHJBWHhuSW9jWGpuc3dlNzZyTHpRTDBmQWdNZmRRMFlJcUt4YVdYdkp1bVhKMDJ0QkFhU2E1MERlNWhhZkJCRG95X0hMYnoyc2prbVpCUEIxMjE3Q2xSLWpxV1ZWd2ViYW55eVNub1hHUGNzVFdEYXdib1BN?oc=5",
-              "published_kst": "2026-12-26T03:32+09:00"
+              "publisher": "Pluang",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUFRLTjQxLWU1QktnNkZiNm9RdGZNWDkwekRkSjh4ZFkzZ0t0MDRuZDZjQnRFV1hfRlNaUjV6NWQ3Z0tIaW1hS2l5T05OQ25iZ0JDR1JGOXIyRHhvZS1KQ2QzV1E5V0ZieDZkTGNHSEs0ZU9KdnNGbDdkMjItQkd1Tw?oc=5",
+              "published_kst": "2026-12-27T02:03+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
+          "importance": 0.0,
           "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
@@ -236,188 +241,170 @@
       "today_count": 1,
       "stories": [
         {
-          "title": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
-          "published_kst": "2026-12-26T00:10+09:00",
+          "title": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
+          "published_kst": "2026-12-27T05:00+09:00",
           "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Zacks Investment Research",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2NUTUpMd3RyY2pkdmlSZmJPX0dZS0VXUmhWT1U3ZnJmVFJvZU40cDRDU3hQSGhjYi1MT0JNV1FlUEZDYlZhRm93RVc5SjFGVXZVR1N1cGVRUi1IdVE2RzRQRXQ5TWlWZ2xMeGk3M0diNVRfT0pPckFWdUZRZDZyUEVKN1N1WVl1V0l0V3kwQ21KUmtmcXZVZUlDZ0xwYWxRa2NRMFlJM1BfclVyNlRfZl9sMU5Ib2ZpRTl6SGtHTkRRTHZkOS1sbA?oc=5",
-              "published_kst": "2026-12-26T00:10+09:00"
+              "publisher": "The Daily Caller",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUpQUktBcFR4UnVaV25iRnBVaTJnRHVaSm1UVEhVTzl6dDFSa2hiTDlvWE1vcnJWd3FNZGZlODZxMzhjd0JxT3Q3bXBYaXVLT2UxM3ZmYzZkeWQydmRiTlpHc2JiWTlpSFozUlJwa0tSR2Q1WWo2X0pCY1VvN3ByN0pBWkZnc2JjSldjamFuZXJjLTYtcktObEs2cmVUOW1sbVE?oc=5",
+              "published_kst": "2026-12-27T05:00+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 2.0,
-          "body_error": "본문 추출 실패 · 구글복원: ValueError"
+          "importance": 0.0,
+          "body": "Nuclear plant owners plan to squeeze more power out of reactors they already run as data centers drive up electricity demand.\n\n Existing reactors are slated to gain about 1,049 megawatts by 2034 from planned upgrades, the Energy Information Administration (EIA) reported Dec. 18. About 60 percent of those upgrades, known as uprates, are on the mid-Atlantic grid run by PJM Interconnection .\n “Capacity growth in this region is driven by electricity demand growth mainly from data centers, especially in Virginia,” the EIA report said.\n Four reactors owned by Vistra account for 433 megawatts of the planned uprates, according to a Daily Caller News Foundation analysis of EIA’s October generator inventory. That is about 41 percent of the national total.\n The Department of Energy (DOE) on Oct. 5 offered Vistra as much as $4.2 billion in loans to upgrade its two-reactor Beaver Valley plant in Penn",
+          "body_source": "원문 본문 · dailycaller.com",
+          "article_url": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation/"
         }
       ]
     },
     "이오스 에너지": {
       "ticker": "EOSE",
       "market": "해외",
-      "candidates": 7,
-      "today_count": 0,
-      "stories": []
-    },
-    "알먼티": {
-      "ticker": "ALM",
-      "market": "해외",
       "candidates": 5,
-      "today_count": 3,
+      "today_count": 1,
       "stories": [
         {
-          "title": "Almonty Industries (NasdaqCM:ALM) Just Gave Investors Something To Think About",
-          "published_kst": "2026-12-26T03:09+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUEx5YjJGT0VjTV9MWGpIZ0ZORVN6UXlUSE5wQmdELW5OZk1HaS1KdHRKYWtET2w1VFVrSzFNdk56N0QyYmFwUmh2YXJfZmczYUF1S2FOQnl6Ujl2ZnN0NU1FX0RESko0Rlc4ZlBxaGdsNTRvUkFGUzhhaUlScGpYSWZGb0tsYWZXa0ZHdWNlQXBoSDVGS0hmYnRpQ0NfbTNGOFAzdE9hcTBjSkMtb0NCV1h3YzNqdUdFbnZuN1dZWC1JVW05SmV6cVN0UTRqV2xubXV30gHYAUFVX3lxTE5PWWR0cUs0VzBLX0s3WndnSWNvcXdJMGtyX18wQ3lXalJlc25HR09EdWJDVlVvbUhXbEZEdVQ5dVRpcEN0WHdUanBDcExJVTZqalIyYUxlWjljRTE3TWdMVUp6ak45ZFpycGl0eC1UaFFzY0pWVkxLU0xxTzZPMEt5Unh0cjJidFBvcEpFbDRtaUN6S2o0a0Y2MGVQQUNzdHVZenVFYUowQy1zRkNFbjBTNWZ4MzhmamVLQU40Z2VzWUFxQ242VUs5aFNUOXBuTHZHbDlZQ3JvXw?oc=5",
-              "published_kst": "2026-12-26T03:09+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "United States / Metals and Mining / NasdaqCM:ALM Almonty Industries (NasdaqCM:ALM) Just Gave Investors Something To Think About \n MI\n\n Mitch Lawler \n December 25, 2026, 18:09 UTC \n\n Add to favorites Share \n\n Almonty Industries (ALM) has hit steady-state, 24/7 output at its Sangdong tungsten plant in South Korea, while kicking off Phase II infrastructure that targets nearly double ore processing capacity by 2027.\n Recent trading suggests momentum around Almonty Industries is rebuilding, with a 7-day share price return of 18.06% and a 30-day share price gain of 38.11% after earlier weakness that left the 90-day share price return down 31.85% and the 1-year total shareholder return slightly negative. This rebound has unfolded alongside index reshuffling in December 2026, when Almonty was dropped from several Russell large and mid cap value and growth benchmarks while being added to the Russ",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/materials/nasdaq-alm/almonty-industries/news/almonty-industries-nasdaqcmalm-just-gave-investors-something"
-        }
-      ]
-    },
-    "크레도 테크놀로지": {
-      "ticker": "CRDO",
-      "market": "해외",
-      "candidates": 6,
-      "today_count": 3,
-      "stories": [
-        {
-          "title": "Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?",
-          "published_kst": "2026-12-26T06:53+09:00",
+          "title": "Hull City vs Liverpool",
+          "published_kst": "2026-12-27T02:46+09:00",
           "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU211UnZTT3ZsZlY2V1hRMmdPQm92dHI1R3BQWFJtbUF5UTF1UWtvZ2thZmItMWxQRVl5bFFkWHJURG1Ya0h6THBHR2w3WDc2bGUzMHBvSjR5OWFGZFZlMDV3UDdPb1ZrZzRoc3NEMTlyY19QR2k5dHpneXlNc2daelAxbXJBZXU4cXN0TGM3Rk50WDlKYkdSV3FHNThOelJOb0lqMUs1M1pGaGJGcmJaTk94NFhYeFI1?oc=5",
-              "published_kst": "2026-12-26T06:53+09:00"
+              "publisher": "Coinbase",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tVFBoeWJQdm03a1dFVzJCalp3ZWxDOURnWXMxcnNjSTZNSkF3MDRJdl9hc3YzVHhXcC1HNlRCSVQ4REpiak5GR2FVYXkzU1Zwem5mY3h5MlVhbjBSMWJDV2ZIeFRNVk91U25jNXFnYk00Yy1D?oc=5",
+              "published_kst": "2026-12-27T02:46+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 0.0,
-          "body": "Key Takeaways \n\n Applied Optoelectronics fell 14% in a week while the S&P 500 rose 3%, as a chipmaker’s slower outlook and Congress’s chip export curbs hit AI hardware stocks, Credo included. \n\n Neither story changes Applied Optoelectronics’ business: the export bill covers advanced AI chips and chipmaking tools, and the company put out no news of its own. \n\n Its own problem is dilution: a $550 million stock sale and a Jan. 29 vote to raise its authorized shares to 200 million from 120 million. \n\n At $37, the stock would be about 5x analysts’ 2028 EPS estimate, so it looks like a buy as long as the share count holds near 96 million. \n\n Applied Optoelectronics ( AAOI ) is down 14% in the past week, while the S&P 500 rose 3%. The company had no news of its own. Investors sold it with the rest of AI hardware on two outside stories.\n\n Micron ( MU ) supplied the first with its Dec. 17 report,",
-          "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
+    },
+    "알먼티": {
+      "ticker": "ALM",
+      "market": "해외",
+      "candidates": 2,
+      "today_count": 0,
+      "stories": []
+    },
+    "크레도 테크놀로지": {
+      "ticker": "CRDO",
+      "market": "해외",
+      "candidates": 3,
+      "today_count": 0,
+      "stories": []
     },
     "알파벳 A": {
       "ticker": "GOOGL",
       "market": "해외",
-      "candidates": 22,
-      "today_count": 6,
+      "candidates": 23,
+      "today_count": 8,
       "stories": [
         {
-          "title": "Stanley Druckenmiller Bought $6 Billion of Tech Stocks in March 2000 and Lost $3 Billion in 6 Weeks. In 2026, He Sold Out of AMD and Alphabet Before AI Stocks Fell and Says 'I'm Not Playing'",
-          "published_kst": "2026-12-26T07:23+09:00",
+          "title": "Buffett's Berkshire Holds Both Apple and Alphabet. One Is 22 Times Earnings, the Other 36.",
+          "published_kst": "2026-12-27T02:35+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNYUFZODY2OS02dHMxaGRoNVM4WjZ6ODhqM25QNzlTZXlhRmlHM2RYSHR6YTdoczZSS29wWUlHczNNM3JaLXJOaXhNcGJPZjJSbWl0Zmxxd2RWQ0kzS1dBSFRFQVQ5aFZGSW9Ja0NFWnYzZV9vc0JGYkJBQlFJN29reXJjNGYzY0FtaDlHUnA0aTVRRmVYSUlkUGZjOGphXzhIZHBoV3BUSDhETU1SV19fU0lRVmFOZ2p3TTNmMldWclU1NTd5a05PNXZyNV9JUXFwNXZfbkhXVE1yaHNkV1FURlpyMjVyY0hkUExnajJwTVFtX0FReGpnamoyeV9hZXU1NW1PQm1wMVdXQUZ1dUQycnBCcXAtS1VYbWMzVldlNjBVeWNJQ1pfYVV5QnV5UjRtTmRvZUF6RW9CMGtCX2owRlRKZEV2OHB5cG9v?oc=5",
-              "published_kst": "2026-12-26T07:23+09:00"
+              "publisher": "BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTUZzWXRTYUNhYXczNUN3S1RPdEFUR3MySlFKVkhHNXdCeUd4UEQtMngtWEhjT0FPb2wzQXA0QjVkQ3ZLWXNjczhFdFdNdW43NlFqMk9rOEg3a0NlbEQzZXBhajNWMUd6R2hkN1RmX3k4cTJJVFE?oc=5",
+              "published_kst": "2026-12-27T02:35+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Investing \n\n Stanley Druckenmiller Bought $6 Billion of Tech Stocks in March 2000 and Lost $3 Billion in 6 Weeks. In 2026, He Sold Out of AMD and Alphabet Before AI Stocks Fell and Says ‘I’m Not Playing’ \n\n By Jeremy Phillips \n\n Published December 25, 2026, 5:23pm ET · 5 min read \n\n 𝕏 \n f \n\n ⧉ \n\n In Google Search \n\n Add us as a preferred source \n\n In March 2000, Stanley Druckenmiller picked up the phone and bought $6 billion of tech stocks for George Soros’s funds. He lost $3 billion in six weeks and left the firm. Two months earlier he had sold every tech stock he owned because he thought the prices were crazy.\n\n He told the story himself in a January 2015 talk at the Lost Tree Club in North Palm Beach, Florida. “I think I missed the top by an hour,” he said.\n\n The same pull is back, 26 years later. The Invesco QQQ Trust (NASDAQ: QQQ), the fund that tracks the Nasdaq-100, closed Thursda",
-          "body_source": "원문 본문 · 247wallst.com",
-          "article_url": "https://247wallst.com/investing/2026/12/25/stanley-druckenmiller-bought-6-billion-of-tech-stocks-in-march-2000-and-lost-3-billion-in-6-weeks-in-2026-he-sold-out-of-amd-and-alphabet-before-ai-stocks-fell-and-says-im-not-playing/"
+          "importance": 6.0,
+          "body": "Berkshire Hathaway (BRKA) (BRKB) enters 2027 with two of the world's largest technology companies among its most significant equity positions, and the choice between them comes down largely to price. Alphabet (GOOG) (GOOGL) trades at about 22 times forward earnings, while Apple (AAPL) sits near 36 times, a gap that has pushed at least one market commentator to favor the search-and-cloud company for the year ahead.\n\n Berkshire's stake in Apple dates to 2016, when the conglomerate first bought shares. The position grew so large that Apple came to represent roughly half of the company's stock portfolio as recently as 2023. Berkshire then trimmed the holding from about 915 million shares in mid-2023 to 227.9 million at the end of 2025.\n\n Alphabet is a far newer addition. Berkshire opened the position in the third quarter of 2025, the final year of Warren Buffett's tenure as chief executive. ",
+          "body_source": "원문 본문 · finance.biggo.com",
+          "article_url": "https://finance.biggo.com/news/44d4402d-adf4-4f45-ae94-2dbd792c32e3"
         }
       ]
     },
     "시스코 시스템즈": {
       "ticker": "CSCO",
       "market": "해외",
-      "candidates": 27,
-      "today_count": 15,
+      "candidates": 18,
+      "today_count": 7,
       "stories": [
         {
-          "title": "Best and Worst Dow Stock of 2026: Cisco +73%, Nike -48%",
-          "published_kst": "2026-12-26T04:10+09:00",
+          "title": "Why Is Cisco Systems (CSCO) Being Flagged In The Cyber Weapons Market?",
+          "published_kst": "2026-12-27T04:09+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "FourWeekMBA",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHR3V1BnMFFlbkJKSHZXTXZaeFRzQUJxTWtHelVWUDZ6Y3R2bVdOQTZGN1BXQlVZUW45dEtnLXdQanJpRW8yMHJTUm1DdEk0a2dPR1hKSnpwWkd4cW1sNnFyNEV4ZnZGRW1KRVB4YVQ0WU4wMzE5UE1maVJTdExId3A1UDg?oc=5",
-              "published_kst": "2026-12-26T04:10+09:00"
+              "publisher": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTZTYjA1QXZibklsTVpHenhMV2x6YmY5TVoweU0wOGlrTFdhZFdrYnhpVFRpLVBZV0QtQS1HZERWY2NMU0RTcElmbjR2WndxMl9BaUpJWi03NXdBU0Y3d2E0Um53UEItMnJLWGNVQlY5NXM1SDduOFh5MTY3aWJxVHVKeTZiejRVa1AyMTl6Mjd3ZTRWRGltUl9qX1JvdGNNeTFDcVVLYl9iZUwwLWdRS3lmN0swSC0yUVU4X1NaeFh4UUtlUHRB0gHMAUFVX3lxTFAxY2twZWEwelNQcEZfTWEyNDYyNUpZU2FsLVJqQWpLbk02cW1rOUoyS2txN2lUbU8tSm1kc0t6cGZmNlBHV1E1ZEZHaXpIaUs2SzFlS3hHVVlFRWdjWkpVYXhQR01XZTJCVU9GaFRsc1B3TnhvWnNCREpJQzJJcEx0U1hDcHRkekdBYkh1RDFfSmU0dEpZNjVQcnFxYnJ5TXNkWllyRjlUODBTdm4zM19RVEozb1o0anNCaWt2OWV5ekRFN2VyVnFZeTI0ZA?oc=5",
+              "published_kst": "2026-12-27T04:09+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "body": "United States / Communications / NasdaqGS:CSCO Why Is Cisco Systems (CSCO) Being Flagged In The Cyber Weapons Market? \n AL\n\n Al Bentley \n December 26, 2026, 19:09 UTC \n\n Add to favorites Share \n\n Cisco Systems (NasdaqGS: CSCO) has been identified as a featured competitor in new research on the global cyber weapons market. The industry study highlights government cybersecurity spending and geopolitical risks as major forces behind expected expansion of this specialized market by 2032. Researchers present Cisco alongside other defense and security vendors that supply advanced cyber tools used in national and military cyber operations. Cisco's newly highlighted role in the cyber weapons market sits within a wider context that our research on the business explores further. Ask Charlie what the 1 warning sign means for Cisco’s role in this cyber weapons market . This cybersecurity theme reach",
+          "body_source": "원문 본문 · simplywall.st",
+          "article_url": "https://simplywall.st/stocks/us/tech/nasdaq-csco/cisco-systems/news/why-is-cisco-systems-csco-being-flagged-in-the-cyber-weapons"
         }
       ]
     },
     "버티브 홀딩스": {
       "ticker": "VRT",
       "market": "해외",
-      "candidates": 2,
-      "today_count": 1,
+      "candidates": 4,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Opinion: There’s “160 Gigawatts of Demand” and Only 43 of Supply, per Dan Ives. Nvidia’s Ceiling Is Power",
-          "published_kst": "2026-12-26T03:25+09:00",
-          "relevance": "tagged",
+          "title": "Vertiv Holdings Co Is 16% of a $3.2 Billion Fund’s Stock Portfolio. It’s Fallen 23% Since Sept. 30",
+          "published_kst": "2026-12-27T04:07+09:00",
+          "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnJVYzc1V1hLd1NCMFdkWXF5bTFnWmdMbnFBemgxLUpuUVRWcjVZOWQwQ3hCUG9yMGdzN2FTeHlESDZTYXdpMnZrUzdfcXdtSFN4TW1obVd5MDk3QVJvOVp2Rk5zWVV2RGctSEJha2JESWNuWVM5Qk5OVjN4ZEJQRzN1dHM3bXF4aldRSzZ3VzZJd3g5enlJN1ZvQkFNa2pHQjV1bTZydVRUOWlybFFxWmhGRTBveVhOYi1VRDUyNE95UQ?oc=5",
-              "published_kst": "2026-12-26T03:25+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONllobVpsOXZkQnZJbGNXMlNoR0ZDX1Bhakc4R2lKMkpiZE9CMTQydHU3ekNrUFNEbTVOcHpSbDliMUlNU2ZBRkNSa0IyOGs4SXpiTG1XM2N5WUljLUtqVUYxdzc0NURPQVo4UzBvazFfNnZiNDY5RnZod0t1cUo4Y3JQaFo5MUZ0bXlpR0pwNWhqbG5VZC1TQjY0YzVaUTQ1REJkWHVWYkkwNHV1Q18waXlsTWFqNm1MOWZ1elgwNEp1bm1ONVVzakxn?oc=5",
+              "published_kst": "2026-12-27T04:07+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 0.0,
-          "body": "Key Takeaways \n\n Dan Ives puts AI data center demand at 160 gigawatts against 43 gigawatts of supply, even if 10% to 20% of planned data centers never get built. \n\n Power now sets the pace of Nvidia’s growth. PJM, the largest US grid operator, just fell 16.3 gigawatts short in its latest capacity auction. \n\n Vertiv’s orders face the same timing risk, while Digital Realty’s existing powered capacity only grows scarcer. \n\n Nvidia trades far below its five-year average multiple, a price that already assumes a much lower ceiling than the one Ives describes. \n\n Nvidia ( NVDA ) has a power problem. The data centers that buy its chips can’t plug into the grid fast enough.\n\n On Dec. 22, PJM Interconnection, the largest US grid operator, said its latest auction came up 16.3 gigawatts short of the capacity it needs for 2029-30. Now its independent market monitor wants new data center hookups halte",
+          "importance": 4.0,
+          "body": "Key Takeaways \n\n A $3.2 billion fund had 16% of its stock portfolio, $521 million, in Vertiv on Sept. 30, about twice its next-biggest holding. \n\n Vertiv has fallen 23% since then. That’s despite a third quarter where sales rose 61% and organic orders more than doubled, and Eaton and nVent Electric also reported surging orders. \n\n The worry is financing: in December, Nvidia warned that some AI data-center builders are struggling to raise money and finish on schedule. \n\n The numbers back that much conviction: Vertiv trades at 21x forward earnings, below its 5-year average of 27x, and analysts’ average target is 65% above the last close. \n\n A $3.2 billion fund had more of its money in Vertiv ( VRT ) than in any other stock: 16% of its stock portfolio, according to its 13F for the quarter ended Sept. 30, filed Nov. 16. The stock has fallen 23% since.\n\n That drop came even though Vertiv, Eat",
           "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/opinion-theres-160-gigawatts-of-demand-and-only-43-of-supply-per-dan-ives-nvidias-ceiling-is-power"
+          "article_url": "https://www.tikr.com/blog/vertiv-holdings-co-is-16-of-a-3-2-billion-funds-stock-portfolio-its-fallen-19-since-sept-30?ref=tikrblog"
         }
       ]
     },
     "록히드마틴": {
       "ticker": "LMT",
       "market": "해외",
-      "candidates": 21,
-      "today_count": 3,
+      "candidates": 17,
+      "today_count": 5,
       "stories": [
         {
-          "title": "Pentagon Picks Navy Lab to Lead Engineering of Joint Laser Weapon System",
-          "published_kst": "2026-12-26T05:52+09:00",
-          "relevance": "tagged",
+          "title": "Lockheed Martin Australia marks Aegis support milestone",
+          "published_kst": "2026-12-27T06:56+09:00",
+          "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "The SOFX Report",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMUdFR1RvWG1EclVTS1N6bWhfdUd6ZlhLbXNTazRQNEVzaVZLVG5XUTlFVWFZQWp6Z2tlem1LR18tLXVqWUhESkRFUGRxLUtPVHpCT3lkMXptWk92YzBZOWtNYjNKZlZqRHROMW55MFJMXzBhejNhOXVIY3dWSHJmcDBwTXVKNHdmemloWkk5c0lqWDhKNmFDUFlB?oc=5",
-              "published_kst": "2026-12-26T05:52+09:00"
+              "publisher": "Asia Pacific Defence Reporter",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3ZrQkNlTW5PcXBWMmM0dlBPZktodVlFSG5LbnFDbXNjbHA1X1V4SU5JeS1CSGx3U1F3SGR2UU9BVnRUMzFtUzZQQ2tPTzJDR1dYdHZMSnpxR29mcnBIY3ppdmQ5OEVXNHEyODJtTlBtamVjdGw2NXpEUDRwX2hfdXhoMmx3aTItd1ROOTJvUjJsQVU3M3RSRUJsQUpxdGlSWHc?oc=5",
+              "published_kst": "2026-12-27T06:56+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 0.0,
-          "body": "Takeaways Up Front\n\n 1. A Navy directed energy team in California will handle sustainment, testing and training for lasers the Pentagon plans to field across all services.\n2. Container-based designs will let the same lasers deploy on land or at sea, with the program aiming to scale them to 500 kilowatts.\n3. Lockheed Martin and nLIGHT are designing the weapons, while the Navy team focuses on keeping them maintainable once fielded.\n\n The Pentagon’s research and engineering office has tasked the directed energy branch at Naval Surface Warfare Center, Port Hueneme Division, in California with leading logistics and engineering for the Joint Laser Weapon System. According to the Navy’s Dec. 24 announcement, the program is building containerized lasers that every service can use against drones and cruise missiles on land or aboard ships.\n\n Lockheed Martin and nLIGHT are designing the weapons un",
-          "body_source": "원문 본문 · www.sofx.com",
-          "article_url": "https://www.sofx.com/pentagon-picks-navy-lab-to-lead-engineering-of-joint-laser-weapon-system/"
+          "importance": 4.0,
+          "body": "You've read 1 of 3 free articles this week.\n Sign up for 3 more \n Home › Support\n Lockheed Martin Australia marks Aegis support milestone By APDR \n • Dec 27, 2026 \n\n Lockheed Martin Australia is marking 10 years of sovereign sustainment of the Aegis Combat System in Australia, with work beginning in 2016 to support the Royal Australian Navy’s Hobart-class Guided Missile Destroyers as part of the global Aegis community in partnership with the US Government.\nOver the past decade, Lockheed Martin Australia has steadily grown its Aegis workforce from two people to more than 180 trained professionals. This includes 150 engineering and technical specialists and approximately 30 personnel directly sustaining the Aegis Combat System aboard Royal Australian Navy’s ships at Fleet Base East, Garden Island, Sydney.\nLockheed Martin Australia’s Surface Maritime Combat Systems team is one of the larges",
+          "body_source": "원문 본문 · asiapacificdefencereporter.com",
+          "article_url": "https://asiapacificdefencereporter.com/posts/lockheed-martin-australia-marks-aegis-support-milestone"
         }
       ]
     },
@@ -428,77 +415,75 @@
       "today_count": 12,
       "stories": [
         {
-          "title": "Microsoft Stock Gains 1.4% as AI Revenue Case Builds",
-          "published_kst": "2026-12-26T02:09+09:00",
+          "title": "Opinion: The Street Is “Massively Mispricing” Microsoft’s 2027 Growth, per Dan Niles. Time to Buy?",
+          "published_kst": "2026-12-27T03:10+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "JournalArta",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmtJdFRRZjZGay1oeUY4eGxXb2sxSkN4T3hxWGxReUszN2dlWDlzMGZXSzFJMlRCOHh4X1J3ZkZhRWpneUZ4ekdHRUdqT0pfUUxDbU9YQnVTa1liZGQxRDJnT3pMNld4cWFzX0F6STNOWlRTdldXX0ZNRUcwRHMxRUQtUjJ1SFBEQVczdkNzWnYyX01HZXA0N29YWG9iQU13bDl2ZGQ5dXJ0bGs?oc=5",
-              "published_kst": "2026-12-26T02:09+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body": "Markets · Stocks \n Microsoft (MSFT) Stock Gains 1.4% as AI Revenue Growth Supports Rebound Microsoft rose 1.4% on December 24 and gained 6.25% over five sessions, outperforming the S&P 500. Revenue growth supports the recovery, but low volume and a negative 20-session return leave its durability unsettled.\n\n By JournalArta Markets Desk \n Dec 25, 2026, 12:09 PM ET · 9 min read \n\n Follow us on Google \n\n Microsoft (MSFT) rose 1.40% on December 24, 2026, to $466.63, extending a rebound that may continue if the shares establish themselves above that level. Its five-session gain reached 6.25%, supported by an AI revenue-growth investment case, although the latest session’s light volume leaves the recovery vulnerable.\n\n Advertisement\n\n For shareholders, the practical distinction is between a strong week and a repaired trend: Microsoft still lost 4.76% over 20 sessions. The next move depends on ",
-          "body_source": "원문 본문 · journalarta.com",
-          "article_url": "https://journalarta.com/en/2026/12/26/microsoft-msft-stock-gains-1-4-as-ai-revenue-growth-supports-rebound/"
-        }
-      ]
-    },
-    "나이키 B": {
-      "ticker": "NKE",
-      "market": "해외",
-      "candidates": 30,
-      "today_count": 8,
-      "stories": [
-        {
-          "title": "Nike’s Swooshfly Cuts Plate Layers to Bring Race-Day Tech in at $145",
-          "published_kst": "2026-12-26T00:55+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "freeyork",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zMm9oNmRhdzR3RDhZQ2RfemMxam9NR1c3WVZmYjhPR2ZEc2RKZGlyRmhhUjNPNkwwZHoyMjRQSVowZllxdDRCQWlVTUFuSF81SzNubGZuOUtpa0pNNUc1SFFhcENubGc?oc=5",
-              "published_kst": "2026-12-26T00:55+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body": "Many people will resolve to get fitter in 2027, and running is one of the easiest places to start. First-time racers face a practical question early: which shoe to wear. Price matters as much as performance for most of them, and the Nike Swooshfly racing shoe is one option worth weighing.\n The Swooshfly is built for that runner. It is a carbon-plated race-day shoe for distances from the 5K to the marathon.\n Race-day engineering pushes equipment to its limits, and endurance events show the same tradeoffs. Aston Martin Readies Three V12 Dreadnaughts for Dakar shows how teams build for punishing distances.\n\n A plate with fewer layers Nike’s Alphafly 4 uses an eight-layer carbon-fiber plate. The Swooshfly uses five. Nike says it tested fewer layers to find a balance between flexibility and the spring runners expect from a racing shoe.\n The plate sits inside the midsole, beside Nike’s new Sky",
-          "body_source": "원문 본문 · freeyork.org",
-          "article_url": "https://freeyork.org/fashion/nike-swooshfly-racing-shoe/"
-        }
-      ]
-    },
-    "노보노디스크 ADR": {
-      "ticker": "NVO",
-      "market": "해외",
-      "candidates": 3,
-      "today_count": 1,
-      "stories": [
-        {
-          "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
-          "published_kst": "2026-12-26T07:45+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVptd1MyeHlTYWFGdFZ5ZVFMM2JtdVlCcDB0djRUS0lzUjJEQm9LRms0WndtdTBSVEw1WDVEeGlmQ2RQM0UxZlBsei1DZkZBRzhoYkVnb3VCSnhqMzF0NFQ0VTktZVhva252Tjd4MUNtbmVLZXR2TTk1bDhUVW4wR2Z0WTlqZk9yZUdNUUdFVE5TU2R5bjNkY3BfZFVMYmxQTUNDdGZ2emo1NzB0eWRBRGRkMWVWLUxBMllVOWE5ZjJaVkxwQ2J1aUEycWlRMWJXYnd3NF90dw?oc=5",
-              "published_kst": "2026-12-26T07:45+09:00"
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTVpdE82LVo1V2t1eEltdlNsVzNTODY4VlZ1OW5LRXJsM1dkVkdUTnp1YVVHRW45Zk9kM1hBc2NiNjlMM3Rrall3eXVVT0Z5T3RjcXN3dk11cGt1QV92bXQzNEJQZXZqazYxd3lPWnVOUU5qVnZvZUVPN3QwMFRtZGtnclZGZUt4NGp1Qy1lR3pnaGs4bi1kVDNwaXlacDJkM2lvWGtFaDRQV2ZZS2gyUFlPdDN6dXYz?oc=5",
+              "published_kst": "2026-12-27T03:10+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "Free Article Explore Premium Services \n Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs This small biotech has a weight-loss candidate that could disrupt the market.\n By Prosper Junior Bakiny – Dec 25, 2026 at 5:45PM EST \n Key Points \n Viking Therapeutics’ leading obesity candidate posted impressive weight loss in mid-stage trials.\n\n The company is testing both injectable and oral versions of the same candidate.\n\n The upside is massive, but so is the risk if late-stage results disappoint.\n\n 10 stocks we like better than Viking Therapeutics › \n\n The market for chronic weight-management medicines is enormous and appears underpenetrated. According to some estimates, fewer than one U.S. patient in 10 who could benefit from GLP-1 weight loss drugs is currently taking them. And that's in a country where access to novel medicines tends to be m",
-          "body_source": "원문 본문 · www.fool.com",
-          "article_url": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/"
+          "body": "Key Takeaways \n\n Dan Niles says the Street is “massively mispricing” Microsoft’s 2027 growth, a week after JPMorgan named Microsoft and Palantir among its top picks for 2027. \n\n Consensus expects about 19% revenue growth in fiscal 2027, matching the pace Microsoft just posted as Azure growth sped up to 48%. \n\n The main risk is free cash flow, which keeps shrinking as data center spending climbs. That spending is revenue for Arista Networks. \n\n At 23x forward earnings against a five-year average of 29x, Microsoft looks like a buy even if Niles is only partly right. \n\n On Christmas Eve’s Closing Bell , Dan Niles was asked which hyperscaler he’s most bullish on heading into 2027. His answer: Microsoft ( MSFT ) .\n\n “I just think that’s the table pounder,” the Satori Fund portfolio manager said, before going further:\n\n “I think the street is massively mispricing and underestimating what the M",
+          "body_source": "원문 본문 · www.tikr.com",
+          "article_url": "https://www.tikr.com/blog/opinion-the-street-is-massively-mispricing-microsofts-2027-growth-per-dan-niles-time-to-buy"
+        }
+      ]
+    },
+    "나이키 B": {
+      "ticker": "NKE",
+      "market": "해외",
+      "candidates": 6,
+      "today_count": 3,
+      "stories": [
+        {
+          "title": "Nike or Nexstar Media: The One Dividend Stock I’d Hold for the Next 20 Years",
+          "published_kst": "2026-12-27T04:41+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTlaQVFfQzN0S19JMVktbWQtWHBsREZiUmNOSFBLX285TEE1c0o1bDRtMUNWdGRqY1BETlRXNFNwUWMxQTJRSEpnTlpIYkxHZmJzLXFwcVhXS1hZTjloLTRieWt1M2ZMc1pOdFlvaF9FVlhWYmdpOEdkMDdGNWNhdExpdS12WGdxMWpXTlYtc3lmb3RHLXBBWS1SV1hSSkp3SHc?oc=5",
+              "published_kst": "2026-12-27T04:41+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body": "Key Takeaways \n\n Nike held its quarterly dividend at $0.41 a share on Nov. 19, and its 4.9% yield took 115% of free cash flow over the twelve months to Aug. 31, 2026. \n\n Nexstar Media’s 3.5% yield took just 18% of free cash flow over the twelve months to Sept. 30, 2026, but the TEGNA deal left it with $11.4 billion of debt. \n\n Nike carries far less debt, at 0.5x net debt to EBITDA against Nexstar’s 5.2x. \n\n A Dec. 11 appeals ruling keeps Nexstar and TEGNA apart until a July 2027 trial, which delays the debt paydown Nexstar puts first. \n\n Nike ( NKE ) has gone from dividend grower to dividend holder. Its board held the quarterly payout at $0.41 a share on Nov. 19, breaking a long run of yearly raises.\n\n Nexstar Media Group ( NXST ) is stuck for a different reason. Its cash flow covers the dividend easily, but the TEGNA deal took its debt from $6.3 billion at the end of 2025 to $11.4 billi",
+          "body_source": "원문 본문 · www.tikr.com",
+          "article_url": "https://www.tikr.com/blog/nike-or-nexstar-media-the-one-dividend-stock-id-hold-for-the-next-20-years"
+        }
+      ]
+    },
+    "노보노디스크 ADR": {
+      "ticker": "NVO",
+      "market": "해외",
+      "candidates": 6,
+      "today_count": 4,
+      "stories": [
+        {
+          "title": "Drug Maker Stocks 2026: Moderna +751%, Novo Nordisk -22%",
+          "published_kst": "2026-12-27T01:49+09:00",
+          "relevance": "direct",
+          "sources": {
+            "구글 뉴스 RSS": {
+              "publisher": "FourWeekMBA",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Cb0JybTFkbkU4NldsX2xMXzVyRFJ5d1hlWjB2MVRtV1BEOEhMLVlUbFBUUmVsbGs1UG1DaHNZeFJjV0xlZldtTk5vZzJpODlDbHctSFNjVmlHTjl2NVh6Xzc4S0JoRHR1cVE?oc=5",
+              "published_kst": "2026-12-27T01:49+09:00"
+            }
+          },
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     }
@@ -507,26 +492,27 @@
     "에코프로": {
       "ticker": "086520",
       "market": "국내",
-      "candidates": 65,
-      "today_count": 3,
+      "candidates": 67,
+      "today_count": 1,
       "stories": [
         {
-          "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
-          "published_kst": "2026-12-26T07:10+09:00",
-          "relevance": "tagged",
+          "title": "에코프로비엠 12억 달러 공장 올스톱…포스코퓨처엠 합작 생산도 2년 밀려",
+          "published_kst": "2026-12-27T03:12+09:00",
+          "relevance": "direct",
           "sources": {
-            "네이버 금융": {
-              "publisher": "연합뉴스",
-              "url": "https://n.news.naver.com/mnews/article/001/0016520670",
-              "published_kst": "2026-12-26T07:10+09:00"
+            "구글 뉴스 RSS": {
+              "publisher": "센머니",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82WjFUaXBwbHZ3Z3FVOUIyMnZSbjFWa3dHZkJFc3RuMllKVEJXMUJmOFRZWV9pZkhuaV9yWTF4ejRnWFNSVjNIdHFhdUJWYS11VXg3djNIU0Z1d0NoRTFVaEJIM0owSFhkNWxUYQ?oc=5",
+              "published_kst": "2026-12-27T03:12+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
-          "explainable": true,
-          "importance": 5.0,
-          "body": "신평 3사 모두 등급 상향 우위…단기 신용도 CP에서 하향 두드러져\n조선·방산 호황에 HD현대 신용도 개선…SKIET·LG화학 이차전지 고전\n투자적격등급 기업서 12년 만에 부도…내년에도 석화·건설 부담 \n\n 서울 도심 기업.\n연합뉴스. \n\n(서울=연합뉴스) 정회인 기자 = 올해 국내 기업의 신용도는 상향이 하향을 웃돌았으나 업종과 기업별로 신용도의 희비가 엇갈렸다.\n\n 반도체와 조선·방산 등 주력 수출산업을 중심으로 기업 신용도가 개선된 반면 석유화학과 이차전지 업종에서는 등급 하향이 이어졌다. 투자등급을 보유했던 기업이 투기등급으로 추락하는 사례도 잇따랐다.\n\n 26일 신용평가업계에 따르면 국내 신평 3사(NICE신용평가·한국신용평가·한국기업평가) 모두 올해 신용등급(선순위 무보증 회사채 기준) 조정 과정에서 등급 상향이 하향보다 많았다.\n\n 나신평의 등급 상향과 하향 조정은 각각 27건, 24건이었으며, 한신평은 각각 17건, 6건이었다. 한기평도 상향 20개사, 하향 14개사로 상향이 우세했다.\n\n 한신평이 별도로 집계한 올해 등급 상하향 배율(등급 상향 기업 수를 하향 기업 수로 나눈 값)은 2.83배로 작년 동기(0.44배)보다 크게 높아졌다. 상하향 배율이 1배를 웃돌면 등급 상향이 우세하다는 의미다.\n\n 장기 신용등급의 개선 흐름과 달리 단기 자금조달 수단인 기업어음(CP)에서는 등급 하향이 상대적으로 두드러졌다.\n\n 나신평의 CP 등급 하향은 11건으로 상향(2건)의 5배를 웃돌았으며 한신평도 하향(7건)이 상향(6건)보다 많았다. 한기평은 상향 9개사, 하향 6개사였다.\n\n 특히 나신평의 CP 등급 하향 11건 중 7건은 중앙일보와 JTBC, 대동 등 3개사의 연쇄적인 신용도 급락이 하향 건수를 끌어올렸다.\n\n 조선·방산 호황에 지주사도 수혜…계열사 간 신용도 희비 ",
-          "body_source": "네이버 뉴스 본문"
+          "explainable": false,
+          "importance": 4.0,
+          "body": "[센머니=권혜은 기자] 북미 전기차 수요 둔화와 미국의 정책 변화로 주요 배터리 소재 기업의 설비 투자 일정이 잇따라 차질을 빚고 있다. 포스코퓨처엠과 제너럴모터스가 캐나다 베캉쿠아에 짓는 양극재 합작공장 상업 생산이 2027년으로 재차 연기된 가운데 에코프로비엠 현지 공장도 공사 중단 후 대기 상태를 이어가고 있다.\n\n 캐나다 현지 자동차 전문 매체 엘아뉘엘 드 로토모빌은 오토모티브 뉴스의 정보를 바탕으로 포스코퓨처엠과 제너럴모터스의 베캉쿠아 합작공장 가동 연기 소식을 보도했다. 현지 구직 전문 매체 캐나다 모터 잡스도 지난 24일 엘아뉘엘 드 로토모빌의 보도를 인용해 양극재 합작법인 얼티엄캠의 베캉쿠아 공장 생산 연기를 전했다.\n\n 얼티엄캠 대변인 아나벨 졸리쾨르 테트레로는 지난 21일 이메일을 통해 상업 생산이 2026년이 아닌 2027년에 시작될 것이라고 확인했다. 아나벨 졸리쾨르 테트레로 대변인은 시운전이 현재 진행 중이며 2027년 활동 시작을 목표로 고객사와 협의해 세부 일정을 조율하고 있다고 밝혔다.\n\n 포스코퓨처엠과 제너럴모터스의 얼티엄캠 프로젝트는 2022년 발표 당시 2025년 상반기 생산을 목표로 착공했다.\n\n 현지 투자가 속도를 내지 못하는 배경에는 미국 시장의 전기차 수요 정체가 자리 잡고 있다.\n\n 인근에 들어설 예정이던 에코프로비엠의 베캉쿠아 양극재 공장도 멈춰 섰다. 에코프로비엠은 포드 및 SK온과 함께 2023년 가을 12억 달러 규모로 공장을 착공했으나 2024년 4월과 8월 두 차례에 걸쳐 건설 공사를 중단했다. 포드는 전기차 기술 변화와 비용 구조 검토, 투자 속도 조절을 이유로 2024년 10월 지분 참여를 철회하고 3자 합작계약을 공식 해지했다.\n\n 에코프로비엠은 미국의 관세 조치 압박과 전기차 판매 성장세 둔화로 인해 지난해 6월 초 베캉쿠아",
+          "body_source": "원문 본문 · www.senmoney.co.kr",
+          "article_url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39887"
         }
       ],
       "alert": "볼린저 하단 이탈",
