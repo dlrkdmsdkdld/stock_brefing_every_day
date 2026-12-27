@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:48:12+09:00",
+  "fetched_at": "2026-12-27T09:55:23+09:00",
   "today_kst": "2026-12-27",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
@@ -14,7 +14,7 @@
   },
   "counts": {
     "종목": 19,
-    "기사": 17,
+    "기사": 16,
     "교차확인": 3,
     "본문확보": 13,
     "하단이탈": 1
@@ -28,7 +28,7 @@
     "이오스 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "알먼티/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "크레도 테크놀로지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
-    "알파벳 A/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
+    "알파벳 A/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "시스코 시스템즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "버티브 홀딩스/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
     "록히드마틴/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
@@ -41,17 +41,17 @@
       "ticker": "000660",
       "market": "국내",
       "candidates": 90,
-      "today_count": 43,
+      "today_count": 48,
       "stories": [
         {
-          "title": "SK하이닉스, 차세대 HBM4E 8단 조기 양산 돌입",
-          "published_kst": "2026-12-27T08:38+09:00",
+          "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+          "published_kst": "2026-12-27T08:43+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "재경일보",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91Tk1obUwwcFlCQ1ZVb0NPWFpNQ1Z2cUdVVUQwTjVPaDdlSzBlZnFNbUNvY2JldVFpNTVWSGZlRFh3dHhTVFIxaUVzTQ?oc=5",
-              "published_kst": "2026-12-27T08:38+09:00"
+              "publisher": "전자신문",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNU0xQV2MySVlNaHZMQ1VndWV5QS1MVmNnUTl5Y01JS2lmUGc0aVdtcDlVZmxtcEZCdE9Za1RQMXFlQ0pDaFhFam8tUjlKUQ?oc=5",
+              "published_kst": "2026-12-27T08:43+09:00"
             },
             "네이버 금융": {
               "publisher": "전자신문",
@@ -63,7 +63,7 @@
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 11.5,
-          "body": "HBM4E. 출처=SK하이닉스 \nSK하이닉스가 차세대 인공지능(AI)용 초고성능 D램 신제품인 'HBM4E' 개발을 완료하고 조기 양산에 돌입한다.\n\nSK하이닉스는 27일 HBM4E 8단(32GB) 제품 양산을 시작했다고 밝혔다. 지난 6월 HBM4E 12단(48GB) 샘플을 공급한 데 이어, 시장 수요 변화에 선제적으로 대응해 8단 제품 양산 시점을 당초 계획보다 앞당겼다.\n\nHBM4E는 6세대 고대역폭메모리(HBM4)의 데이터 처리 속도와 전력 효율을 한층 끌어올린 확장(Extended) 버전이다. 여기서 8단과 12단은 D램 단품 칩을 수직으로 각각 8개, 12개 쌓아 올린 적층 구조를 의미한다.\n\n이번 8단 제품 조기 양산은 AI 인프라 환경 변화에 따른 전략적 판단이다. 최근 AI 알고리즘 고도화로 시스템 구축 효율성이 높아지면서, AI 가속기 대규모 확장에 필요한 HBM 큐브(단품을 수직 적층해 패키징한 개별 모듈) 수요가 급증하고 있다. 이에 따라 고객사 요구가 32Gb(기가비트) D램 단품 칩 8개를 쌓은 32GB 제품 중심으로 재편되는 추세다.\n\nHBM4E 8단 제품은 초기 샘플 단계부터 글로벌 빅테크 고객사들과 진행한 검증 과정에서 기대를 웃도는 성능과 안정성을 인정받았다. 이전 세대인 HBM4 대비 데이터 처리 속도와 전력 효율을 모두 끌어올렸다. 핀당 16Gbps 이상의 데이터 처리 속도를 구현했으며, 전력 효율은 20% 이상 개선했다.\n\n핵심 공정에는 SK하이닉스의 최신 기술이 집약됐다. 10나노급 6세대(1c) 공정 기반의 32Gb D램 단품 칩에 12나노 베이스 다이(Base Die), 어드밴스드(Advanced) MR-MUF 공정을 적용했다.\n\n특히 HBM 최하단에서 데이터 전송을 제어하는 베이스 다이에는 양산 안정성과 신뢰성이 검증된 12나노 공정을 채택",
+          "body": "HBM4E. 출처=SK하이닉스 \nSK하이닉스가 업계 최초 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다.\n\n경쟁사보다 수개월 이상 빠른 것으로 차세대 인공지능(AI) 메모리 시장 주도권을 보다 견고히하려는 포석이다.\n\nSK하이닉스는 27일 HBM4E 8단(32GB) 제품 양산을 시작했다고 밝혔다. 지난 6월 HBM4E 12단(48GB) 샘플을 공급한 데 이어, 시장 수요 변화에 선제 대응해 8단 제품 양산 시점을 당초 계획보다 앞당겼다.\n\nHBM4E는 6세대 고대역폭메모리(HBM4)의 데이터 처리 속도와 전력 효율을 한층 끌어올린 확장(Extended) 버전이다. 8단과 12단은 D램 단품 칩을 수직으로 각각 8개, 12개 쌓아 올린 적층 구조를 의미한다.\n\n이번 8단 제품 조기 양산은 AI 인프라 환경 변화에 따른 전략적 판단이다. 최근 AI 알고리즘 고도화로 시스템 구축 효율성이 높아지면서, AI 가속기 대규모 확장에 필요한 HBM 큐브(단품을 수직 적층해 패키징한 개별 모듈) 수요가 급증하고 있다. 이에 따라 고객사 요구가 32Gb(기가비트) D램 단품 칩 8개를 쌓은 32GB 제품 중심으로 재편되는 추세다.\n\nHBM4E 8단 제품은 초기 샘플 단계부터 글로벌 빅테크 고객사들과 진행한 검증 과정에서 기대를 웃도는 성능과 안정성을 인정받았다. 이전 세대인 HBM4 대비 데이터 처리 속도와 전력 효율을 모두 끌어올렸다. 핀당 16Gbps 이상 데이터 처리 속도를 구현했으며, 전력 효율은 20% 이상 개선했다.\n\n핵심 공정에는 SK하이닉스의 최신 기술이 집약됐다. 10나노급 6세대(1c) 공정 기반의 32Gb D램 단품 칩에 12나노 베이스 다이(Base Die), 어드밴스드(Advanced) MR-MUF 공정을 적용했다.\n\n특히 HBM 최하단에서 데이터 전송을 제어하는 베이스 ",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -72,29 +72,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 48,
+      "today_count": 59,
       "stories": [
         {
-          "title": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
-          "published_kst": "2026-12-27T07:30+09:00",
+          "title": "\"삼성전자, 지금 안 살 이유 없다\"…내년 1월 주주환원책 주목",
+          "published_kst": "2026-12-27T00:00+09:00",
           "relevance": "direct",
           "sources": {
             "네이버 금융": {
-              "publisher": "뉴스1",
-              "url": "https://n.news.naver.com/mnews/article/421/0009366003",
-              "published_kst": "2026-12-27T07:30+09:00"
+              "publisher": "뉴시스",
+              "url": "https://n.news.naver.com/mnews/article/003/0014407702",
+              "published_kst": "2026-12-27T00:00+09:00"
             },
             "구글 뉴스 RSS": {
-              "publisher": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16dEp5bDRSeW5SbjVhWU1CRURZWUdxYzlyZEl4a21valN5aW5GckNTNmV0TGtQQXVId1RWLVhjcTdOX2lPSDI1UllEMjE5MWM2Uk41QlZtNnRTT2NKWlFlb3oyMFQ?oc=5",
-              "published_kst": "2026-12-27T07:30+09:00"
+              "publisher": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GR1p2YnQzZjFpTnpzZVNIMlR4ZFBsWFRkV2Q3SWZfZ3JtY05JekFibERxU09jdkZoRk1YVXU0cEZJVi1BV0tCNTBwMi1lNm92VGdDRE5pU3czNU0wT1NPUNIBeEFVX3lxTFBCaFVxblNoUE5ZWHJwcF9wcTVmVTZPeEdNbE1nNTRNUEJBZkpHLTFxWmVubW9sZW5BYVdScDhwX2EtT2tSbTZfNjFMZlY4N1hJM2Q0N1AyMHROZU1SM0JMNVhYM1NjX1ZiWEVrdjBhaERuRFBCRlR4MQ?oc=5",
+              "published_kst": "2026-12-27T00:00+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 9.5,
-          "body": "4Q 삼성전자 영업익 128조·SK하이닉스 103조원…사상 최대\n내년 성적표 HBM4 경쟁·출하량 조정·환율 등 변수 \n\n ⓒ 뉴스1 김초희 디자이너 \n\n(서울=뉴스1) 김진희 기자 = 삼성전자(005930)와 SK하이닉스(000660)가 메모리 반도체 가격 상승에 힘입어 올해 4분기에도 역대 최대 실적을 기록할 전망이다. 양사의 합산 영업이익은 231조 5000억 원에 달할 것으로 추산된다. 하루 평균 약 2조 5000억 원의 영업이익을 거두는 셈이다.\n\n인공지능(AI) 데이터센터 투자 확대에 따른 메모리 공급 부족과 범용 D램·낸드플래시 가격 강세가 실적을 뒷받침하고 있다. 내년에도 메모리 호황이 이어질 것으로 예상되는 상황에서 차세대 고대역폭메모리(HBM) 시장을 둘러싼 기술·공급 경쟁은 더욱 치열해질 전망이다.\n\n다만 최근 일부 증권사들이 메모리 출하량과 가격 전망을 조정하면서 실적 눈높이를 낮추고 있다. 환율 변동과 스마트폰·PC 수요 둔화, 삼성전자 완제품 사업의 수익성 악화 등도 향후 실적의 주요 변수로 꼽힌다. 삼성·SK 4분기 영업익 231조 돌파 전망…범용 메모리 가격 강세가 견인\n27일 와이즈리포트에 따르면 삼성전자의 올해 4분기 연결 기준 실적 전망치는 매출 약 219조 원, 영업이익 약 128조 원이다. 전년 동기 대비 각각 133.29%, 536.58% 증가한 규모다.\n\n사상 최대였던 올해 3분기 매출 195조 2532억 원, 영업이익 107조 4405억 원을 한 분기 만에 다시 넘어설 전망이다. 직전 분기와 비교하면 매출은 약 12%, 영업이익은 약 19% 늘어나는 셈이다.\n\n특히 AI 서버용 메모리 수요 확대와 가격 상승이 반도체 부문의 실적을 견인할 것으로 예상된다. 글로벌 빅테크 기업들의 AI 데이터센터 투자가 이어지면서 HBM뿐 아니라 서버용 D램과 ",
+          "body": "[서울=뉴시스] 박시동 경제평론가는 24일 삼성전자의 내년 1월 주주환원책이 주가 상승과 국내 증시 반등에 긍정적인 영향을 미칠 것으로 전망했다. (사진출처=유튜브 채널 '딜사이트경제TV' 캡처) *재판매 및 DB 금지 \n\n[서울=뉴시스]김드보라 인턴 기자 = 삼성전자가 내년 1월 발표할 주주환원책이 주가 상승을 이끌고 국내 증시의 반등 동력이 될 수 있다는 전문가의 전망이 나왔다.\n\n박시동 경제평론가는 최근 딜사이트경제TV의 '출발! 딜사이트'에 출연해 내년 국내 증시와 삼성전자, SK하이닉스의 주가 전망을 분석했다.\n\n박 평론가는 삼성전자의 현재 주가를 두고 \"굉장히 매력적인 구간이다. 안 살 이유가 없다\"고 평가했다.\n\n그는 그동안 SK하이닉스가 주가를 방어할 수 있었던 요인 중 하나로 자사주 매입·소각을 꼽았다. SK하이닉스의 자사주 매입·소각 프로그램이 마무리 단계에 접어들면서 삼성전자의 주주환원책에 시장의 관심이 집중될 것으로 내다봤다.\n\n박 평론가는 \"삼성전자가 SK하이닉스만큼 적극적인 주주환원 대책을 내놓지 못해 비판받았지만 지금은 오히려 시장 전체를 떠받칠 수 있는 카드가 남아 있는 셈\"이라고 설명했다.\n\n특히 삼성전자의 배당수익률에 주목했다. 박 평론가에 따르면 시장에서는 삼성전자가 내년 1월 결정할 남은 주주환원 규모를 70조~75조원 수준으로 예상하고 있다.\n\n그는 \"자사주 매입과 배당에 절반씩 사용한다고 가정하면 배당수익률이 7%까지 올라갈 수 있다\"며 배당에 대한 기대감이 매수세로 이어져 주가 상승을 이끌 수 있다고 분석했다.\n\n박 평론가는 삼성전자의 주주환원책이 삼성그룹 계열사 전반에도 긍정적인 영향을 미칠 수 있다고 봤다.\n\n그는 \"1월 이후에는 시장의 주도권이 삼성전자로 넘어가고 연초 증시 상승에도 큰 도움이 될 것\"이라고 내다봤다.\n\n [서울=뉴시스] ",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -125,7 +125,7 @@
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 7.5,
-          "body": "페루·사우디·그리스 등 전세계 해군 전력 현대화 가속 \n\n HD현대중공업의 윤봉길함 /사진=뉴스1 국내 조선업계의 잠수함 사업이 내년 분수령을 맞을 전망이다. 세계 각국의 노후 잠수함 교체 수요가 확대되는데다 한·미 간 핵추진잠수함 도입 논의도 다시 본격화되면서다.\n\n27일 관련업계에 따르면 내년 해외 잠수함 시장의 발주 규모는 약 30조원을 웃돌 것으로 예상된다. 아시아와 중동, 유럽 등 세계 곳곳에서 해군 전력 현대화를 위한 신규 잠수함 도입 사업을 추진하고 있기 때문이. 상당수 사업의 입찰과 사업자 선정 절차가 내년부터 2028년 사이 진행될 예정이어서 HD현대중공업과 한화오션의 해외 수주전에도 불이 붙을 것을 보인다.\n\n첫 결실이 기대되는 곳은 페루다. HD현대중공업은 지난 17일 페루 카야오 시마(SIMA)조선소에서 양국 정상이 참석한 가운데 차세대 잠수함 사업 협력 연장 합의서를 체결했다. 1600톤급 잠수함 두 척을 페루 현지에서 공동 건조하는 사업으로 내년 착수가 목표다. 전체 사업 규모는 약 2조원으로 추산된다.\n\n본계약이 체결되면 HD현대중공업의 첫 잠수함 수출이자 한국산 잠수함의 첫 중남미 진출 사례가 된다. 현지 시마조선소가 건조를 담당하고 HD현대중공업이 설계와 기자재 공급, 기술 지원을 맡는 방식이 될 것으로 보인다. 국내 조선소 도크를 비워두지 않고도 해외 함정 사업에서 추가 매출을 올릴 수 있는 구조인 셈이다. 여기에 페루가 총 4척의 신조 잠수함 도입을 계획하고 있는 만큼 추가 수주 가능성도 열려 있다.\n\n 한화오션이 건조한 장보고-III 잠수함의 모습 /사진=뉴스1 중동과 동남아시아에서도 내년 조 단위 잠수함 수주전이 예고돼있다. 사우디아라비아는 해군 전력 증강을 위해 잠수함 4~6척(약 5조원)과 6000톤급 호위함 5척(약 3조원) 도입을 검토하고 ",
+          "body": "페루·사우디·그리스 등 전세계 해군 전력 현대화 가속 \n\n HD현대중공업의 윤봉길함 /사진=뉴스1 국내 조선업계의 잠수함 사업이 내년 분수령을 맞을 전망이다. 세계 각국의 노후 잠수함 교체 수요가 확대되는데다 한·미 간 핵추진잠수함 도입 논의도 다시 본격화되면서다.\n\n27일 관련업계에 따르면 내년 해외 잠수함 시장의 발주 규모는 약 30조원을 웃돌 것으로 예상된다. 아시아와 중동, 유럽 등 세계 곳곳에서 해군 전력 현대화를 위한 신규 잠수함 도입 사업을 추진하고 있기 때문이다. 상당수 사업의 입찰과 사업자 선정 절차가 내년부터 2028년 사이 진행될 예정이어서 HD현대중공업과 한화오션의 해외 수주전에도 불이 붙을 것으로 보인다.\n\n첫 결실이 기대되는 곳은 페루다. HD현대중공업은 지난 17일 페루 카야오 시마(SIMA)조선소에서 양국 정상이 참석한 가운데 차세대 잠수함 사업 협력 연장 합의서를 체결했다. 1600톤급 잠수함 두 척을 페루 현지에서 공동 건조하는 사업으로 내년 착수가 목표다. 전체 사업 규모는 약 2조원으로 추산된다.\n\n본계약이 체결되면 HD현대중공업의 첫 잠수함 수출이자 한국산 잠수함의 첫 중남미 진출 사례가 된다. 현지 시마조선소가 건조를 담당하고 HD현대중공업이 설계와 기자재 공급, 기술 지원을 맡는 방식이 될 것으로 보인다. 국내 조선소 도크를 비워두지 않고도 해외 함정 사업에서 추가 매출을 올릴 수 있는 구조인 셈이다. 여기에 페루가 총 4척의 신조 잠수함 도입을 계획하고 있는 만큼 추가 수주 가능성도 열려 있다.\n\n 한화오션이 건조한 장보고-III 잠수함의 모습 /사진=뉴스1 중동과 동남아시아에서도 내년 조 단위 잠수함 수주전이 예고돼있다. 사우디아라비아는 해군 전력 증강을 위해 잠수함 4~6척(약 5조원)과 6000톤급 호위함 5척(약 3조원) 도입을 검토하",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -133,8 +133,8 @@
     "델": {
       "ticker": "DELL",
       "market": "해외",
-      "candidates": 15,
-      "today_count": 4,
+      "candidates": 13,
+      "today_count": 5,
       "stories": [
         {
           "title": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue?",
@@ -264,27 +264,9 @@
     "이오스 에너지": {
       "ticker": "EOSE",
       "market": "해외",
-      "candidates": 5,
-      "today_count": 1,
-      "stories": [
-        {
-          "title": "Hull City vs Liverpool",
-          "published_kst": "2026-12-27T02:46+09:00",
-          "relevance": "tagged",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Coinbase",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tVFBoeWJQdm03a1dFVzJCalp3ZWxDOURnWXMxcnNjSTZNSkF3MDRJdl9hc3YzVHhXcC1HNlRCSVQ4REpiak5GR2FVYXkzU1Zwem5mY3h5MlVhbjBSMWJDV2ZIeFRNVk91U25jNXFnYk00Yy1D?oc=5",
-              "published_kst": "2026-12-27T02:46+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 0.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
-        }
-      ]
+      "candidates": 4,
+      "today_count": 0,
+      "stories": []
     },
     "알먼티": {
       "ticker": "ALM",
@@ -384,8 +366,8 @@
     "록히드마틴": {
       "ticker": "LMT",
       "market": "해외",
-      "candidates": 17,
-      "today_count": 5,
+      "candidates": 18,
+      "today_count": 6,
       "stories": [
         {
           "title": "Lockheed Martin Australia marks Aegis support milestone",
@@ -465,8 +447,8 @@
     "노보노디스크 ADR": {
       "ticker": "NVO",
       "market": "해외",
-      "candidates": 6,
-      "today_count": 4,
+      "candidates": 8,
+      "today_count": 5,
       "stories": [
         {
           "title": "Drug Maker Stocks 2026: Moderna +751%, Novo Nordisk -22%",

@@ -1,6 +1,6 @@
-# 포트폴리오 브리핑 · 2026-12-27 (Sun) 08:49 KST
+# 포트폴리오 브리핑 · 2026-12-27 (Sun) 09:57 KST
 
-보유 18종목 · 관심 118종목 · 종가 기준일 2026-12-24 · 뉴스 2026-12-27 발행분 17건
+보유 18종목 · 관심 118종목 · 종가 기준일 2026-12-24 · 뉴스 2026-12-27 발행분 16건
 
 > **밴드 하단 이탈 1종목** — 아래 '오늘의 특이점'에 관련 뉴스를 함께 실었습니다.
 >
@@ -10,8 +10,8 @@
 
 18종목 중 상승 11 · 하락 7 · 보합 0, 단순 평균 +1.13%. 최고 이오스 에너지 +17.01%, 최저 크레도 테크놀로지 -2.93%.
 
-환율 USD/KRW 1,336.25 (-0.01%, 2026-12-24).
-해외 보유 종목은 달러 기준 평균 +1.53%지만, 환율을 반영한 **원화 기준으로는 +1.52%**입니다.
+환율 USD/KRW 1,332.78 (-0.26%, 2026-12-26).
+해외 보유 종목은 달러 기준 평균 +1.53%지만, 환율을 반영한 **원화 기준으로는 +1.27%**입니다.
 
 ## 보유 종목 · 국내
 
@@ -267,17 +267,17 @@
 
 ### 내 목록에서 — 시스코 시스템즈 (CSCO) · $133.23 (+1.63%)
 
-**사이버 보안 지출 배경으로 연구 보고서 언급**
+**사이버 보안 시장 보고서 주목**
 
-- **왜**: 시스코 시스템즈는 종가 133.23 USD로 1.63% 상승했으며 52주 고점 대비 -0.6% 수준인 99% 위치에 있다. 오늘 기사 7건이 보도되었으며 정부의 사이버 보안 지출과 지정학적 리스크 확대를 배경으로 글로벌 사이버 무기 시장의 주요 경쟁 업체로 연구 보고서에 언급되었다.
-- **유의**: RSI가 76.5로 과매수 구간에 진입해 있어 단기 조정 압력이 커질 수 있다.
+- **왜**: 종가 133.23 USD로 52주 고점 대비 -0.6% 수준이며 오늘 기사가 7건 집계되었다. 글로벌 사이버 무기 시장 보고서에서 주요 경쟁 기업으로 언급되며 지정학적 리스크 속 성장이 기대된다.
+- **유의**: RSI가 76.5로 과매수 구간에 진입해 있어 단기 조정 압력이 존재할 수 있다.
 
 ### 새로 볼 종목 — Agility Robotics, Inc. (AGLT) · $17.86 (+22.83%)
 
-**거래량 급증과 함께 강한 상승세 기록**
+**급등세와 거래량 증가의 신규 후보**
 
-- **왜**: AGLT는 종가 17.86 USD로 22.83% 급등했으며 거래량이 1.6배 증가했다. 볼린저 상단 이탈과 함께 RSI 75.8을 기록하며 강한 상방 압력을 보여주고 있다.
-- **유의**: 목록 밖 종목으로 뉴스가 수집되지 않아 상승을 뒷받침할 구체적인 재료를 확인할 수 없으며 RSI 75.8로 과열 국면이다.
+- **왜**: 종가 17.86 USD로 전일 대비 22.83% 상승하며 강한 모멘텀을 보였다. 거래량이 1.6배 늘었고 볼린저 밴드 상단을 이탈했다.
+- **유의**: 뉴스 요약이 수집되지 않아 지표만으로 판단해야 하므로 상승의 구체적인 배경이 부족하다는 점을 유의해야 한다.
 
 ### 지난 추천 성적
 
@@ -296,14 +296,14 @@
 _추천 시점 종가 대비 최근 종가입니다. 표본이 적어 참고용입니다._
 
 함께 검토한 후보:
-- ONDS: 등락 +10.00% 및 볼린저 상단 이탈을 보였으나 관련 뉴스가 없다.
-- EOSE: 거래량 1.2배와 등락 +17.01%를 기록했으나 뉴스가 축구 관련 내용이다.
-- 066570: 거래량 1.4배와 함께 4.59% 상승하며 볼린저 상단을 이탈했다.
-- V: 52주 고점에 도달하며 볼린저 상단을 이탈했으나 추가 뉴스가 없다.
-- MAAS: 등락 +18.94%와 함께 RSI 82로 높은 과열 양상을 보인다.
-- BEP: 거래량이 3.7배 급증했으나 -3.59% 하락했다.
-- XE: +7.39% 상승과 볼린저 상단 이탈을 기록했다.
-- LYCA: +10.19% 상승하며 볼린저 밴드 내에 위치한다.
+- ONDS: 등락 +10.00%와 볼린저 상단 이탈을 기록했으나 뉴스가 없어 관망이 필요하다.
+- 066570: 거래량 1.4배와 함께 +4.59% 상승했으나 뚜렷한 뉴스 모멘텀이 확인되지 않는다.
+- EOSE: +17.01%의 강한 상승세를 보였으나 추가적인 촉매제가 부족하다.
+- V: 52주 고점에 도달하며 100% 위치에 있으나 변동성 확대에 유의해야 한다.
+- MAAS: RSI 81.6으로 과열 상태이며 뉴스가 없어 신중한 접근이 필요하다.
+- BEP: 거래량이 3.7배 급증했으나 -3.59% 하락하며 약세를 보였다.
+- XE: +7.39% 상승했으나 뉴스 부재로 지표 위주 검토에 그친다.
+- LYCA: +10.19% 상승했으나 밴드 내에 위치하며 추가 정보가 제한적이다.
 
 _투자 자문이 아니며, 오늘 살펴볼 이유를 정리한 것입니다. 내 목록 5개, 목록 밖 5개 후보 중에서 골랐습니다. 목록 밖 종목은 뉴스를 수집하지 않아 지표만으로 판단합니다._
 
@@ -385,9 +385,9 @@ _수익률 상위 20종목만 표시했습니다. 전체 78종목._
 - %B -0.078 · RSI 43.2 (중립) · 하단 밴드 68,701.56
 - **악재** · [에코프로비엠 12억 달러 공장 올스톱…포스코퓨처엠 합작 생산도 2년 밀려](https://news.google.com/rss/articles/CBMibEFVX3lxTE82WjFUaXBwbHZ3Z3FVOUIyMnZSbjFWa3dHZkJFc3RuMllKVEJXMUJmOFRZWV9pZkhuaV9yWTF4ejRnWFNSVjNIdHFhdUJWYS11VXg3djNIU0Z1d0NoRTFVaEJIM0owSFhkNWxUYQ?oc=5)
   - 센머니 · 03:12 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 북미 전기차 수요 둔화와 미국의 정책 변화로 인해 에코프로비엠의 캐나다 베캉쿠아 양극재 공장 건설이 중단된 상태다. 포스코퓨처엠과 GM의 합작공장 생산도 2027년으로 연기되었으며, 에코프로비엠은 포드와 SK온과의 3자 합작계약이 해지되는 등의 타격을 입었다.
-  - 판단: 핵심 해외 생산 거점의 투자 지연과 파트너사 이탈은 향후 북미 시장 매출 성장과 실적 개선에 직접적인 차질을 초래한다.
-  - 유의: 향후 전기차 시장 반등이나 정책 변화에 따라 투자 재개 가능성이 남아 있으나 현재로서는 불확실성이 크다.
+  - 요약: 에코프로비엠이 포드, SK온과 함께 캐나다 베캉쿠아에 짓기로 한 12억 달러 규모의 양극재 공장 건설이 중단되었으며, 포드의 지분 참여 철회로 합작계약이 해지되었다. 포스코퓨처엠과 GM의 베캉쿠아 합작공장 상업 생산 또한 북미 전기차 수요 둔화와 미국의 정책 변화로 2027년으로 연기되었다.
+  - 판단: 북미 지역의 핵심 전기차 배터리 소재 투자와 공장 가동이 지연되거나 무산되면서, 중장기 성장 동력 확보에 차질이 발생하고 실적에 부정적인 영향을 미친다.
+  - 유의: 향후 전기차 시장 수요 회복 여부와 정책 변화에 따라 투자 계획이 재개될 여지도 배제할 수 없다.
 
 ## 종목별 오늘의 뉴스
 
@@ -396,21 +396,21 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 <details>
 <summary><b>SK하이닉스</b> <code>000660</code> ▼ -1.01% ₩1,175,000 — 호재 1</summary>
 
-- **호재** · [SK하이닉스, 차세대 HBM4E 8단 조기 양산 돌입](https://n.news.naver.com/mnews/article/030/0003500906)
-  - 재경일보, 전자신문 · 08:38 KST · 교차확인(구글 뉴스 RSS+네이버 금융)
-  - 요약: SK하이닉스가 27일 차세대 AI용 HBM4E 8단(32GB) 제품 양산을 조기 시작했다고 밝혔다. 글로벌 빅테크 고객사 검증에서 핀당 16Gbps 이상의 속도와 20% 이상 향상된 전력 효율을 입증했다.
-  - 판단: AI 가속기 확장에 따른 32GB 제품 수요 급증에 선제 대응하여, 실적 성장에 직접적으로 기여할 것이다.
+- **호재** · [SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입](https://n.news.naver.com/mnews/article/030/0003500906)
+  - 전자신문 · 08:43 KST · 교차확인(구글 뉴스 RSS+네이버 금융)
+  - 요약: SK하이닉스가 업계 최초로 7세대 고대역폭메모리인 HBM4E 8단(32GB) 제품의 조기 양산에 돌입했다. AI 인프라 환경 변화와 고객사 수요에 선제 대응하여 당초 계획보다 일정을 앞당겼으며, 데이터 처리 속도와 전력 효율을 향상시켰다.
+  - 판단: 차세대 AI 메모리 시장에서의 주도권을 선점하고 주요 빅테크 고객사들의 대규모 AI 가속기 수요를 빠르게 흡수함으로써 실적과 경쟁력이 강화될 것으로 기대된다.
 
 </details>
 
 <details>
 <summary><b>삼성전자</b> <code>005930</code> ▲ +0.88% ₩183,900 — 약한 호재 1</summary>
 
-- **약한 호재** · ['하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기](https://n.news.naver.com/mnews/article/421/0009366003)
-  - 뉴스1 · 07:30 KST · 교차확인(네이버 금융+구글 뉴스 RSS)
-  - 요약: 삼성전자와 SK하이닉스의 4분기 합산 영업이익이 메모리 가격 상승과 AI 데이터센터 투자에 힘입어 231조 5000억 원에 이를 것으로 전망된다. 다만 환율 변동과 일부 출하량 조정 가능성도 제기됐다.
-  - 판단: 메모리 반도체 호황과 가격 강세가 지속되면서 삼성전자의 4분기 실적 개선에 긍정적인 영향을 미친다.
-  - 유의: 환율 변동 및 스마트폰·PC 수요 둔화 등 변수가 남아 있다.
+- **약한 호재** · ["삼성전자, 지금 안 살 이유 없다"…내년 1월 주주환원책 주목](https://n.news.naver.com/mnews/article/003/0014407702)
+  - 뉴시스 · 00:00 KST · 교차확인(네이버 금융+구글 뉴스 RSS)
+  - 요약: 경제평론가 박시동은 삼성전자가 내년 1월 발표할 주주환원책이 주가 상승을 이끌고 국내 증시 반등의 동력이 될 것으로 전망했다. 자사주 매입과 배당 확대로 인해 배당수익률이 최대 7%까지 상승할 가능성이 언급됐다.
+  - 판단: 적극적인 주주환원 정책에 대한 기대감이 매수세를 유입시켜 주가 하방을 지지하고 상승 모멘텀으로 작용할 수 있다.
+  - 유의: 전문가의 전망일 뿐 확정된 공식 발표가 아니며 향후 실제 주주환원 규모에 따라 영향이 달라질 수 있다.
 
 </details>
 
@@ -419,8 +419,8 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **호재** · [글로벌 잠수함 교체 바람에 K조선 30조 수주 기회 열린다](https://n.news.naver.com/mnews/article/008/0005460431)
   - 머니투데이 · 08:10 KST · 교차확인(네이버 금융+구글 뉴스 RSS)
-  - 요약: 내년 해외 잠수함 시장 발주 규모가 30조 원을 웃돌 것으로 예상되는 가운데, HD현대중공업은 페루와 2조 원 규모의 잠수함 공동 건조 협력 연장 합의서를 체결했다. 사우디아라비아 등에서도 조 단위 수주전이 예고되어 있다.
-  - 판단: 페루와의 본계약 체결 및 추가 해외 수주 기대감이 높아지면서 HD현대중공업의 방산 부문 매출 확대와 글로벌 진출에 호재로 작용한다.
+  - 요약: 글로벌 해군 전력 현대화 기조 속에서 내년 해외 잠수함 시장 발주 규모가 30조원을 넘어설 것으로 예상된다. HD현대중공업은 페루와의 2조원 규모 잠수함 공동 건조 사업 협력을 비롯해 중동과 동남아시아 등에서 추가 수주 기회를 맞이하고 있다.
+  - 판단: 해외 잠수함 시장 진출 본격화로 도크 가동 부담 없이 추가적인 대규모 수주와 매출 확대가 가능해질 전망이다.
 
 </details>
 
@@ -438,9 +438,9 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **중립** · [Better Dividend Stock for Retirees: PepsiCo vs. Constellation Brands](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmx3bERjSFZtQXdGMFFWbG9kNTdzakJwdTBhZTRaaDNvNnZNTC1uelZoeU5KWE5mTDlpRWdSYTFnRm56SXljcWs2Z1cxTFpxUW5HaDhCV3ZVUzd5RnNPTnNhMU9fQVVGNkVwdHNORDRSY0s4dFZOVlZJNUdwWGJrV25YSk0wRTNsOHdReG9RWk1DSzNMUWFJ?oc=5)
   - TIKR.com · 01:18 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 펩시코와 컨스텔레이션 브랜즈의 배당 수익률과 프리캐시플로우 대비 배당 성향을 비교한 기사다. 펩시코는 배당 수익률이 4.2%인 반면 컨스텔레이션 브랜즈는 3.1%를 기록했다.
-  - 판단: 보유 종목인 컨스텔레이션 브랜즈의 배당 성향이 39%로 안정적이나, 주가에 직접적인 모멘텀을 주는 중대 사건은 언급되지 않았다.
-  - 유의: 본문은 두 기업의 배당 비교에 초점을 맞추고 있다.
+  - 요약: 퇴직자들을 위한 배당주로 펩시코와 컨스텔레이션 브랜즈의 배당 수익률과 현금흐름을 비교하는 기사다. 컨스텔레이션 브랜즈는 3.1%의 배당 수익률과 39%의 자유현금흐름 대비 배당 성향을 기록하고 있다.
+  - 판단: 보유 종목인 컨스텔레이션 브랜즈의 기본적인 재무 및 배당 지표가 언급되었으나 기업의 핵심 사업 성장에 직접적인 영향을 주는 새로운 이벤트는 아니다.
+  - 유의: 단순 비교 분석 기사로 주가에 즉각적인 방향성을 부여하는 호재나 악재 요소는 부족하다.
 
 </details>
 
@@ -449,9 +449,9 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **중립** · [They spent 20 million dollars roofing 2 irrigation canals with solar panels. An Arizona tribal community had already built the country's first one, a year earlier](https://news.google.com/rss/articles/CBMic0FVX3lxTE5weVZ2R2M0YWpFM1B1RkloZWkxVU1RSnJVT1pyMWNScDhxNjcwak4yRWVvR0ZrV1RMQ2ZOc3JXaUFEdWZKcjVyWVprTGl6ZjBqQ3pxRUU0eEJfZ3NOZzh1V1FsNUk4a2x4TnFoQnlIemQzZVU?oc=5)
   - Energies Media · 03:50 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 캘리포니아와 애리조나 등에서 농업용 관개 수로 위에 2천만 달러를 들여 태양광 패널 지붕을 설치하는 파일럿 프로젝트가 진행됐다. 물의 증발을 막고 패널의 냉각 효과를 얻는 일거양득의 효과가 있다.
-  - 판단: 태양광 발전 효율과 수자원 보호의 이점이 언급되었으나, 특정 기업인 퍼스트솔라의 실적이나 직접적인 계약 소식은 본문에 명시되지 않았다.
-  - 유의: 보유 종목인 퍼스트솔라가 직접 언급되지 않은 일반 산업 동향 기사이다.
+  - 요약: 미국 애리조나 등에서 관개 수로 위에 태양광 패널을 설치하는 파일럿 프로젝트가 진행되어 물 증발을 막고 패널의 냉각 효율을 높이는 효과를 거두고 있다. 본문은 태양광 패널 설치의 이점을 설명하고 있다.
+  - 판단: 재생에너지 및 태양광 관련 인프라의 효용성을 다루고 있으나 퍼스트솔라의 직접적인 수주 계약이나 실적 변동 소식은 포함되지 않았다.
+  - 유의: 보유 종목인 퍼스트솔라가 본문에 직접 언급되지 않은 일반적인 산업 동향 기사다.
 
 </details>
 
@@ -469,17 +469,15 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **호재** · [Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers](https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUpQUktBcFR4UnVaV25iRnBVaTJnRHVaSm1UVEhVTzl6dDFSa2hiTDlvWE1vcnJWd3FNZGZlODZxMzhjd0JxT3Q3bXBYaXVLT2UxM3ZmYzZkeWQydmRiTlpHc2JiWTlpSFozUlJwa0tSR2Q1WWo2X0pCY1VvN3ByN0pBWkZnc2JjSldjamFuZXJjLTYtcktObEs2cmVUOW1sbVE?oc=5)
   - The Daily Caller · 05:00 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 미국 에너지정보청(EIA)에 따르면 AI 데이터센터의 전력 수요 증가로 기존 원전의 발전 용량을 늘리는 업그레이드가 추진된다. 비스트라 에너지가 소유한 4개 원전에서 433메가와트의 증대가 예정되어 있으며, 에너지부로부터 42억 달러 대출 제안도 받았다.
-  - 판단: AI 데이터센터 관련 전력 수요 급증에 맞춰 발전 용량을 확대하고 정부 지원을 받음으로써 비스트라 에너지의 수익성과 성장성이 강화된다.
+  - 요약: 미국 에너지정보청(EIA) 보고서에 따르면 AI 데이터 센터의 전력 수요 급증으로 기존 원자력 발전소의 발전 용량 확충이 추진되고 있다. 이 중 비스트라 에너지가 소유한 4개의 원자력 반응기가 전체 계획 증설 용량의 41%에 달하는 433메가와트를 차지하는 것으로 나타났다.
+  - 판단: 데이터 센터 전력 수요 증가에 발맞추어 원자력 발전 용량을 선제적으로 확대함으로써 장기적인 전력 판매 수익 증대와 실적 성장에 기여할 것이다.
 
 </details>
 
 <details>
-<summary><b>이오스 에너지</b> <code>EOSE</code> ▲ +17.01% $1.72 — 판단보류 1</summary>
+<summary><b>이오스 에너지</b> <code>EOSE</code> ▲ +17.01% $1.72</summary>
 
-- [Hull City vs Liverpool](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tVFBoeWJQdm03a1dFVzJCalp3ZWxDOURnWXMxcnNjSTZNSkF3MDRJdl9hc3YzVHhXcC1HNlRCSVQ4REpiak5GR2FVYXkzU1Zwem5mY3h5MlVhbjBSMWJDV2ZIeFRNVk91U25jNXFnYk00Yy1D?oc=5)
-  - Coinbase · 02:46 KST · 단일출처(구글 뉴스 RSS)
-  - 제목만 확보(본문 추출 실패 · 구글복원: HTTPError) · 요약·판단 보류
+- 오늘자 기사 없음 (후보 4건, 과거 기사로 대체하지 않음)
 
 </details>
 
@@ -502,19 +500,20 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **중립** · [Buffett's Berkshire Holds Both Apple and Alphabet. One Is 22 Times Earnings, the Other 36.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTUZzWXRTYUNhYXczNUN3S1RPdEFUR3MySlFKVkhHNXdCeUd4UEQtMngtWEhjT0FPb2wzQXA0QjVkQ3ZLWXNjczhFdFdNdW43NlFqMk9rOEg3a0NlbEQzZXBhajNWMUd6R2hkN1RmX3k4cTJJVFE?oc=5)
   - BigGo Finance · 02:35 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 버크셔 해서웨이가 2027년을 맞아 보유한 애플과 알파벳의 밸류에이션을 비교한 기사다. 알파벳은 선행 주가수익비율(PER)이 약 22배로, 36배인 애플보다 낮게 거래되고 있다.
-  - 판단: 알파벳의 합리적인 밸류에이션이 부각되었으나, 이는 투자 참고용 분석으로 회사의 단기 실적이나 주가에 즉각적인 변동을 주지는 않는다.
+  - 요약: 버크셔 해서웨이가 보유한 애플과 알파벳의 밸류에이션을 비교하며 알파벳이 선행 주가수익비율(P/E) 22배로 애플의 36배에 비해 가격 매력이 있다는 시장 평가를 전했다. 버크셔는 2025년 3분기에 알파벳 주식을 신규 편입한 바 있다.
+  - 판단: 알파벳의 밸류에이션 매력과 주요 투자자의 지분 보유 현황을 재확인해주지만 회사의 단기 실적이나 신규 사업 발표와는 거리가 있다.
+  - 유의: 타 종목과의 가격 비교 분석을 다룬 투자 관점의 기사로 직접적인 주가 변동 트리거는 제한적이다.
 
 </details>
 
 <details>
-<summary><b>시스코 시스템즈</b> <code>CSCO</code> ▲ +1.63% $133.23 — 중립 1</summary>
+<summary><b>시스코 시스템즈</b> <code>CSCO</code> ▲ +1.63% $133.23 — 약한 호재 1</summary>
 
-- **중립** · [Why Is Cisco Systems (CSCO) Being Flagged In The Cyber Weapons Market?](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTZTYjA1QXZibklsTVpHenhMV2x6YmY5TVoweU0wOGlrTFdhZFdrYnhpVFRpLVBZV0QtQS1HZERWY2NMU0RTcElmbjR2WndxMl9BaUpJWi03NXdBU0Y3d2E0Um53UEItMnJLWGNVQlY5NXM1SDduOFh5MTY3aWJxVHVKeTZiejRVa1AyMTl6Mjd3ZTRWRGltUl9qX1JvdGNNeTFDcVVLYl9iZUwwLWdRS3lmN0swSC0yUVU4X1NaeFh4UUtlUHRB0gHMAUFVX3lxTFAxY2twZWEwelNQcEZfTWEyNDYyNUpZU2FsLVJqQWpLbk02cW1rOUoyS2txN2lUbU8tSm1kc0t6cGZmNlBHV1E1ZEZHaXpIaUs2SzFlS3hHVVlFRWdjWkpVYXhQR01XZTJCVU9GaFRsc1B3TnhvWnNCREpJQzJJcEx0U1hDcHRkekdBYkh1RDFfSmU0dEpZNjVQcnFxYnJ5TXNkWllyRjlUODBTdm4zM19RVEozb1o0anNCaWt2OWV5ekRFN2VyVnFZeTI0ZA?oc=5)
+- **약한 호재** · [Why Is Cisco Systems (CSCO) Being Flagged In The Cyber Weapons Market?](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTZTYjA1QXZibklsTVpHenhMV2x6YmY5TVoweU0wOGlrTFdhZFdrYnhpVFRpLVBZV0QtQS1HZERWY2NMU0RTcElmbjR2WndxMl9BaUpJWi03NXdBU0Y3d2E0Um53UEItMnJLWGNVQlY5NXM1SDduOFh5MTY3aWJxVHVKeTZiejRVa1AyMTl6Mjd3ZTRWRGltUl9qX1JvdGNNeTFDcVVLYl9iZUwwLWdRS3lmN0swSC0yUVU4X1NaeFh4UUtlUHRB0gHMAUFVX3lxTFAxY2twZWEwelNQcEZfTWEyNDYyNUpZU2FsLVJqQWpLbk02cW1rOUoyS2txN2lUbU8tSm1kc0t6cGZmNlBHV1E1ZEZHaXpIaUs2SzFlS3hHVVlFRWdjWkpVYXhQR01XZTJCVU9GaFRsc1B3TnhvWnNCREpJQzJJcEx0U1hDcHRkekdBYkh1RDFfSmU0dEpZNjVQcnFxYnJ5TXNkWllyRjlUODBTdm4zM19RVEozb1o0anNCaWt2OWV5ekRFN2VyVnFZeTI0ZA?oc=5)
   - Simply Wall St · 04:09 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 시스코 시스템즈가 정부의 사이버 보안 지출과 지정학적 리스크 확대를 배경으로 글로벌 사이버 무기 시장의 주요 경쟁 업체로 연구 보고서에 언급되었다. 해당 시장은 2032년까지 성장이 예상된다.
-  - 판단: 사이버 보안 시장 성장에 따른 수혜 기회가 언급되었으나, 이것이 시스코의 단기 실적이나 구체적인 방산 계약으로 직결되는지는 추가 확인이 필요하다.
-  - 유의: 시장 조사 보고서 인용 수준의 언급이며 구체적인 수주 실적은 제시되지 않았다.
+  - 요약: 시스코 시스템즈가 글로벌 사이버 무기 시장 보고서에서 주요 경쟁 기업 중 하나로 언급되었다. 각국의 사이버 보안 지출 확대와 지정학적 리스크가 이 시장의 성장을 견인할 것으로 분석됐다.
+  - 판단: 국가 및 군사 분야의 사이버 보안 및 방어 툴 공급자로서 시스코의 기술력과 시장 내 입지가 부각되는 계기가 될 수 있다.
+  - 유의: 사이버 무기 시장이라는 특수 용어 사용과 지정학적 리스크 언급에 따라 일각에서 부정적인 시각이 존재할 수 있다.
 
 </details>
 
@@ -523,9 +522,9 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **약한 악재** · [Vertiv Holdings Co Is 16% of a $3.2 Billion Fund’s Stock Portfolio. It’s Fallen 23% Since Sept. 30](https://news.google.com/rss/articles/CBMiygFBVV95cUxONllobVpsOXZkQnZJbGNXMlNoR0ZDX1Bhakc4R2lKMkpiZE9CMTQydHU3ekNrUFNEbTVOcHpSbDliMUlNU2ZBRkNSa0IyOGs4SXpiTG1XM2N5WUljLUtqVUYxdzc0NURPQVo4UzBvazFfNnZiNDY5RnZod0t1cUo4Y3JQaFo5MUZ0bXlpR0pwNWhqbG5VZC1TQjY0YzVaUTQ1REJkWHVWYkkwNHV1Q18waXlsTWFqNm1MOWZ1elgwNEp1bm1ONVVzakxn?oc=5)
   - TIKR.com · 04:07 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 대형 펀드가 버티브 홀딩스 주식을 포트폴리오의 16%나 담고 있으나, 9월 30일 이후 주가는 23% 하락했다. 3분기 실적 호조에도 불구하고 엔비디아가 AI 데이터센터 건설업체들의 자금 조달과 일정 지연 문제를 경고하면서 파이낸싱에 대한 우려가 주가 하락의 원인으로 작용하고 있다.
-  - 판단: AI 데이터센터 인프라 수요와 실적은 강력하지만, 자금 조달 및 대출 관련 거시적 우려가 버티브 홀딩스의 주가 멀티플에 하방 압력으로 작용하고 있다.
-  - 유의: 선행 주가수익비율(PER)이 21배로 5년 평균치인 27배를 밑돌며 애널리스트 목표주가는 여전히 높아 밸류에이션 매력이 존재한다.
+  - 요약: 한 32억 달러 규모의 펀드가 전체 포트폴리오의 16%인 521만 달러를 버티브에 투자했으나, 주가는 9월 30일 이후 23% 하락했다. 3분기 매출이 61% 증가했음에도 불구하고, 엔비디아가 경고한 AI 데이터센터 건설업체들의 자금 조달 및 일정 지연 우려가 주가에 부담으로 작용하고 있다.
+  - 판단: AI 데이터센터 관련주인 버티브는 전방 고객사들의 자금 조달 우려와 AI 인프라 투자 속도 조절 이슈로 인해 투자 심리가 악화되며 주가 하락 압력을 받는다.
+  - 유의: 향후 펀더멘털이나 실적 성장세가 유지될 경우 저가 매수세가 유입될 여지가 있다.
 
 </details>
 
@@ -534,9 +533,9 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **중립** · [Lockheed Martin Australia marks Aegis support milestone](https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3ZrQkNlTW5PcXBWMmM0dlBPZktodVlFSG5LbnFDbXNjbHA1X1V4SU5JeS1CSGx3U1F3SGR2UU9BVnRUMzFtUzZQQ2tPTzJDR1dYdHZMSnpxR29mcnBIY3ppdmQ5OEVXNHEyODJtTlBtamVjdGw2NXpEUDRwX2hfdXhoMmx3aTItd1ROOTJvUjJsQVU3M3RSRUJsQUpxdGlSWHc?oc=5)
   - Asia Pacific Defence Reporter · 06:56 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 록히드마틴 오스트레일리아가 호주 해군의 호바트급 유도미사일 구축함을 지원하는 이지스 전투체계(Aegis Combat System)의 독자적 유지보수 10주년을 맞이했다. 지난 10년 동안 이지스 전담 인력을 2명에서 180명 이상으로 확대하며 호주 해와의 파트너십을 공고히 했다.
-  - 판단: 기존 방산 계약의 안정적인 이행과 장기 파트너십 유지 측면에서는 긍정적이나, 단기적인 대규모 신규 수주나 실적 서프라이즈를 견인할 만한 핵심 이슈는 아니다.
-  - 유의: 기업 전사의 대규모 실적 변화에 미치는 영향은 제한적인 유지보수 이력에 불과하다.
+  - 요약: 록히드마틴 호주 지사가 호주 해군 호바트급 구축함의 이지스 전투체계 유지보수 및 지원 사업을 시작한 지 10주년을 맞이했다. 지난 10년 동안 관련 인력이 2명에서 180명 이상으로 성장하며 안정적인 방산 지원 역량을 입증했다.
+  - 판단: 기존에 수행해 오던 호주 해군과의 장기 계약에 대한 성과 기념으로, 단기적인 실적 급증보다는 방산 사업의 안정성을 확인하는 수준의 뉴스이다.
+  - 유의: 새로운 대규모 수주나 실적 개선을 직접적으로 견인하는 내용은 아니다.
 
 </details>
 
@@ -545,9 +544,9 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **호재** · [Opinion: The Street Is “Massively Mispricing” Microsoft’s 2027 Growth, per Dan Niles. Time to Buy?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTVpdE82LVo1V2t1eEltdlNsVzNTODY4VlZ1OW5LRXJsM1dkVkdUTnp1YVVHRW45Zk9kM1hBc2NiNjlMM3Rrall3eXVVT0Z5T3RjcXN3dk11cGt1QV92bXQzNEJQZXZqazYxd3lPWnVOUU5qVnZvZUVPN3QwMFRtZGtnclZGZUt4NGp1Qy1lR3pnaGs4bi1kVDNwaXlacDJkM2lvWGtFaDRQV2ZZS2gyUFlPdDN6dXYz?oc=5)
   - TIKR.com · 03:10 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 댄 나일스는 월가가 마이크로소프트의 2027년 성장률을 크게 과소평가하고 있다고 진단하며 매수를 추천했다. 컨센서스는 회계연도 2027년 약 19%의 매출 성장을 예상하며, 애저(Azure)의 성장세가 가속화되고 있다.
-  - 판단: 클라우드 및 AI 부문의 강력한 성장 기대감이 마이크로소프트의 향후 펀더멘털과 주가 상승을 이끄는 주요 동력으로 작용한다.
-  - 유의: 데이터센터 투자 증가로 인해 자유현금흐름이 감소하고 있다는 점이 주요 리스크 요인이다.
+  - 요약: 다님 니스(Dan Niles)는 월가가 마이크로소프트의 2027년 성장을 크게 과소평가하고 있다고 언급하며 매수를 추천했다. 2027년 회계연도 컨센서스 매출 성장률은 19%로 예상되며, 애저(Azure)의 성장세가 가속화되고 있다.
+  - 판단: 월가의 주요 투자자와 애널리스트들의 긍정적인 전망이 마이크로소프트의 클라우드 및 AI 부문 투자 심리를 개선시키는 호재로 작용한다.
+  - 유의: 데이터센터 지출 증가로 인해 잉여현금흐름이 감소하고 있다는 위험 요인이 존재한다.
 
 </details>
 
@@ -556,9 +555,9 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 
 - **중립** · [Nike or Nexstar Media: The One Dividend Stock I’d Hold for the Next 20 Years](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeTlaQVFfQzN0S19JMVktbWQtWHBsREZiUmNOSFBLX285TEE1c0o1bDRtMUNWdGRqY1BETlRXNFNwUWMxQTJRSEpnTlpIYkxHZmJzLXFwcVhXS1hZTjloLTRieWt1M2ZMc1pOdFlvaF9FVlhWYmdpOEdkMDdGNWNhdExpdS12WGdxMWpXTlYtc3lmb3RHLXBBWS1SV1hSSkp3SHc?oc=5)
   - TIKR.com · 04:41 KST · 단일출처(구글 뉴스 RSS)
-  - 요약: 나이키는 주당 0.41달러의 분기 배당을 유지하며 기존의 연례 배당금 인상 기조를 멈추었다. 최근 12개월 동안 잉여현금흐름 대비 높은 배당성향을 보이고 있으며, 넥스스타 미디어 등 타사 대비 상대적으로 낮은 부채 비율을 기록하고 있다.
-  - 판단: 주주환원 정책이 인상에서 유지로 전환되면서 성장주로서의 모멘텀보다는 안정적인 배당주 성격이 강조되고 있다.
-  - 유의: 배당 성장세가 멈춘 것은 주가에 단기적으로 매력도를 낮추는 요인이 될 수 있다.
+  - 요약: 나이키는 11월 19일 주당 0.41달러의 분기 배당을 유지하며 기존의 연례 배당금 인상 기조를 멈추고 배당 유지 단계로 전환했다. 12개월간의 잉여현금흐름 대비 배당 성향은 115%를 기록했으며, 순부채 대비 EBITDA 비율은 0.5배로 비교적 건전한 재무 상태를 유지하고 있다.
+  - 판단: 배당 성장세가 멈추고 배당 유지에 머물렀다는 점은 소득 투자자 관점에서 매력도를 다소 낮추나, 탄탄한 재무 구조와 낮은 부채 비율 덕분에 하방 경직성을 제공한다.
+  - 유의: 성장 모멘텀보다는 안정성에 초점이 맞춰진 기업으로 단기 주가 상승 촉진제로는 작용하기 어렵다.
 
 </details>
 
@@ -577,7 +576,7 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 - NXT 종가는 넥스트레이드(ATS) 최종 체결가로, 등락률로 역산한 전일 종가가 KRX 전일 종가와 맞을 때만 표시합니다.
 - 해외 종가는 Yahoo 단일 출처이며 독립 검증한 값이 아닙니다.
 - 시장 현지 날짜 기준 당일 일봉은 제외합니다. 실시간·시간외 가격이 아닙니다.
-- 오늘 뉴스 17건 중 교차확인 3건, 본문 확보 13건. 본문을 못 읽은 기사는 요약·판단하지 않습니다.
+- 오늘 뉴스 16건 중 교차확인 3건, 본문 확보 13건. 본문을 못 읽은 기사는 요약·판단하지 않습니다.
 - RSI(14)는 와일더 방식, 볼린저밴드는 이동평균 20일·표준편차 2배(모집단 기준)이며 종가와 같은 데이터로 최근 약 100거래일을 써서 계산합니다. 국내는 KRX 종가 기준입니다.
 - 지표는 참고용이며 투자 자문이 아닙니다.
 
@@ -617,7 +616,7 @@ _기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자�
 - 뉴스 수집 오류: 이오스 에너지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
 - 뉴스 수집 오류: 알먼티/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
 - 뉴스 수집 오류: 크레도 테크놀로지/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
-- 뉴스 수집 오류: 알파벳 A/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+- 뉴스 수집 오류: 알파벳 A/주출처: IncompleteRead: Failed to perform, curl: (18) end of response with 665 bytes missing. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
 - 뉴스 수집 오류: 시스코 시스템즈/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
 - 뉴스 수집 오류: 버티브 홀딩스/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
 - 뉴스 수집 오류: 록히드마틴/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
