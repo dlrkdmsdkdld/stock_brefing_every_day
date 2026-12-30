@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T12:05:51+09:00",
-  "today_kst": "2026-12-29",
+  "fetched_at": "2026-12-30T10:25:39+09:00",
+  "today_kst": "2026-12-30",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
     "국내": [
@@ -13,11 +13,11 @@
     ]
   },
   "counts": {
-    "종목": 20,
-    "기사": 20,
-    "교차확인": 4,
-    "본문확보": 13,
-    "하단이탈": 2
+    "종목": 18,
+    "기사": 17,
+    "교차확인": 2,
+    "본문확보": 10,
+    "하단이탈": 0
   },
   "errors": [
     "델/주출처: YFDataException: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***",
@@ -41,29 +41,29 @@
       "ticker": "000660",
       "market": "국내",
       "candidates": 90,
-      "today_count": 86,
+      "today_count": 83,
       "stories": [
         {
-          "title": "‘최대주주’ SK하이닉스, 키옥시아 ‘15% 벽’ 넘는다",
-          "published_kst": "2026-12-29T11:00+09:00",
+          "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한",
+          "published_kst": "2026-12-30T08:05+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "서울경제",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NTExRYXJDUjVQbjc5TGx2SGVGbDlhZllnSXdQemtEcUg2aFQ4MTUwQTZETW5xaFhOTjViT04wNm1ZUTd4UzJZQThpZURXdzlubkHSAVNBVV95cUxNLW90U3lGelpOdVFDYjRQVFlROXF4SU9CVElCLVhtZ2VKYWRpYXJKNzFYbEttUENZNHRvbTF5c2J0RTZlNktkUmMyd3NMV1ppMThDbw?oc=5",
-              "published_kst": "2026-12-29T11:00+09:00"
+              "publisher": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdHMzTHhDSDJIb0VKdmdDUDZBOWlfcGtQTUlEN0E0cTdnVXZFNWtWcXg3Z1RxTWNGWHBLbTEyUjNDMGpfU05RSVdnMGlxS0tfZHF5TVdXVFJiQQ?oc=5",
+              "published_kst": "2026-12-30T08:05+09:00"
             },
             "네이버 금융": {
-              "publisher": "서울경제",
-              "url": "https://n.news.naver.com/mnews/article/011/0004697489",
-              "published_kst": "2026-12-29T11:01+09:00"
+              "publisher": "한국경제",
+              "url": "https://n.news.naver.com/mnews/article/015/0005371243",
+              "published_kst": "2026-12-30T08:06+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
-          "importance": 9.5,
-          "body": "SK하이닉스 SPC2 통해 8월 최대주주로\n도시바 매각 잇따르며 의결권 15% 코앞\n인수 당시 2028년까지 15% 의결권 제한\n키옥시아 18조원 자사주매입 추진하면서\nSPC2 의결권 상한 돌파 가능성 높아져\n여전히 “키옥시아 독립 경영 존중” 입장 \n\n 일본 도쿄 가나가와현 요코하마시 키옥시아 사업장. 연합뉴스/지지통신/AFP 일본 낸드플래시 기업 키옥시아의 최대주주인 SK하이닉스(000660) 가 8년 전 투자 당시 약정한 의결권 보유 상한인 15%를 넘어설 것으로 전망된다. 키옥시아가 대규모 자사주 매입을 예고하면서 SK하이닉스가 주식을 단 한 주도 추가로 사들이지 않고 의결권 비율을 상한 이상으로 높일 수 있게 됐다. SK하이닉스가 키옥시아의 독립 경영을 존중한다는 방침을 유지하고 있는 만큼 향후 양사의 자본 관계가 두터워지면서 한일 반도체 산업의 전략적 협력을 위한 연결고리로 활용될 수 있다는 분석도 나온다.\n\n29일 일본 금융청 전자공시시스템(EDINET)에 따르면 키옥시아는 전날 공시를 통해 2대 주주인 도시바의 의결권 비율이 이달 17일 10.15%에서 9.90%로 낮아졌다고 밝혔다. 도시바가 키옥시아 보통주 400만 주를 추가로 매각한 데 따른 결과다. 이에 따라 SK하이닉스의 특수목적법인(SPC)인 ‘BCPE 판게아 케이먼2(SPC2)’는 키옥시아의 의결권을 10% 이상 보유한 유일한 주주로 남게 됐다. 의결권은 주주총회에서 회사의 주요 경영 사안에 찬반 의사를 표시할 수 있는 권리로 키옥시아는 보통주 100주당 1개의 의결권을 부여한다.\n\nSK하이닉스와 키옥시아의 인연은 2018년으로 거슬러 올라간다. 당시 SK하이닉스는 미국 사모펀드 베인캐피털이 주도하는 도시바메모리(현 키옥시아) 인수 컨소시엄에 3950억 엔(약 3조 2400억 원)을 투자했다. 이 가운데 26",
+          "importance": 13.5,
+          "body": "사진=연합뉴스 \n신한투자증권은 30일 SK하이닉스에 대해 \"중국 클라우드 서비스업체(CSP)들의 데이터센터 증설 차질 영향이 불가피할 것\"이라고 판단했다. 이에 메모리 출하량 예상치를 낮추면서 목표주가를 기존 300만원에서 190만원으로 하향 조정했다. 투자의견은 매수를 유지했다.\n\n김형태 신한투자증권 연구원은 \"중국 CSP의 재고 조정과 소비자용(B2C) 제품 수요 둔화를 반영해 SK하이닉스의 메모리 출하량 전망치를 하향 조정한다\"고 말했다.\n\n신한투자증권은 SK하이닉스의 올해 4분기 매출액과 영업이익을 각각 전분기 대비 18%와 20% 증가한 123조9000억원, 100조원으로 추정했다. D램과 낸드의 비트그로스(비트 단위 출하량 증가율)는 각각 20%와 1%로 기존 예상치(24%·5%)를 밑돌 것으로 봤다.\n\n다만 올해 4분기 이후 북미 고객사들의 재고 확보 수요가 확대되면서 이연된 물량이 흡수될 것으로 김 연구원은 예상했다.\n\n메모리 가격 상승세도 유지될 것이란 전망이다. 가격 변동성이 높은 현물시장과 달리 대부분의 거래가 계약 기반으로 이뤄지는 만큼 북미 고객사와 협의한 가격 인상분에 미칠 영향은 제한적이란 분석이다.\n\n6세대 고대역폭메모리(HBM4)와 기업용 솔리드스테이트드라이브(eSSD) 출하 비중 확대를 고려해 D램과 낸드의 평균판매단가(ASP) 상승률 전망치는 각각 9%와 11%로 유지했다. \n\n내년 1분기부터는 HBM4 출하 비중이 본격적으로 확대되는 데다 가격 인상분까지 반영되면서 D램 ASP가 두 자릿수 상승률을 기록할 것으로 김 연구원은 내다봤다. 연간 영업이익률은 올해 78%에서 내년 80% 이상으로 높아질 것이란 예상이다.\n\n시장 일각에서 제기되는 낸드 가격 급락 우려도 과도하다고 김 연구원은 판단했다. 메모리 업체들이 공정 전환 투자에 집중하면서 출하량 증",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -72,29 +72,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 73,
+      "today_count": 77,
       "stories": [
         {
-          "title": "삼성전자, CES서 C랩 전시관 운영...\"글로벌 진출 지원\"",
-          "published_kst": "2026-12-29T09:38+09:00",
+          "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+          "published_kst": "2026-12-30T09:02+09:00",
           "relevance": "direct",
           "sources": {
-            "네이버 금융": {
-              "publisher": "지디넷코리아",
-              "url": "https://n.news.naver.com/mnews/article/092/0002451208",
-              "published_kst": "2026-12-29T09:38+09:00"
-            },
             "구글 뉴스 RSS": {
-              "publisher": "지디넷코리아",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90RnFqRnE3VGFnbkdVUFRJWGFSRDFIVDZWS1FTazBadmkyNEtHcDA1LTdicGo0ZEptSDBKRmZtcXd0eU9iMk9UbFFjN2FSVmx4RTQtRENB?oc=5",
-              "published_kst": "2026-12-29T09:38+09:00"
+              "publisher": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yZGFNZEF3VWNMdHExaEo0TWxfZTVUbDdFZFM0Z3RwOTVCd1R0WGNEOV9BeGd1M1FSQ003MWR5a2cyMVZDdnBQd0lDNnZyZV9nbkE?oc=5",
+              "published_kst": "2026-12-30T09:02+09:00"
+            },
+            "네이버 금융": {
+              "publisher": "매일경제",
+              "url": "https://n.news.naver.com/mnews/article/009/0005784524",
+              "published_kst": "2026-12-30T09:03+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
-          "importance": 9.5,
-          "body": "C랩 스타트업 15곳 참가 삼성전자가 새해 1월 미국에서 열리는 CES 2027에서 C랩 전시관을 열고 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다. 삼성전자 C랩은 임직원 아이디어를 사업화하는 'C랩 인사이드'와, 외부 스타트업을 발굴·육성하는 'C랩 아웃사이드'로 운영하는 프로그램이다.\n\nCES C랩 전시관에 참가하는 스타트업은 15곳이다. 삼성전자가 육성하는 'C랩 아웃사이드' 스타트업 10곳, 삼성전자와 대구창조경제 혁신센터가 함께 육성한 스타트업 1곳, 삼성금융네트웍스의 '삼성금융 C랩 아웃사이드' 스타트업 4곳 등이다. 이들 기업은 CES에서 인공지능(AI), 로봇, 디지털헬스 등 분야 기술과 서비스를 선보인다.\n\n삼성전자는 2016년부터 CES에서 C랩에서 육성한 스타트업을 중심으로 매년 전시관을 운영해왔다. 삼성전자는 C랩 스타트업이 기술을 산업 현장에 적용할 수 있도록 기술검증을 지원한다. 스타트업은 기술과 서비스 활용 가능성과 사업성을 검증할 수 있다.\n\n 삼성전자가 새해 1월 미국에서 열리는 CES 2027에서 C랩 전시관을 열고 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다. 위는 CES 2027 C랩 전시관 포스터다. (사진=삼성전자) \n나노포지에이아이(NanoForge AI)는 AI 예측 모델과 로봇을 활용한 실험 자동화 기술을 결합해 소재 설계부터 합성까지 연구개발 과정을 자동화하는 시스템을 개발하고 있다. 삼성전자와 신소재 개발 기술을 검증했다. 김동현 나노포지에이아이 대표는 \"C랩에서 삼성전자와 협력하며 기술을 실제 산업 현장 요구와 연결해봤다\"며 \"CES에서 AI와 자동화 기술을 활용한 소재 개발 방식을 소개하고, 글로벌 파트너를 만나 기술을 발전시키고 사업을 확장할 기회를 찾고 싶다\"고 말했다.\n\n랜식(Lansik)은 연속혈당측정기",
+          "importance": 11.5,
+          "body": "30일 신한투자증권 보고서 \n하이닉스 300만→190만원\n中클라우드 업체 재고 고정\n메모리 출하도 예상 밑돌 듯\n\n 서울 서초구 삼성전자 사옥에 삼성 깃발이 휘날리고 있다. [연합뉴스] 신한투자증권이 삼성전자와 SK하이닉스 목표주가를 나란히 낮췄다. 중국 클라우드 업체 재고 조정과 소비자용 제품 수요 둔화로 메모리 출하가 예상에 못 미칠 것으로 봤다.\n\n김형태 신한투자증권 수석연구원은 30일 보고서에서 삼성전자 목표주가를 45만원에서 32만원으로 29%, SK하이닉스는 300만원에서 190만원으로 37% 하향 조정했다.\n\n29일 종가는 삼성전자 18만1100원, SK하이닉스 115만7000원으로, 새 목표주가까지 상승 여력은 각각 76.7%, 64.2%다. 목표주가 하향은 이익 전망치와 업종 평가가치가 함께 떨어진 영향이다.\n\n신한투자증권은 2027년 영업이익 전망치를 삼성전자는 629조1000억원에서 590조4000억원으로 6.2%, SK하이닉스는 459조1000억원에서 445조9000억원으로 2.9% 내렸다.\n\n경쟁사 주가 하락을 반영해 목표 주가순자산비율(PBR)은 삼성전자 2.2배, SK하이닉스 2.1배를 적용했다.\n\n출하 전망도 후퇴했다. 삼성전자의 4분기 비트그로스(용량 기준 출하 증가율)은 D램 13.5%, 낸드 10%로 회사 가이던스를 밑돌 것으로 예상했다.\n\nSK하이닉스는 D램 전망치를 24%에서 20%로, 낸드는 5%에서 1%로 낮췄다. 중국 클라우드 업체 데이터센터 증설 차질이 영향을 미치리라는 분석이다.\n\n반면 4분기 평균판매가격(ASP) 상승률 전망은 그대로 뒀다. 전분기 대비 삼성전자는 D램 10%, 낸드 7%, SK하이닉스는 D램 9%, 낸드 11%다.\n\n최근 메모리 현물가격이 하락했지만 두 회사는 거래 대부분을 계약 기반으로 진행하거나 현물시장 노출도가 낮",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -103,29 +103,24 @@
       "ticker": "329180",
       "market": "국내",
       "candidates": 90,
-      "today_count": 21,
+      "today_count": 13,
       "stories": [
         {
-          "title": "K조선, 수주 늘어도 점유율 '뚝'…中 공세에 고부가 전략 시험대",
-          "published_kst": "2026-12-29T07:30+09:00",
-          "relevance": "tagged",
+          "title": "백지 도면에서 이지스함까지… HD현대중공업 50년 대항해",
+          "published_kst": "2026-12-30T05:50+09:00",
+          "relevance": "direct",
           "sources": {
             "네이버 금융": {
-              "publisher": "뉴스1",
-              "url": "https://n.news.naver.com/mnews/article/421/0009369199",
-              "published_kst": "2026-12-29T07:30+09:00"
-            },
-            "구글 뉴스 RSS": {
-              "publisher": "파이낸셜뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ESWItWnJXbDM1ak8zcjRodzZ4b3lydUlUbnF3OTJuSzdjTW9VeWhzTFpJYjVjVzNEY2RMbHhUR00zOFpsdDlMbWp5UzNEMUl6a2d5V2xXOUJCUQ?oc=5",
-              "published_kst": "2026-12-29T07:30+09:00"
+              "publisher": "시대신문",
+              "url": "https://n.news.naver.com/mnews/article/417/0001169616",
+              "published_kst": "2026-12-30T05:50+09:00"
             }
           },
-          "source_count": 2,
-          "verification": "cross_confirmed",
+          "source_count": 1,
+          "verification": "single_source",
           "explainable": true,
-          "importance": 9.5,
-          "body": "韓 수주 24% 늘때 中 76% 급증…韓 수주 점유율 16.7→13.9%로 하락\n고부가 LNG선 韓 독주 깨져…中 설비 확충에 고부가 경쟁 격화 \n\n HD현대중공업 울산조선소 전경. (자료사진. HD현대 제공) \n\n(서울=뉴스1) 김성식 기자 = 국내 조선업계가 올해 지난해보다 더 많은 일감을 확보하고도 전 세계 수주 점유율은 낮아진 것으로 나타났다. 중국 조선소들이 물량 공세로 더 빠르게 주문을 늘린 결과다. \n\n국내 업체들은 과거 높은 가격에 수주한 고부가 가치 선박을 건조하며 이익을 늘리고 있다. 그러나 중국 업체들이 K조선의 주력 상품인 액화천연가스(LNG) 운반선으로 영역을 확장하면서 고부가 선박 중심의 선별 수주 전략이 시험대에 올랐다는 분석이 나온다. 韓 점유율 내렸지만 이익 늘어…3년 전 고가 수주 실적에 반영된 결과\n28일 SK증권이 영국 조선·해운 시황 전문기관 클락슨리서치 통계를 분석한 보고서에 따르면 올해 한국 수주량은 1447만 CGT(표준선환산톤수)로 지난해 1166만 CGT보다 24.1% 증가했다. 다만 전 세계 발주량이 6965만 CGT에서 1억 417만 CGT로 49.6% 늘어나면서 한국 수주 점유율은 16.7%에서 13.9%로 2.8%포인트(p) 하락했다.\n\n전 세계 발주 증가분의 99.9%는 중국 조선소가 수주했다. 중국 수주량은 4532만 CGT에서 7983만 CGT로 76.1% 급증했다. 이에 따라 중국 수주 점유율도 지난해 65.1%에서 76.6%로 11.6%p 상승했다. 한국도 절대적인 수주량은 늘렸지만 중국의 수주 증가 속도를 따라가지 못한 셈이다. 일본은 297만 CGT를 수주해 점유율 2.9%로 3위를 기록했다.\n\n점유율 하락에도 국내 조선사의 올해 실적은 개선됐다. 올해 1~3분기 HD한국조선해양(009540)의 연결 영업이익은 4조 4",
+          "importance": 7.0,
+          "body": "정주영 회장 결단으로 방산 진출\n울산함, 계약 4년 만에 해군 인도\n정기선 회장, 페루서도 함정 건조\n미국 조선소 2029년 가동 목표 \n\n 오는 31일 첫 한국형 호위함 울산함의 기본설계 계약 50주년을 맞는 HD현대중공업은 이달 이지스구축함 다산정약용함을 해군에 인도한 데 이어 미국 군수지원함 시장 진출도 추진하고 있다./신재민 편집위원 전투함을 만들어 본 적 없던 울산의 한 조선소가 50년 만에 이지스구축함을 건조하고 함정 기술을 수출하는 기업으로 성장했다. HD현대중공업은 오는 31일 첫 한국형 호위함 울산함의 기본설계 계약을 맺은 지 50년을 맞는다. 백지 위에 그린 도면에서 출발한 도전은 이제 해외 조선소와 함정을 함께 짓는 사업으로 이어지고 있다.\n\n출발점은 고 정주영 현대그룹 명예회장의 결단이었다. 정 명예회장은 1975년 초 정부에 방위산업 참여 의사를 전달했다. 당시 현대중공업은 26만톤급 유조선을 건조한 경험은 있었지만 전투함은 처음이었다. 해외에서 구할 수 있는 설계도 역시 기밀이 풀린 구형 군함의 것뿐이었다. 해군과 회사 기술진은 고심 끝에 한국형 호위함의 도면을 직접 그리기로 했다.\n\nHD현대중공업은 해군과 설계를 협의하기 위해 1976년 말 서울에 해상기술부를 두고 울산조선소 각 설계부문에서 기술자 200여명을 모았다. 미국 설계회사 기술자 6명도 힘을 보탰다. 기술진은 계약 후 1년3개월 만인 1978년 3월31일 기본설계를 마치고 이듬달 울산으로 내려가 건조 준비에 들어갔다.\n\n그해 8월 울산조선소에 특수선 전용 제7도크와 알루미늄 공장이 들어서면서 건조가 본격화됐다. 울산함은 1980년 4월 진수와 시운전을 거쳐 계약 4년 만인 그해 12월31일 해군에 인도됐다. HD현대중공업은 1989년까지 해군과 해경의 초계함과 경비정 등 15척을 건조했다. 첫 호",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -133,97 +128,79 @@
     "델": {
       "ticker": "DELL",
       "market": "해외",
-      "candidates": 30,
-      "today_count": 15,
+      "candidates": 25,
+      "today_count": 10,
       "stories": [
         {
-          "title": "Dell Forms Death Cross as AI Server Revenue Surges",
-          "published_kst": "2026-12-29T00:36+09:00",
+          "title": "Dell Technologies (NYSE:DELL) AI Backlog Surges As Valuation Remains Low",
+          "published_kst": "2026-12-30T05:46+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Peradaban.id",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ER05rUUhCdmlXOWk1cFMtQ2lTbm42eERZVVEycVpVMmx6d05HM2xqdDZZVWJGaVg5UXBpenEySmR6X01VVVRKbUM5MENldUZUY2JEdGZjZmJsc2RMZWZ2Zw?oc=5",
-              "published_kst": "2026-12-29T00:36+09:00"
+              "publisher": "Kalkine Media",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWhoa0JPNlEzbl9pYjQtRzEwR19HOTZsc1JrMEwtMHZnelpzRkNxei1IMWNzbjRFYndQLUtna2MteGlNU0Z4NWpzNk9lLTdYdXZkNEdFY2h4X283b2w1clhxQU4zaVBfWXNPenVFVFVjajE3RzAzQXZwR1FTLXpEbWlEUjZPMXVjbm1TOVAwSHNTaGhKdmU2QkRfZWE5QXF6WDNXMmZpSkpEZFRvSlh6cmFBbl9JQQ?oc=5",
+              "published_kst": "2026-12-30T05:46+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body": "Dell Forms Death Cross as AI Server Revenue Surges \r\n\n Dedi Mujamil S.H. \n\n Published \r\n Dec 28, 2026 - 22:36 \r\n\n 4 \r\n Reads \n\n Last Update \r\n Dec 28, 2026 - 22:36 \r\n\n Share \r\n\n WhatsApp\r\n\n Smallest Font\n\n Largest Font\n\n Dell Technologies faces renewed investor scrutiny after its shares formed a death cross on December 24, 2026, even as artificial intelligence infrastructure demand drives substantial revenue growth. The technical development on the New York Stock Exchange comes amid competing signals from financial performance, analyst expectations, and semiconductor industry investment.\n According to Yahoo Finance, Dell shares closed at $369.71, gaining 2.48% on December 24. However, the 50-day moving average slipped to $369.39, below the 200-day average of $371.84, establishing the bearish technical pattern.\n\n The development follows a significant market correction. Dell shares have de",
-          "body_source": "원문 본문 · peradaban.id",
-          "article_url": "https://peradaban.id/en/dell-death-cross-ai-revenue"
+          "importance": 6.0,
+          "body": "Dell Technologies (NYSE:DELL) AI Backlog Surges As Valuation Remains Low \n\n S&P 500\n\n DELL\n\n ( \n\n USD \n 361.08 \n\n ) \n\n 12 min read | December 29, 2026 12:46 PM PST | By\n Anmol Khazanchi \n\n Google News: \n\n Recent News\n\n SBI Holdings USA Acquires 270,122 Shares of Evernorth Over Three Days \n\n December 30, 2026 12:08 PM AEDT | By Shwetambri Chauhan -->\n\n NextNav COO Susan Brasse Insley Sells 3,219 Shares Via 10b5-1 Trading... \n\n December 30, 2026 12:08 PM AEDT | By Vinay Lochav -->\n\n NextNav CFO Timothy Gray Executes Sale of 2,775 Shares on December 23,... \n\n December 30, 2026 12:08 PM AEDT | By Manish Choudhary -->\n\n Christopher Binyon Sarofim Purchases 12.86M Shares of Sable Offshore a... \n\n December 30, 2026 12:00 PM AEDT | By Aakashdeep -->\n\n Make Kalkine Media \n\n My Trusted Source\n\n Highlights \n\n Dell has a record AI backlog . \n It trades at a low earnings multiple. \n The stock is far ",
+          "body_source": "원문 본문 · kalkinemedia.com",
+          "article_url": "https://kalkinemedia.com/us/stocks/technology/dell-technologies-nysedell-ai-backlog-surges-as-valuation-remains-low"
         }
       ]
     },
     "컨스텔레이션 브랜즈": {
       "ticker": "STZ",
       "market": "해외",
-      "candidates": 8,
-      "today_count": 5,
+      "candidates": 7,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Constellation Brands Inc. Cl A stock underperforms Monday when compared to competitors",
-          "published_kst": "2026-12-29T07:05+09:00",
+          "title": "Constellation Brands, Inc. Class A (GEM) Balance Sheet – EURONEXT:1STZ",
+          "published_kst": "2026-12-30T01:12+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQVphNG5Jc29rN1NIQ2hWYk4zVG4wcjJfTi1kanBkVkd4MmRsNF85SkdZZjNIOHBpajZuTDdMZFFRT0lydmNtRWRRczk0eWFZSlhYTFB5ZGpsM1V4VnJEalhtaGNucWVGSlZEeVFCcmptRkNEX3lHYjVZbWh5ZXZpd1puZEM0X0xVUG9La0lya0NCOUJ5TzZUR0t3ZUVnZENTLW9WRlpIOU5kb1dFN01hTVdXT2VEM3lhWEowTmxXSkVOLVNzdzlleGIwbjNEUGFFMW1wS2F5dlJFYlppYkI4ZFBpNkNhM3A3MWpmNDdVUGNrNkthV1E?oc=5",
-              "published_kst": "2026-12-29T07:05+09:00"
+              "publisher": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajBWaTMxaHB6UjdSQVR2dFhQbE5KZ0FhQlR0Z3hKX1F6X1RKSHBqeHlEejA5TzVZdWcta0k4MzlWdThXNTMxbXMtSmxiYXFSa3dpNkFTZm5XbnVWWm5vbTdjV3NyWV9pbWlrYTJCR3E4UFpuVHcyQk0xRDZMclNIdQ?oc=5",
+              "published_kst": "2026-12-30T01:12+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "body": "Total assets for Q2 26 are ‪18.99 B‬ EUR, 0.13% more than in Q1 26. And total liabilities decreased by 2.43% in Q2 26 to ‪11.35 B‬ EUR.\nSelect market data provided by ICE Data Services . Select reference data provided by FactSet. Copyright © 2026 FactSet Research Systems Inc. Copyright © 2026, American Bankers Association. CUSIP Database provided by FactSet Research Systems Inc. All rights reserved. SEC filings and other documents provided by Quartr . © 2026 TradingView, Inc.",
+          "body_source": "원문 본문 · www.tradingview.com",
+          "article_url": "https://www.tradingview.com/symbols/EURONEXT-1STZ/financials-balance-sheet/"
         }
       ]
     },
     "퍼스트솔라": {
       "ticker": "FSLR",
       "market": "해외",
-      "candidates": 11,
-      "today_count": 6,
-      "stories": [
-        {
-          "title": "First Solar Earns a 58% Gross Margin and Trades Like a Dying Stock",
-          "published_kst": "2026-12-29T05:02+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnBjWldVRG5hc204bFlUVTc4OVJsMDFzZ05lOS0xUnJVRWE3anVoZnRVWlV4V0h2aUVseFFDSF80Z2ZOb05STTVWQmdEVlRtbGsyaEpvaTJqUEUzdjloWTlZSXRDbFE3ZTJaSlUxX3hDT1BLX0VOV2NId0gwWWl5aFdLZHFmUWJ6aC1FaXNacmpOaS1iejg0aUhIM2EzdFdIal91bDhVb1BPb0t0b2c?oc=5",
-              "published_kst": "2026-12-29T05:02+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 4.0,
-          "body": "Investing \n\n First Solar Earns a 58% Gross Margin and Trades Like a Dying Stock \n\n By Omor Ibne Ehsan \n\n Published December 28, 2026, 3:02pm ET · 3 min read \n\n 𝕏 \n f \n\n ⧉ \n\n Add to favorites \n\n On Saturday, Dec. 26, 2026, China’s Ministry of Industry and Information Technology closed a work conference. It pledged to tackle “disorderly and irrational competition” and to manage production capacity in solar, lithium batteries and other industries in 2027. It named no output target, quota, timetable or method.\n\n The oversupply behind that pledge is large. World module factories could make 1,531 gigawatts in 2025 but made only 722 gigawatts, and China made 575 gigawatts of that, or 79%. Thirty-one listed Chinese solar companies lost a combined 10.81 billion yuan in the third quarter of 2026.\n\n First Solar ( NASDAQ:FSLR | FSLR Price Prediction ) last closed at $149.78 on Dec. 24, down 0.62%. N",
-          "body_source": "원문 본문 · 247wallst.com",
-          "article_url": "https://247wallst.com/investing/2026/12/28/first-solar-earns-a-58-gross-margin-and-trades-like-a-dying-stock/"
-        }
-      ]
+      "candidates": 9,
+      "today_count": 0,
+      "stories": []
     },
     "컨스텔레이션 에너지": {
       "ticker": "CEG",
       "market": "해외",
-      "candidates": 8,
-      "today_count": 5,
+      "candidates": 7,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Constellation Energy Corp. stock falls Monday, underperforms market",
-          "published_kst": "2026-12-29T06:40+09:00",
+          "title": "Constellation Energy Corp. stock rises Tuesday, outperforms market",
+          "published_kst": "2026-12-30T06:41+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY19sMXRtNV91dkNzMGRrU0tmR3djUG42SlFXajM2WkR6MEZlWGY3aFRzWGpET2hxOEQzR3dBbVJlaGluN3N3engxZXFSZl9CSVNmLVBnWmduRFdqM21SS2NSbndoNXBoUkg0MkcwZU84WGU0ZGJPYlg3V0ZSMk1VbXRHWEZ1Q0pibXVmSDNhekh1UmJtZHZndnVRWDEyenJqQWJhMnBpYVZHRE5LclVKUWtxeC1Kb2lNSDBaellkX2lOMkRrVVA5SDd5N2hHTHFNZmFaUWlwc21VSnc?oc=5",
-              "published_kst": "2026-12-29T06:40+09:00"
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWU81VXpYSDNoQTJidnJLQkJkaU45YkxwWXVTVHZwZEVhREN4TmNRalNYU3VjX1NqWG8wS2R4eF9LX2RtYjhPTktFUmZGUUxQbVBxTlVOb3dKdWtzdk5yN3VObm90RUxqaE5sSnl5WjZMc1FpX0NsLThob0IzZmRaX3R4QVY1anlxVm1KeUhoaE82YjdtZmN0UmJuTkJwcDgtb1FXd1MyRW9vdkllSGwxekxNOU1TeFhIMTZWdHQ4MUUyeTRnVWtMZDlZQ2d2SExMYWpWa3dxSkVOZw?oc=5",
+              "published_kst": "2026-12-30T06:41+09:00"
             }
           },
           "source_count": 1,
@@ -237,108 +214,102 @@
     "비스트라 에너지": {
       "ticker": "VST",
       "market": "해외",
-      "candidates": 14,
-      "today_count": 3,
+      "candidates": 9,
+      "today_count": 6,
       "stories": [
         {
-          "title": "What Vistra (VST)'s Amazon Nuclear Power Deal Means For Shareholders",
-          "published_kst": "2026-12-29T08:12+09:00",
+          "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
+          "published_kst": "2026-12-30T09:12+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2NPU3hzcmp5NWIxRlB0NXZUMHdlaEh2Q25CaDNNVGVDZ3Nwa25Ic3ZBdEtkTmUzNWFoaFV3dnZKcjJYaEo5SVhuTTdFd21GTjB6MVVHMVBHU0tyVmkzaUtkQTAyR3Zid2UxMk02aV8xQkpDdGliRzRrcHI0STVqNHQ4ZmNkZFRJc01KeUZUWVlDOEx4NGMwNUp1Ri1COUNWdms0UzJjNVBxU3NNX0drM2gwcVdicnZFVlc1U0lBek_SAcYBQVVfeXFMUFpiRG0wZWl2eU5ocDltem5pYU43ekVlUVZlWDg0Q3JfXzdWOWZ4WDlrTDlKa21ONUNwRmRlUE9Cd3dHNE9oMUFpa1Vrbm8zR2EzbEIxYnBuM1RhZ3FVclZqSktpdFFsQkxfR2UwOFpCYmFSV2xHWWdnQzhHSkRzQTFVbHZmYnh6Qmd2M2FvQ2E5WUY0UmtVX3BBak9DUEF2Vzh6N2JLU0ZiZThGRHZlMWRfcElNOGF5TVB6UHZZMTUwUV94dzlR?oc=5",
-              "published_kst": "2026-12-29T08:12+09:00"
+              "publisher": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3RQQzczdWFmdjl1Qkg1akJTbWdxSFdkUkNjSzBDMXNvVXd5TXVFUXFPeVRTakpuQUczVmZERllWU0djb24yUFhaejRYckhQanl1dy1tdWtnaWpZS0tDV25MXzNWRi1TbjlWX3NUMTFyZU0ySDRZZG1vVHhhbTBxMHV6U3B5Q2Y3YlBvRUtFU3ZrMnI3akpxZVlaRklWajg?oc=5",
+              "published_kst": "2026-12-30T09:12+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "United States / Renewable Energy / NYSE:VST What Vistra (VST)'s Amazon Nuclear Power Deal Means For Shareholders \n SA\n\n Sasha Jovanovic \n December 28, 2026, 23:12 UTC \n\n Add to favorites Share \n\n Vistra entered a 20-year power purchase agreement with Amazon for capacity from its Beaver Valley nuclear reactors and potential small modular reactor expansion funding, after being added to the PHLX Utility Sector Index earlier in December 2026. The Amazon contract locks in a long-duration buyer for Vistra’s nuclear output, highlighting how large data center operators are seeking firm, carbon-free power at scale. We will now look at how Vistra’s investment narrative could shift with Amazon committing to long-term nuclear power purchases. Extend the Vistra thesis by scanning other nuclear and grid beneficiaries that could feed rising data center demand with the curated 41 power grid technology a",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/utilities/nyse-vst/vistra/news/what-vistra-vsts-amazon-nuclear-power-deal-means-for-shareho"
+          "body": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals \n\n Bailey Pemberton \n Tue, December 29, 2026 at 6:12 PM CST 4 min read \n\n VST -0.76% \n\n AMZN +0.04% \n\n Vistra has delivered a very large 5 year share price gain, yet the recent pullback and fresh nuclear partnerships leave a simple question hanging over the stock. Are investors now paying a price that its current and expected earnings can reasonably carry. \n Over the past 5 years the stock has risen about 7x, which puts a lot of weight on whether the underlying profit stream can support that kind of re rating. \n The new nuclear power agreements with Amazon, including the long term power purchase deal and the small modular reactor feasibility work, can reshape the mix and timing of Vistra's earnings by tying more of its generation to contracted cash flows. \n Your read on Vistra is one view; the desks covering it have anot",
+          "body_source": "원문 본문 · finance.yahoo.com",
+          "article_url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html"
         }
       ]
     },
     "이오스 에너지": {
       "ticker": "EOSE",
       "market": "해외",
-      "candidates": 7,
-      "today_count": 5,
+      "candidates": 9,
+      "today_count": 6,
       "stories": [
         {
-          "title": "Eos Energy Options Spot-On: On December 28th, 59,151 Contracts Were Traded, With 1.68 Million Open Interest",
-          "published_kst": "2026-12-29T07:03+09:00",
+          "title": "Why Has a Tax Credit Deal Not Cleared Out the Eos Energy (NASDAQ:EOSE) Short Sellers?",
+          "published_kst": "2026-12-30T02:41+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Moomoo",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXV3UTJIZmVDWnVmRlFYWWEwb3RvMDZkV0ZfaHc0V2NaTTNKWDIwdjdfMmtUbXhLRlEzZWxTenpJT1ZjQjUzUE45N2dQdWFVYkNQX1BGWDJQZGw5ZVZUMndwZFlrcVlueExLQTNEQzhINjZUSFZfU21LS1lhbkJQb18tZnl5MmxtNjZ5Tjc5d1ZxNUd4U0E1WXNnTGNEQ09ORlBXVHpn?oc=5",
-              "published_kst": "2026-12-29T07:03+09:00"
+              "publisher": "Kalkine",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclRmR2VWczdsWFdFYUNLNWN3Rm04UWlRdFJibFYwVTA0bFI1bU5Bc21PY3k3WjBsNnRQS29ROERfMWNNOWxwRWtSdkNCellTai1mZldwczRrRU9LUHV3bE95TW95RWxGMW41a1dJVVJwVzR0V245VEUta1dORjZwNDFTaFA4LThBZ2lpTmNQREU0QWt6YlJDMUxvTnRUWXE5WHgwUXp3aUkzNmpIc3pON2E5RW9Gclk?oc=5",
+              "published_kst": "2026-12-30T02:41+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "On December 28th ET, $Eos Energy (EOSE.US)$ had active options trading, with a total trading volume of 59,151 options for the day, of which put options accounted for 26.68% of the total transactions, and call options accounted for 73.32%.\nIt shows that as of the close of the day, the open interest of $Eos Energy (EOSE.US)$ , indicating options positions have not been closed, totaled about 1.68 million contracts, which was 102.88% of the average of the past 30 trading days.\nWhen $Eos Energy (EOSE.US)$ was trading at $1.83, the put option with $5.00 of strike price expiring on March 19th,2027 transacted 6,000 contracts. It ranked first among $Eos Energy (EOSE.US)$ unusual option trades of the day and reflected $1.97 million turnover.\nAdditionally, in terms of the total trading volume for the day, the most active option contract of $Eos Energy (EOSE.US)$ achieved 7,802 volume and closed at ",
-          "body_source": "원문 본문 · www.moomoo.com",
-          "article_url": "https://www.moomoo.com/news/post/1008681491/eos-energy-options-spot-on-on-december-28th-59151-contracts"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "알먼티": {
       "ticker": "ALM",
       "market": "해외",
-      "candidates": 6,
-      "today_count": 2,
+      "candidates": 15,
+      "today_count": 9,
       "stories": [
         {
-          "title": "Is Almonty Industries (ALM) A Bargain After The US China Trade Truce?",
-          "published_kst": "2026-12-29T09:11+09:00",
+          "title": "Could Almonty (NASDAQ:ALM) Keep Its Run Going Now That Sangdong Operates Non-Stop?",
+          "published_kst": "2026-12-30T02:43+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVZNd0xWaEltUktlUEhXUDdtM3FDZko0NEU2bFBIc1pIZHZabF9nLTZwQmlIUE5uN0txaUpSOGZsZjB1aDBDdTBhTUVnb3p0ZTVweklyS3R6RzRPdEJUaWJwT2sxWXAxZHEzRklIRk5zcmx3cmtON0VTcEZJTXgzN0lCeEJDYUdfS05rcUNrVDdFOUZsWjN2cnNwdk1xRlE?oc=5",
-              "published_kst": "2026-12-29T09:11+09:00"
+              "publisher": "kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSWZ0WE9Mc1QzTDl3VE5oWUJvTmp4ek83cEVCcmpZdDJBb0hmN2xVN0JRNklpSzlxLTh1MGM1LW0wMkRqYjd6dUdHME9XVkhZRFJNSXBKNWVQSE0tVjBudXhaa3M0S201clBkeFFyWkZvMnUwVHBQYVlNTFhLdWY4RkpWOUxZMkNPTVNySkFCbXN2X2RpQzhHNnFzSXZseWNpb0lpSE1Fbm1PZk0zbEE?oc=5",
+              "published_kst": "2026-12-30T02:43+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "Is Almonty Industries (ALM) A Bargain After The US China Trade Truce? \n\n Mitch Lawler \n Mon, December 28, 2026 at 7:11 PM EST 4 min read \n\n ALM +4.02% \n\n Almonty Industries (ALM) is back in focus after its share price cooled, following an earlier jump tied to reports of potential Chinese tungsten export limits and the later extension of the US China trade truce. \n That spike around the tungsten export headlines now sits against a choppy backdrop. Almonty Industries has a 30 day share price return of 27.52%, even after a 90 day share price decline of 29.04%, while the 3 year total shareholder return is very large at roughly 14x, hinting that recent swings reflect shifting views on both its growth potential and risk profile rather than a simple one way trend. \n\n Scan how traders are pricing geopolitical supply risk by comparing Almonty Industries with a curated list of 30 best rare earth m",
-          "body_source": "원문 본문 · finance.yahoo.com",
-          "article_url": "https://finance.yahoo.com/markets/stocks/articles/almonty-industries-alm-bargain-us-001153335.html"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "크레도 테크놀로지": {
       "ticker": "CRDO",
       "market": "해외",
-      "candidates": 6,
-      "today_count": 5,
+      "candidates": 8,
+      "today_count": 6,
       "stories": [
         {
-          "title": "What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders",
-          "published_kst": "2026-12-29T05:11+09:00",
+          "title": "Form 4 Credo Technology Group Holding Ltd: Chi Fung Cheng (Director, CTO) For: 29 December",
+          "published_kst": "2026-12-30T09:52+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3VkeWFvZklNaGY4QkgwQjlDcXhCS296NmlvUENDOTcxcWlsTGREYmtqRzRSY2NKaTJ0eDExZExrZHpIdllwTUpKMm43SnItZ2VrYlFGZk1GRHROdDItRmVMT3hYUXVRS01ESGRIWG1OWDdrQ0JfNFZfLUhpQ0dYRG5GdnJQSmNUazBDeW9OWURnSmt1MG51RHhlUnlncHBZSnVjWjZULVRxQk02OEIyTXhWbWVBanVEQnRLUmtwcnVpa2poWG43Zk1kQTllQ1dQUHA5d3QyRG9CNTdQVzBnYkQtNVhOSlhaeHRj0gHwAUFVX3lxTE93QXctSi1KbjlYZXRHNmlIeUtRbkctd1E1TWVCNG9tV0xFTkRFODhLdGpNYmljS2VCXzlicXlwa05NdWZXYlpuSFAzc0FWZ3I0QkdJVFRjSW8wT3JzMkVVN3VoZHA4TWxJc2NBaFJaX3FjSzVVZ0d5TjdIQkRxdkJmQ2x4QVRHbkdvMXZqMXhXM3lHaVI5RnZ0Wjc1amdKNkFMajhQbXJLdkN2ZkdPWExpdDgxVXFZTTdsOWF6Nk1yZ0stamdIanlnaUY0UjBueXZmaE1jamdubGJ0VHBSRHlrdmQydjhibUtYNDVEZXE4WQ?oc=5",
-              "published_kst": "2026-12-29T05:11+09:00"
+              "publisher": "Investing.com Australia",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaFUyTE92OFJsVDZEQ0V5cHpYV1ppdnNEcFZRQjBuY0otQ2hZT0JZVzBuUUlqckgxczVZRVZkRWhNM0JtTkNYNVJ1aXctRkE5Q2VjakRzR0taYS1SWkFTYVRCS2VpZjZkWVVGalNDdWtqMDVzZ3VUR2FWM1IxWWZkRFpSRnUtOE4zUk1OcEFYeVIzMjN5NUd0bHVfZEVUSkRUQV9adHY0ekRRbVFDWDZuSXNQbmVNQ2wxUk5INlE2SHpITkU5YXo0VUFvS3RNMElMOURFNTQ3U19ZNmdVay1Z?oc=5",
+              "published_kst": "2026-12-30T09:52+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "United States / Semiconductors / NasdaqGS:CRDO What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders \n BA\n\n Bailey Pemberton \n December 28, 2026, 20:11 UTC \n\n Add to favorites Share \n\n Credo Technology Group Holding appointed veteran semiconductor executive Jeff Richardson as an independent director in December 2026 and shifted co-founder Job Lam from chief operating officer to general manager for Asia Pacific and China as part of a broader move toward greater board independence. Credo Technology Group’s reliance on SpaceX’s xAI division for roughly half of its revenue puts Musk’s public focus on network bottlenecks and any resulting infrastructure upgrades at the center of the company’s near-term demand story. We will look at how Credo Technology Group’s high-growth investment narrative interacts with Musk’s network bottleneck comments and xAI exposure",
-          "body_source": "원문 본문 · simplywall.st",
-          "article_url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-crdo/credo-technology-group-holding/news/what-credo-technology-group-holding-crdos-xai-network-upgrad"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -346,42 +317,42 @@
       "ticker": "GOOGL",
       "market": "해외",
       "candidates": 30,
-      "today_count": 18,
+      "today_count": 21,
       "stories": [
         {
-          "title": "Alphabet Stock Could Surge 38% by 2027. Dan Ives Sees 2 Powerful AI Growth Engines.",
-          "published_kst": "2026-12-29T03:41+09:00",
+          "title": "Why did Alphabet stock fall after the Gemini hack? Shares slid 1.6% as cybersecurity stocks rose",
+          "published_kst": "2026-12-30T10:02+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Barchart.com",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGNPWjdfWVRkSXNHb2ZGVENHbE1pS1dOOVdPd3JKcWlOcHFVdjdlUmNPaGs2TURhN256dlRfcUEybU5Ic2ZwNjAyMGdwSDcwdUJKa21iNFVMcnVZMGJKcDItUWR5aEctbHZXYm5uSk85MlZLem5HZ1JXUG9OUllaMFI5QWFpV09kUnB3ZURCenBjUEMzOUpmdGVCM0RjUS1Fc1dWN1ZnYkU5MkVBbFdXWlBpQkppbTNFTTNsVk9QVlY3QQ?oc=5",
-              "published_kst": "2026-12-29T03:41+09:00"
+              "publisher": "Nacionale",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFV6blJHZG45N1FfN1lxbzViX3hWOGRrc2VKbE43UFhsV1h2YWVWUnZ1UklwYlpWbGF4bDVFUWdlTUVzcDF5aF9SSlZqcjViTmZuSnRMdEljZU5CRFA3MkdMUzE2cFVPbi03TGJGVGJjZ2cxYVU5VVlnaXR5eVpMZTJCMThQRkVGekRTLTdWY2Nld1hXWVVVVi1BV3kwaGFQLXhBTi1QOW44QzIyVzNtM3NuVnE5MGNKaHpaNGR1Q0VaUQ?oc=5",
+              "published_kst": "2026-12-30T10:02+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body_error": "본문 추출 실패 · 구글복원: ValueError"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "시스코 시스템즈": {
       "ticker": "CSCO",
       "market": "해외",
-      "candidates": 28,
-      "today_count": 14,
+      "candidates": 30,
+      "today_count": 18,
       "stories": [
         {
-          "title": "New Cisco Price Target as Bull Case Comes Into View",
-          "published_kst": "2026-12-29T01:30+09:00",
+          "title": "What's behind Cisco's latest 2.2% stock surge?",
+          "published_kst": "2026-12-30T01:23+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TipRanks",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbnFuLXNxQVJiaW5oUjBhWUxHQ05FU0UzLWxaU0Z3M1F6b1ljNGtvN0NVZG8ydUZrZzNkMGt4eFZCb3RpaEhpaWtWeVRmdnJKd094YUFuSkFlbWxRV0oxLWdJS25QNlpfZDhsVGNaVHBsOXZGYzRTRjdGZFgxdWhOcGNyUFA4dGR5RUc5NlRyZ0p5R1U?oc=5",
-              "published_kst": "2026-12-29T01:30+09:00"
+              "publisher": "Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWRWMGhHcDBJbjdFZVpnTGdxcXE1b1pSM3BkNnZwcHFJQVpzRWdxazRCQUxFRUVVMndINjJuVV9LZDhuS3k1Ul8zTVkycWQwSDN6aDloNHJmQ0VCM1YyN1pOTWpvRGxsYzZjWGNMUW54ZFlOR2hvUk1MZUtSREZRNTVwbndVOEhteWdxUWFqdnk?oc=5",
+              "published_kst": "2026-12-30T01:23+09:00"
             }
           },
           "source_count": 1,
@@ -395,195 +366,136 @@
     "버티브 홀딩스": {
       "ticker": "VRT",
       "market": "해외",
-      "candidates": 15,
-      "today_count": 8,
+      "candidates": 11,
+      "today_count": 5,
       "stories": [
         {
-          "title": "Vertiv (VRT) Paid $1.45B for UIG and May Owe $1.15B More",
-          "published_kst": "2026-12-29T11:01+09:00",
+          "title": "Vertiv’s Best Bounce Argument Is Its Speeding Sales",
+          "published_kst": "2026-12-30T07:44+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "FourWeekMBA",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJwZWpXLWlINEtrcHNxc3pyQnhMb3BBSTJtX01aR1NnZERJcUNEUXMxWjZHa1hZM1Fqa0h5eUNMU2V5QU5lbXlheWZCMVVXUkNwMEJMZjBVWHl4dXdXdnZZVnBSZXlMN2FmakRhTUxJbGR5Nk1FUjZpSUFXYkNGQk1CZE1oYW5iWUZ4ZA?oc=5",
-              "published_kst": "2026-12-29T11:01+09:00"
+              "publisher": "Trefis",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN25faWNmYmVQRDJOb0N5VTlEei00WThEdDBLNjFhSERyNTV1Vk5nbUUwX3JneUhhM1o5UHd2d0xocTNETmF3cXRuLWxCRm9JUnp0TUtuUDJlRVFfam9xUmFvVU1ZRmVQSFVOeHNTczVpMlozYUhhc1M4UUgxazdMVi1WUWNOdlBCbk5qWVVBUG9IR0dPX2V3OG1lcmdPY0RLMmhTOWIwT3Z3REN3N2s4bw?oc=5",
+              "published_kst": "2026-12-30T07:44+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "body": "Vertiv’s Best Bounce Argument Is Its Speeding Sales December 29th, 2026 · by Trefis Team VRT YTD +15.9% SPY YTD +9.5% XLI YTD +10.6% \n Analyze VRT → \n Vertiv ‘s chart makes a bounce easy to argue for. The stock closed at about $188 on Monday, roughly half its May high. That is close to where it started two strong rallies earlier in the year. But it has also kept falling from this price lately, and we think the better case for a bounce is the business, whose sales growth sped up sharply in the September quarter.\n\n Vertiv Has Rallied From This Price And Also Fallen Through It \n From a close of about $181 in late January, Vertiv more than doubled by mid-May. In late October it rose about 27% in six days.\n\n Those are the rallies that worked, though. Since late December 2024, only one of Vertiv’s drops into this price range, October’s, was followed by a 20% rise before a 5% fall; January’s ra",
+          "body_source": "원문 본문 · www.trefis.com",
+          "article_url": "https://www.trefis.com/stock/vrt/articles/639715/vertiv-s-best-bounce-argument-is-its-speeding-sales/2026-12-29"
         }
       ]
     },
     "록히드마틴": {
       "ticker": "LMT",
       "market": "해외",
-      "candidates": 24,
-      "today_count": 8,
+      "candidates": 30,
+      "today_count": 9,
       "stories": [
         {
-          "title": "Lockheed Martin Wins $100 Million US Navy Contract for F-35 Software Upgrades",
-          "published_kst": "2026-12-29T07:57+09:00",
+          "title": "Lockheed Martin Shares Gain as Company Secures F-35 Software Contract",
+          "published_kst": "2026-12-30T01:27+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "marketscreener.com",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlNDNGRKRHlNU25ad0NTRG15VjFXOTU0alMzWUxvVGxJRFY1SmsyRkRTSHcwY0g0bnkxNjc1U05xX3dHeXdoWmtrNUZuNFZUbFlsM25DaWxELWJ0S0hzbE9rc1VzRUJvVGE3bE9qLVJPMHNteFB5TTFOY2l0Q0puWkhCd0N4MU1DaUV1S1lvenJUYXhHOXY0NGV3NXBueVRieHdZWS00MHlKOVB5eGExNXpBbW01bExhUV81MXU3NzFyQlJTY1R0aw?oc=5",
-              "published_kst": "2026-12-29T07:57+09:00"
+              "publisher": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OUHhpUE1uSzdwZ05WTWJSQVBPMlFxeVBYU2hJcFpsLUxscEdYQmIwUlVteTBPTkVIYVlBN1M2cHFSclJXbWZsOGFpcEtTOUxlWEROTWozV0tYYnNUN0dvMEln?oc=5",
+              "published_kst": "2026-12-30T01:27+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "importance": 6.0,
+          "body": "Lockheed Martin Shares Gain as Company Secures F-35 Software Contract\n\n Lockheed Martin Corporation shares closed at $629.77 on December 29, 2026, recording a gain of $6.16 or 0.99% as the firm announced a new $100 million defense contract.\n\n Lockheed Martin Corporation (LMT) saw its share price increase by 0.99% to reach $629.77 during the trading session on December 29, 2026. The upward movement follows the announcement that the defense contractor has secured a $100 million contract focused on software development for the F-35 aircraft program.\n This development arrives amidst ongoing reports regarding heightened geopolitical tensions involving the United States and Cuba, which have drawn increased attention to domestic defense expenditure and equipment readiness.\n The contract win serves as a primary catalyst for the stock's performance today, providing investors with a tangible signa",
+          "body_source": "원문 본문 · news.jkn.co.kr",
+          "article_url": "https://news.jkn.co.kr/editions/english/post/1209411"
         }
       ]
     },
     "마이크로소프트": {
       "ticker": "MSFT",
       "market": "해외",
-      "candidates": 26,
-      "today_count": 11,
+      "candidates": 30,
+      "today_count": 16,
       "stories": [
         {
-          "title": "Citi Cuts Microsoft Price Target to $650, Keeps Buy Rating, Bullish on FY2027 AI Tailwinds",
-          "published_kst": "2026-12-29T03:15+09:00",
+          "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+          "published_kst": "2026-12-30T03:47+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0RUctUEhhVE5CS3d1YlNOSktHUjl2VmoyT3hrX1FkaV9xdlVPM1g4c21YY3d0c1NIYVR4U1dNRGxwZ3dLc3JmZDk2RUJCNGt3dlBrQ2drcktKU3JyVm5adldJbVY0cUtWNHNzYUFUOXFRbjVaV3c?oc=5",
-              "published_kst": "2026-12-29T03:15+09:00"
+              "publisher": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUVSZzhZSTZKUGtSRHZLb2cwSkJ2SUdKWkhRRTdzd0lQNGRuRnhacGlDMHhDZS1EZmQ2VDliYkJpWlJKQU5EUnk2R3FGYVpMN0N5bG1tUV9FYmt0SHlJd0pfRkR5RG85d28yc3doQkhCR1pMRC1kNXVtWkR3cjBIUXJoVnlkQmh2emtxWElMcXd0ME9Ybl93?oc=5",
+              "published_kst": "2026-12-30T03:47+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 8.0,
-          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
+          "importance": 6.0,
+          "body": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends \n\n Chris Lange \n Tue, December 29, 2026 at 12:47 PM CST 3 min read \n\n MSFT -0.42% \n\n ^GSPC -0.34% \n\n SPY -0.31% \n\n Quick Read Microsoft (MSFT) turned $1,000 into about $8,354 over 10 years, compounding 24% annually, but the past year produced a 4% loss. \n The S&P 500 (SPY) grew $1,000 to about $3,304 over the decade, and it also beat Microsoft over five years. \n Capex hit $116 billion in fiscal 2026, and a $677 billion commercial backlog supports the spending, yet free cash flow fell 6%. \n Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and Microsoft didn't make the cut. See the names that beat MSFT. The report is free. See if any of your stocks made the cut. \n\n From Windows Licenses to a $100 Billion Azure Business A decade back, Microsoft ( NASD",
+          "body_source": "원문 본문 · finance.yahoo.com",
+          "article_url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-turned-1-000-more-184702793.html"
         }
       ]
     },
     "나이키 B": {
       "ticker": "NKE",
       "market": "해외",
-      "candidates": 27,
+      "candidates": 30,
       "today_count": 16,
       "stories": [
         {
-          "title": "Better Dividend Stock for Retirees: Nike vs. Procter & Gamble",
-          "published_kst": "2026-12-29T07:30+09:00",
+          "title": "“Belts May Be Tightening at Nike,” Warns Super-Agent Drew Rosenhaus. More Endorsement Deals Could Get Cut Short",
+          "published_kst": "2026-12-30T00:22+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQy1UQVl2MEc2OWV4OVI2alVVZjBNb2VUUm9vaS13Ul8xTVUxZjdpWXdzTmdncnNfeXhmeUF2Z2dOTnVEekZDQ29nVTZyelp3eVJHbzNma2tmVEdPSFhLWmJQUnUxZ0VGcFRZWnJqQ0JzV3dlQV9KVkdaN3g4TVoxYWtTZ0ZKZWVVOVUw?oc=5",
-              "published_kst": "2026-12-29T07:30+09:00"
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3LTAzbWdHQXVNUGhkNlg5a0FhQ1pGT1dUaVhnTnhGWjQ5MlZpV1hyOFFoWVJGMFl2SWFoTEFCQWxEQnE1UWMxd2ZhN2hMc0pTOVRZNlRJTXYycEVvTHJsTkRMLUcwcnE0OVh5UU5CZHRTS0hOSWxsSA?oc=5",
+              "published_kst": "2026-12-30T00:22+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "Key Takeaways \n\n Nike fell 7% on Dec. 18 after its second-quarter results, to its lowest close since 2013, and now yields 5%, twice Procter & Gamble’s 2.5%. \n\n Nike held its quarterly dividend flat in November, and its dividend took 115% of free cash flow over the 12 months to Aug. 31. \n\n Procter & Gamble’s dividend took 67% of free cash flow over the 12 months to Sept. 30, and the company has raised its dividend 70 years in a row. \n\n Analysts expect Nike’s ratio to fall to 87% in fiscal 2027, against 67% for P&G. \n\n Nike ( NKE ) fell 7% on Dec. 18 after its second-quarter results, to its lowest close since 2013. At today’s prices, its $1.64 annual dividend yields 4.9%.\n\n That’s twice the 2.5% yield on Procter & Gamble ( PG ) . But retirees seeking income want a check they can count on.\n\n So which is the better dividend stock for retirees?\n\n Metric Nike (NKE) Procter & Gamble (PG) Divide",
+          "importance": 8.0,
+          "body": "Key Takeaways \n\n Nike ( NKE ) ended Kevin Durant’s lifetime endorsement deal on Dec. 21, and NFL agent Drew Rosenhaus expects more athlete deals to end early as Nike cuts costs. \n\n Cutting the marketing that built its brand is a risky place for Nike to save money while it loses ground to rivals. \n\n On Holding ( ONON ) and Deckers Brands ( DECK ) ‘ Hoka are still growing while Nike’s quarterly revenue fell 11%, and analysts expect Nike’s sales to keep shrinking through fiscal 2028. \n\n Nike’s next report, expected around March, will show whether its marketing spending keeps falling. \n\n Nike is cutting costs almost everywhere, while its rivals On Holding and Hoka’s owner, Deckers Brands, keep growing. Now one of the best-known agents in sports thinks the cuts have reached the athlete deals that built Nike’s brand.\n\n On Dec. 21, Nike ended its lifetime endorsement deal with Kevin Durant.\n\n “",
           "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-nike-vs-procter-gamble"
+          "article_url": "https://www.tikr.com/blog/nike-kevin-durant-deal-cost-cuts-nike-stock"
         }
       ]
     },
     "노보노디스크 ADR": {
       "ticker": "NVO",
       "market": "해외",
-      "candidates": 30,
-      "today_count": 13,
-      "stories": [
-        {
-          "title": "The Novo Nordisk investor lawsuit was dismissed—but the ruling says nothing about whether compounded Wegovy or Ozempic alternatives are safe",
-          "published_kst": "2026-12-29T00:16+09:00",
-          "relevance": "direct",
-          "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "Medical Daily",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLURoNDFYbzdQSGRmNFQtVHE4dHdJNnk0S2JOV0hHbmtXVzZMWG53Vnd6Ql9ZTmY4OHpVZS1TOXcyVHFGVnE5aTl4cVA3YWdNRGtXZ2VQbWxObFFnSkozaGwyU0x2VGFVeThuSXVFZV9CMzFlZDE4MzRSZEdqLTJXTTZQUllMTlV1eDRMd3dQdklydHoydk5VMmduTDMwS0k?oc=5",
-              "published_kst": "2026-12-29T00:16+09:00"
-            }
-          },
-          "source_count": 1,
-          "verification": "single_source",
-          "explainable": false,
-          "importance": 6.0,
-          "body": "A federal judge in New Jersey on Dec. 23 threw out a lawsuit accusing Novo Nordisk of downplaying the threat that compounding pharmacies posed to sales of Wegovy and Ozempic. The judge found that nothing the company told investors about that competition was materially false or misleading, Law360 reported .\n The decision is about what a company said to shareholders. It does not say that compounded versions are safe, unsafe, legal, or illegal. It also does not change what any patient can buy or what a prescription costs.\n Anyone using a compounded version of semaglutide, the active ingredient in Wegovy and Ozempic, should not read the ruling as an endorsement or a warning about the product in their refrigerator.\n A Case About Disclosures, Not Side Effects Investor suits of this kind turn on a narrow question: Did a company mislead the people who bought its stock about something important? ",
-          "body_source": "원문 본문 · www.medicaldaily.com",
-          "article_url": "https://www.medicaldaily.com/novo-nordisk-investor-lawsuit-compounded-semaglutide-dismissed-482866"
-        }
-      ]
-    }
-  },
-  "alerts": {
-    "에코프로": {
-      "ticker": "086520",
-      "market": "국내",
-      "candidates": 90,
-      "today_count": 30,
-      "stories": [
-        {
-          "title": "쿠바 공습에 2차전지 급등…유가 하락에 항공株↑·정유주株 혼조",
-          "published_kst": "2026-12-29T09:49+09:00",
-          "relevance": "tagged",
-          "sources": {
-            "네이버 금융": {
-              "publisher": "뉴시스",
-              "url": "https://n.news.naver.com/mnews/article/003/0014411476",
-              "published_kst": "2026-12-29T09:49+09:00"
-            },
-            "구글 뉴스 RSS": {
-              "publisher": "뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XZWNlRl9ZVFFwV242cEtfaGJudXlEaEQ1dWJ5TTlPY2d6NXNxQTZIbS1RN19DQ21fcEdabHpCcF80Nk1RSXlzQ3dqZThwY3ltWVppMTl5bTljb0dBUk8ycg?oc=5",
-              "published_kst": "2026-12-29T09:49+09:00"
-            }
-          },
-          "source_count": 2,
-          "verification": "cross_confirmed",
-          "explainable": true,
-          "importance": 7.5,
-          "body": "니켈 공급 차질 우려에 삼성SDI·엘앤에프 강세 \n\n [마이애미=AP/뉴시스] 28일(현지 시간) 미 플로리다주 마이애미의 리틀 하바나에서 쿠바에 대한 미군의 공습을 지지하는 집회 참가자들이 도널드 트럼프 대통령을 슈퍼맨으로 묘사한 깃발을 흔들고 있다. 2026.12.28. [서울=뉴시스] 강수윤 기자 = 미국의 쿠바 군사시설 정밀 공습 이후 열린 29일 국내 증시에서 국제유가 하락과 맞물려 업종별 희비가 뚜렷하게 엇갈리고 있다. 2차전지주가 급등하며 장 초반을 주도하는 가운데 방산·항공주는 강세를 보이고 있다. 반면 여행주는 약세고 에너지·정유주는 혼조세다.\n\n29일 한국거래소에 따르면 이날 오전 9시10분 현재 삼성SDI는 전 거래일보다 6.60% 급등하고 있다. 엘앤에프(5.38%), 에코프로비엠(3.10%), 에코프로(3.07%), 포스코퓨처엠(2.13%), LG에너지솔루션(1.20%) 등 니켈·2차전지 관련주가 줄줄이 강세다.\n\n이는 쿠바가 글로벌 주요 니켈·코발트 생산국인 만큼 군사적 긴장 고조로 공급 차질이 빚어질 수 있다는 우려가 원자재 가격 반등 기대감을 자극한 데다, 최근 낙폭 과대에 따른 저가 매수세가 유입된 영향으로 풀이된다.\n\n지정학적 긴장 고조에 방산주도 동반 상승세다. 한화에어로스페이스는 전 거래일보다 1000원(0.14%) 오른 73만6000원에 거래되고 있으며, 현대로템(1.69%)과 한국항공우주(1.03%)도 오르고 있다.\n\n다만 미국이 이번 공습 직후 추가 공격을 계획하지 않고 있다고 밝히면서 전면전이나 장기 무력 충돌로 번질 가능성은 제한적이라는 인식이 퍼지며 상승 폭은 제한되고 있다.\n\n항공주와 여행주는 엇갈린 흐름을 보이고 있다. 대한항공(1.36%), 진에어(0.68%), 티웨이홀딩스(0.20%) 등 항공주는 밤사이 국제유가가 하락하면서 유류비",
-          "body_source": "네이버 뉴스 본문"
-        }
-      ],
-      "alert": "볼린저 하단 이탈",
-      "alert_detail": "%B -0.006 · RSI 42.8 · 전일 대비 -0.29%"
-    },
-    "이수페타시스": {
-      "ticker": "007660",
-      "market": "국내",
-      "candidates": 70,
+      "candidates": 23,
       "today_count": 3,
       "stories": [
         {
-          "title": "[장중수급포착] 이수페타시스, 외국인/기관 동시 순매수… 주가 +2.38%",
-          "published_kst": "2026-12-29T10:17+09:00",
+          "title": "Novo Nordisk challenges semaglutide imports",
+          "published_kst": "2026-12-30T02:00+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "뉴스핌",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91T0VrTjZEVG1zUkhHcXhZX0NuT245Z2w0U0FFY1h2cFQ2T3VvZkdDMGVoRVJaNFE4ZXJ5eWRhWlpZelVuUW8xemtteWZrVV9Ga1MyQ2tIRS1RRWZI?oc=5",
-              "published_kst": "2026-12-29T10:17+09:00"
+              "publisher": "BioWorld News",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYV9md0I5dDRDZ0lIR0wxUG4zMHB5eEJhSWcxQkdqa2lpSjJ5U0poM1FJdVBxWTFQX1E5RTVkdy1OczNvVHFLSFBON25sVWY1b1hwdWVUbDFLRks3czlaZGdIZEdXX3hwSDI3RWI1RUVqTFNTbURPSWVPdHpDc1oyMFZ0NFFtZm9yYXpJUQ?oc=5",
+              "published_kst": "2026-12-30T02:00+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "데일리 브랜드 평가 -->\n 데일리 브랜드 평가 -->\n\n [서울=뉴스핌] 로보뉴스 = 29일 10시 15분 현재 이수페타시스(007660)는 외국인과 기관이 각각 1.29 만 주, 0.30 만 주 순매수(잠정) 하면서 전일 대비 2.38% (현재가 73,200원) 상승하고 있다.\n\n [표] 외국인ㆍ기관 순매매량 (단위 만주) \n\n [표] 주요 기관별 순매매량 (단위 주) \n\n※ 사모펀드 등 일부 기관의 순매매량은 표시되지 않음\n\n [그래프] 주체별 매매동향 (잠정) \n\n※ 장중 매매동향은 잠정치이므로 실제 매매동향과 차이가 발생할수 있음\n\n [표] 거래원 상위(10:15 기준) \n\n이 기사는 뉴스핌과 금융 AI 전문기업 씽크풀이 공동 개발한 기사 자동생성 알고리즘에 의해 실시간으로 작성된 것입니다.\n\n 종목관련기사\n\n 이수페타시스 \n\n \"AI 거품론 속 수익화 시작…투자비 회수 가능성 높아져\" - iM증권 \n 2026.12.18 10:06 \n\n [특징주] 'AI 투자 불안' 반도체 기판·장비株 줄하락…다원넥스뷰 10%↓ \n 2026.12.11 10:04 \n\n [모닝 리포트] 하나證 \"반도체 부품 공급난에 가격 인상…이수페타시스 주목\" \n 2026.12.11 08:52 \n\n [장중수급포착] 이수페타시스, 외국인/기관 동시 순매수… 주가 +2.33% \n 2026.12.10 10:16 \n\n [특징주] 브로드컴 호실적에 기판株 들썩…LG이노텍 7%↑ \n 2026.12.10 09:55 \n\n 기사 더보기 \n\n 관련기사 \n 최근 6개월 \n ×",
-          "body_source": "원문 본문 · www.newspim.com",
-          "article_url": "https://www.newspim.com/news/view/20261229000449"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
-      ],
-      "alert": "볼린저 하단 이탈",
-      "alert_detail": "%B -0.050 · RSI 42.1 · 전일 대비 -4.34%"
+      ]
     }
-  }
+  },
+  "alerts": {}
 }

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T12:06:49+09:00",
+  "generated_at": "2026-12-30T10:26:27+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 5800,
-    "output_tokens": 2949
+    "input_tokens": 4388,
+    "output_tokens": 2053
   },
   "skipped": {
     "본문없음": 7,
@@ -12,6 +12,86 @@
     "호출실패": []
   },
   "verdicts": {
+    "sk하이닉스데이터센터증설차질영향목표가190만원으로하향신한": {
+      "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한",
+      "holding": "SK하이닉스",
+      "stance": "약한 악재",
+      "summary": "신한투자증권은 중국 클라우드 업체의 데이터센터 증설 차질과 수요 둔화를 이유로 SK하이닉스의 메모리 출하량 전망치를 낮추고 목표주가를 300만원에서 190만원으로 하향 조정했다. 다만 4분기 매출액과 영업이익은 전분기 대비 각각 18%, 20% 증가한 123조 9000억원과 100조원으로 추정되며, 내년 1분기 HBM4 출하 비중 확대와 가격 인상으로 영업이익률은 80% 이상으로 높아질 것으로 예상했다.",
+      "impact": "목표주가가 대폭 하향 조정되고 단기 출하량 전망치가 낮아진 점은 투자 심리에 부정적인 영향을 미친다.",
+      "caution": "내년 HBM4 비중 확대 및 ASP 상승에 따른 이익률 개선 전망이 남아 있어 장기적 성장 여지도 함께 고려해야 한다."
+    },
+    "삼성전자29하이닉스37목표주가확떨어뜨렸다오늘나온보고서": {
+      "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+      "holding": "삼성전자",
+      "stance": "약한 악재",
+      "summary": "신한투자증권은 중국 클라우드 업체의 재고 조정 및 소비자용 제품 수요 둔화를 반영해 삼성전자 목표주가를 45만원에서 32만원으로, SK하이닉스는 300만원에서 190만원으로 각각 낮췄다. 삼성전자의 4분기 D램 비트그로스는 13.5%, 낸드는 10%로 회사 가이던스를 밑돌 것으로 보이며, 2027년 영업이익 전망치도 하향 조정됐다.",
+      "impact": "주요 증권사의 목표주가와 실적 전망치 하향 조정은 단기적으로 주가에 하방 압력으로 작용한다.",
+      "caution": "계약 기반 거래 비중이 높아 ASP 상승률 전망은 유지되었으므로 실제 계약 실적 추이를 지켜봐야 한다."
+    },
+    "백지도면에서이지스함까지hd현대중공업50년대항해": {
+      "title": "백지 도면에서 이지스함까지… HD현대중공업 50년 대항해",
+      "holding": "HD현대중공업",
+      "stance": "호재",
+      "summary": "HD현대중공업은 오는 31일 첫 한국형 호위함 울산함 기본설계 계약 50주년을 맞이하는 가운데, 최근 이지스구축함 다산정약용함을 해군에 인도하고 미국 군수지원함 시장 진출을 추진하고 있다. 1975년 방산 진출 이후 백지 상태에서 출발해 이지스함 건조와 기술 수출을 이뤄내며 방산 명가로 성장했다.",
+      "impact": "국내 해군 인도 성과와 미국 시장 진출 추진은 방산 부문의 장기적인 수주 모멘텀과 기업 가치 상승에 긍정적이다.",
+      "caution": ""
+    },
+    "delltechnologiesnysedellaibacklogsurgesasvaluationremainslow": {
+      "title": "Dell Technologies (NYSE:DELL) AI Backlog Surges As Valuation Remains Low",
+      "holding": "델",
+      "stance": "호재",
+      "summary": "델 테크놀로지스(DELL)는 역대 최고 수준의 인공지능(AI) 백로그(수주잔고)를 기록하고 있으며, 주가는 낮은 이익 멀티플에서 거래되고 있다.",
+      "impact": "풍부한 AI 수주잔고는 향후 실적 성장의 가시성을 높여주어 주가에 호재로 작용한다.",
+      "caution": "기사의 본문 내용이 일부 발췌 형태여서 구체적인 수주 규모나 실적 시점에 대한 상세 정보는 추가 확인이 필요하다."
+    },
+    "constellationbrandsincclassagembalancesheeteuronext1stz": {
+      "title": "Constellation Brands, Inc. Class A (GEM) Balance Sheet – EURONEXT:1STZ",
+      "holding": "컨스텔레이션 브랜즈",
+      "stance": "중립",
+      "summary": "컨스텔레이션 브랜즈의 2026년 2분기 총자산은 Q1 대비 0.13% 증가한 189억 9000만 유로를 기록했고, 총부채는 2.43% 감소한 113억 5000만 유로를 기록했다.",
+      "impact": "단순 재무 데이터 공개로 주가에 즉각적인 방향성을 주기는 어렵다.",
+      "caution": "단순 재무제표 수치만 제공되어 투자의견에 직접적인 영향을 미치기 제한적이다."
+    },
+    "vistravststocklooksreasonableafterfreshnuclearpowerdeals": {
+      "title": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
+      "holding": "비스트라 에너지",
+      "stance": "호재",
+      "summary": "비스트라 에너지는 최근 아마존과의 장기 전력 구매 계약 및 소형모듈원자로(SMR) 타당성 조사를 포함한 새로운 원자력 파트너십을 체결했다. 이로 인해 계약 기반의 현금 흐름이 강화되며 수익 구조와 시점에 변화를 가져올 것으로 기대된다.",
+      "impact": "아마존과의 대규모 원자력 및 전력 공급 계약은 안정적인 장기 현금 흐름을 확보하게 하여 기업 가치를 높인다.",
+      "caution": "최근 5년간 주가가 크게 상승한 만큼, 기대 수익이 현재 벨류에이션에 이미 상당 부분 반영되었을 수 있다."
+    },
+    "vertivsbestbounceargumentisitsspeedingsales": {
+      "title": "Vertiv’s Best Bounce Argument Is Its Speeding Sales",
+      "holding": "버티브 홀딩스",
+      "stance": "호재",
+      "summary": "버티브 홀딩스의 주가는 5월 고점 대비 하락했으나, 9월 분기에 매출 성장세가 급격히 빨라진 점이 반등의 주요 논거로 제시되고 있다.",
+      "impact": "견고한 매출 성장세는 펀더멘털 개선을 증명하며 주가 반등을 이끌어내는 동력이 된다.",
+      "caution": "과거 주가 흐름상 하락 국면에서의 변동성이 컸으므로 추세 전환 여부를 신중히 봐야 한다."
+    },
+    "lockheedmartinsharesgainascompanysecuresf35softwarecontract": {
+      "title": "Lockheed Martin Shares Gain as Company Secures F-35 Software Contract",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "록히드마틴은 1억 달러 규모의 F-35 항공기 소프트웨어 개발 계약을 체결했다고 발표했으며, 이에 힘입어 주가는 2026년 12월 29일 기준 0.99% 상승한 629.77달러로 마감했다. 최근 미국과 쿠바 간 지정학적 긴장 고조도 방위비 지출과 장비 대비 태세에 대한 관심을 높이고 있다.",
+      "impact": "신규 방산 계약 수주와 지정학적 긴장 고조는 방위산업체인 록히드마틴의 실적 안정성과 주가 상승에 직접적인 호재로 작용한다.",
+      "caution": ""
+    },
+    "microsoftturned1000intomorethan7300in10yearsbeforecountingdividends": {
+      "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+      "holding": "마이크로소프트",
+      "stance": "중립",
+      "summary": "마이크로소프트(MSFT)는 지난 10년간 1,000달러를 배당금 제외하고 약 8,354달러로 불리며 연간 24%의 복리 성장을 기록했으나, 지난 1년 동안은 4%의 손실을 겪었다. 2026 회계연도 자본적 지출(Capex)은 1,160억 달러에 달했고 6,770억 달러의 상업용 수주 잔고가 이를 뒷받침하지만 잉여현금흐름은 6% 감소했다.",
+      "impact": "과거의 장기적인 성장성과 거대한 수주 잔고는 긍정적이나 최근 1년간의 주가 하락 및 잉여현금흐름 감소 등이 혼재되어 있어 보유 종목에 미치는 단기 영향은 중립적이다.",
+      "caution": "본문 말미에 애널리스트들이 선정한 10개의 추천 종목에 마이크로소프트가 포함되지 않았다는 언급이 있으나 구체적인 종목명은 제시되지 않았다."
+    },
+    "beltsmaybetighteningatnikewarnssuperagentdrewrosenhausmoreendorsementdealscouldgetcutshort": {
+      "title": "“Belts May Be Tightening at Nike,” Warns Super-Agent Drew Rosenhaus. More Endorsement Deals Could Get Cut Short",
+      "holding": "나이키 B",
+      "stance": "약한 악재",
+      "summary": "나이키(NKE)가 12월 21일 케빈 듀란트와의 평생 후원 계약을 종료한 가운데, 스포츠 에이전트 드류 로젠하우스는 나이키가 비용 절감을 위해 더 많은 선수 계약을 조기 종료할 것으로 경고했다. 분기 매출이 11% 감소한 나이키는 비용을 전방위적으로 감축하고 있으며, 애널리스트들은 2028 회계연도까지 매출 감소가 이어질 것으로 예상하고 있다.",
+      "impact": "브랜드 구축의 핵심인 마케팅 및 선수 후원 축소는 장기적인 브랜드 경쟁력을 약화시키고 온홀딩(On Holding), 데커스 브랜드(Deckers Brands) 등 라이벌과의 경쟁에서 불리하게 작용할 수 있다.",
+      "caution": "나이키의 비용 절감 노력이 단기적으로 수익성 방어에 일부 기여할 가능성도 완전히 배제할 수는 없다."
+    },
     "최대주주sk하이닉스키옥시아15벽넘는다": {
       "title": "‘최대주주’ SK하이닉스, 키옥시아 ‘15% 벽’ 넘는다",
       "holding": "SK하이닉스",
