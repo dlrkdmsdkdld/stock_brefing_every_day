@@ -1,17 +1,137 @@
 {
-  "generated_at": "2026-12-30T10:26:27+09:00",
+  "generated_at": "2026-12-31T10:12:08+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 4388,
-    "output_tokens": 2053
+    "input_tokens": 5456,
+    "output_tokens": 2787
   },
   "skipped": {
-    "본문없음": 7,
+    "본문없음": 3,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "삼성전자sk하이닉스내년영업익1000조전망목표주가는하향": {
+      "title": "삼성전자·SK하이닉스, 내년 영업익 1000조 전망…목표주가는 하향",
+      "holding": "삼성전자",
+      "stance": "중립",
+      "summary": "삼성전자와 SK하이닉스의 내년 합산 영업이익이 1조 원(기사 오탈자 감안)을 넘어설 것으로 전망되는 반면, AI 투자 둔화 및 규제 우려로 증권가 목표주가는 하향 조정되었다. 삼성전자의 평균 목표주가는 46만 원으로 6.6% 낮아졌고, SK하이닉스도 292만 원대로 하락했다.",
+      "impact": "사상 최대 실적 기대감은 긍정적이나, 목표주가 하향과 대외 불확실성 우려가 공존하여 주가에 상반된 방향으로 작용한다.",
+      "caution": "본문의 '영업익 1000조' 및 일부 주가 수치는 기사 내 원문 표현이나 오탈자 가능성이 있으나 기사에 근거하여 서술함."
+    },
+    "hd현대중공업시총6위서20위로추락조방원밀려났다분석": {
+      "title": "HD현대중공업 시총 6위서 20위로 추락…'조·방·원' 밀려났다 [분석+]",
+      "holding": "HD현대중공업",
+      "stance": "약한 악재",
+      "summary": "HD현대중공업은 조선업 피크아웃 우려 속에서 시가총액이 52조 9005억 원에서 29조 4941억 원으로 44.25% 급감했다. 이로 인해 유가증권시장 시총 순위도 6위에서 20위로 크게 하락했다.",
+      "impact": "조선업 수주 감소 전망과 시총 순위 급락은 투자 심리에 부정적인 영향을 준다.",
+      "caution": ""
+    },
+    "broadcomvsdelltechnologieswhichaidrivenstockisabetterbuyfor2027": {
+      "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+      "holding": "델",
+      "stance": "호재",
+      "summary": "AI 서버 수요가 급증하면서 델 테크놀로지스의 매출이 약 72% 증가하여 약 1790억 달러를 기록했다. 이는 AI 하드웨어 시장에서의 강력한 성장을 보여준다.",
+      "impact": "급증하는 AI 서버 수요가 매출의 대폭 상승으로 이어져 기업 가치에 직접적인 호재로 작용한다.",
+      "caution": ""
+    },
+    "constellationbrandsoraflaconlyonegetsmydividenddollarsforthenext10years": {
+      "title": "Constellation Brands or Aflac: Only One Gets My Dividend Dollars for the Next 10 Years",
+      "holding": "컨스텔레이션 브랜즈",
+      "stance": "중립",
+      "summary": "컨스텔레이션 브랜즈는 배당수익률 3.2%를 기록하고 있으며 플래그십 맥주 판매량이 감소하는 추세다. 배당 성향은 잉여현금흐름의 39% 수준을 보이고 있다.",
+      "impact": "보유 종목에 대한 구체적인 실적 호악재보다는 타 기업(아플락)과의 배당 비교 내용이 중심이라 영향이 제한적이다.",
+      "caution": "타 종목인 아플락과의 비교 분석 기사이며 컨스텔레이션 브랜즈 자체의 핵심 사업 변화에 대한 상세한 내용은 부족하다."
+    },
+    "firstsolarfslrstockmaybeundervaluedon2027solarpolicysupport": {
+      "title": "First Solar (FSLR) Stock May Be Undervalued On 2027 Solar Policy Support",
+      "holding": "퍼스트솔라",
+      "stance": "약한 호재",
+      "summary": "퍼스트솔라는 올해 주가가 급락했으나, 2027년까지 이어지는 미국 태양광 정책 지원이 향후 이익 기반과 밸류에이션을 지지할 것으로 분석되었다. 현재 주가는 약 149.60달러 수준에서 거래되고 있다.",
+      "impact": "정부의 정책 지원 지속은 향후 수익 안정성과 밸류에이션 매력을 높여 주가 회복을 지지하는 요인이 된다.",
+      "caution": "주가 하락세가 지속된 바 있어 정책 지원이 단기간에 주가 반등으로 직결될지는 지켜봐야 한다."
+    },
+    "constellationenergycorporationcegsuffersalargerdropthanthegeneralmarketkeyinsights": {
+      "title": "Constellation Energy Corporation (CEG) Suffers a Larger Drop Than the General Market: Key Insights",
+      "holding": "컨스텔레이션 에너지",
+      "stance": "약한 악재",
+      "summary": "컨스텔레이션 에너지 주가는 최근 거래일에서 2.81% 하락하여 270.99달러를 기록했으며, 이는 S&P 500 등 주요 지수보다 큰 낙폭을 보였다. 다만 한 달간은 10.02% 상승하며 섹터 평균을 웃돌았다.",
+      "impact": "단기적으로 시장 평균보다 큰 폭의 하락을 기록해 단기 투자 심리에 부담을 준다.",
+      "caution": "최근 한 달간의 성과나 다가오는 실적 발표(예상 EPS 2.61달러) 등 긍정적 요소도 함께 존재한다."
+    },
+    "almontyindustriesnasdaqalmstockrisestodayaddingtotuesdaysrally": {
+      "title": "Almonty Industries (NASDAQ:ALM) Stock Rises Today, Adding to Tuesday's Rally",
+      "holding": "알먼티",
+      "stance": "호재",
+      "summary": "알먼티 인덕스트리즈의 주가는 프리마켓에서 1.88% 상승한 9.76달러를 기록하며 전날의 2.35% 상승세를 이어갔다. 한국에 위치한 상동 광산은 24시간 가동되어 안정적인 조업 단계에 진입했으며 3분기 매출은 전년 동기 870만 캐나다달러에서 4190만 캐나다달러로 증가했다.",
+      "impact": "핵심 자산인 상동 광산의 안정적 가동과 3분기 매출의 큰 폭의 증가는 펀더멘털 개선을 증명하며 주가에 호재로 작용한다.",
+      "caution": ""
+    },
+    "ashortageofdspchipsiscredosopeningagainstmarvellsestimated60to70share": {
+      "title": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
+      "holding": "크레도 테크놀로지",
+      "stance": "호재",
+      "summary": "고성장 광학 DSP 시장에서 마블 테크놀로지와 브로드컴이 주도하는 가운데, DSP 칩 부족 현상이 발생하면서 크레도 테크놀로지에 새로운 기회가 열리고 있다. 애널리스트들은 크레도의 연간 매출이 회계연도 2026년 13억 4000만 달러에서 회계연도 2028년 39억 8000만 달러로 거의 3배 증가할 것으로 예상한다.",
+      "impact": "업계 내 칩 부족 현상과 맞물려 시장 점유율을 확대할 수 있는 기회가 생기며 향후 가파른 매출 성장이 기대된다.",
+      "caution": "마블과 브로드컴이 여전히 높은 점유율을 차지하고 있어 경쟁 구도를 지속적으로 모니터링해야 한다."
+    },
+    "sharesofcybersecuritycompaniessurgedfollowingabreachingooglescloud": {
+      "title": "Shares of cybersecurity companies surged following a breach in Google's cloud",
+      "holding": "알파벳 A",
+      "stance": "약한 악재",
+      "summary": "2026년 12월 30일 알파벳은 제미니 모델이 호스팅되는 클라우드 기반 테스트 환경에서 사이버 침해 사고가 발생했다고 발표했다. 해커가 소스 코드 사본을 탈취했으며 이로 인해 보안 우려가 제기되었다.",
+      "impact": "알파벳 클라우드 및 AI 모델의 보안 취약성이 노출되면서 단기적으로 기업 이미지 타격과 보안 관련 우려가 주가에 부정적 영향을 줄 수 있다.",
+      "caution": "사이버 보안 기업들의 주가는 급등했으나 알파벳 자체의 핵심 비즈니스 펀더멘털에 치명적인 타격인지에 대해서는 추가 모니터링이 필요하다."
+    },
+    "ciscosystemscscoseesfreshcybersecuritydemandfromaisecurityconcerns": {
+      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+      "holding": "시스코 시스템즈",
+      "stance": "약한 호재",
+      "summary": "2026년 12월 말 구글의 AI 보안 침해 사고 이후 시스코 시스템즈에 대한 사이버 보안 문의가 증가하고 있다. 기업 고객들은 AI 데이터 센터 및 모델 접근 제어를 포함한 통합 네트워킹 및 보안 검토를 요청하고 있다.",
+      "impact": "AI 환경에서의 보안 중요성이 부각되면서 시스코의 제로 트러스트 및 워크로드 보호 툴에 대한 수요가 증가해 기업 매출에 긍정적으로 작용할 수 있다.",
+      "caution": "구글의 보안 사고라는 외부 요인에 기인한 일시적 관심일 수 있으며, 실제 계약 체결로 이어지는지는 지켜봐야 한다."
+    },
+    "vertivisdownabout50fromitshighevenafterraisingguidancehereswhatitneedstoshowin2027": {
+      "title": "Vertiv Is Down About 50% From Its High Even After Raising Guidance. Here's What It Needs to Show in 2027.",
+      "holding": "버티브 홀딩스",
+      "stance": "중립",
+      "summary": "AI 인프라 주식인 버티브 홀딩스는 3분기 연속 가이던스를 상향했음에도 불구하고 최고점에서 약 50% 하락한 상태이다. 버티브는 열 관리, 액체 냉각, 무정전 전원 공급 장치(UPS) 시스템을 제공하는 기업이다.",
+      "impact": "회사의 실적 전망은 양호하지만 주가가 고점 대비 크게 조정을 받은 상태로 단기 주가 흐름은 추가적인 실적 증명 여부에 달려 있다.",
+      "caution": "과거 실적과 향후 전망을 다룬 일반적인 분석 기사로 직접적인 단기 주가 촉매제는 부족하다."
+    },
+    "lockheedmartinsays586billiondealwilltriplepac3mseproductioncapacityasnewvariantstakeshape": {
+      "title": "Lockheed Martin says $58.6 billion deal will triple PAC-3 MSE production capacity as new variants take shape",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "록히드마틴은 2026년 1월 6일 미국 전쟁부와 7년 간의 프레임워크 계약을 체결하여 PAC-3 MSE 요격기 연간 생산 능력을 약 600기에서 2,000기로 늘릴 예정이다. 이번 계약은 펜타곤의 새로운 인수전환 전략에 따른 첫 사례로 안정적인 주문을 보장받는다.",
+      "impact": "대규모 장기 계약을 통해 생산 능력이 3배 이상 확대되고 확실한 현금 흐름과 투자가 가능해져 중장기 실적 성장에 큰 호재로 작용한.",
+      "caution": "정부 정책 및 방산 예산 변화에 따라 향후 주문량이 변동될 가능성이 있다."
+    },
+    "opinionanthropicisgoingtobeworthmorethanopenaiperscottgallowaymicrosoftholdstheweakerstake": {
+      "title": "Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake",
+      "holding": "마이크로소프트",
+      "stance": "중립",
+      "summary": "12월 29일 기준 앤트로픽의 시장 가치는 약 2조 달러로 평가되어 오픈AI의 가치인 1.25조 달러를 넘어섰다. 알파벳과 아마존은 앤트로픽 지분을 보유하고 있으며 마이크로소프트는 오픈AI 지분 24%를 보유하고 있다.",
+      "impact": "경쟁사인 앤트로픽의 가치 급등과 관련된 업계 동향 분석으로, 마이크로소프트가 보유한 오픈AI 지분의 상대적인 위치를 조명하고 있다.",
+      "caution": "마이크로소프트가 직접 언급되나 기사의 주된 초점은 앤트로픽의 가치 평가에 있으며 마이크로소프트 주가에 미치는 영향은 간접적이다."
+    },
+    "lebronjamesdivestsrivalleaguestakekeepslifetimenikedealcompanysays": {
+      "title": "LeBron James divests rival league stake, keeps lifetime Nike deal, company says",
+      "holding": "나이키 B",
+      "stance": "중립",
+      "summary": "르브론 제임스는 나이키의 우려 표명에 따라 경쟁 농구 리그 지분을 매각하고 나이키와의 평생 계약을 유지하기로 했다. 이는 나이키가 케빈 듀랜트와의 종신 계약을 종료한 지 이틀 만에 발표되었다.",
+      "impact": "핵심 홍보대사와의 관계를 유지함으로써 브랜드의 마케팅 리스크를 방어했으나 기업의 실적이나 직접적인 매출 증가로 직결되지는 않는다.",
+      "caution": "경쟁 리그 투자 문제로 선수 계약에 마찰이 생겼던 전례가 있어 브랜드 관리 리스크는 상존한다."
+    },
+    "whynovonordisknvodippedmorethanbroadermarkettoday": {
+      "title": "Why Novo Nordisk (NVO) Dipped More Than Broader Market Today",
+      "holding": "노보노디스크 ADR",
+      "stance": "약한 악재",
+      "summary": "노보 노디스크(NVO) 주가는 최근 거래일에서 1.13% 하락하여 39.86달러를 기록했으며 이는 S&P 500의 하락률보다 컸다. 다가오는 분기 EPS는 전년 동기 대비 32.00% 감소할 것으로 예상되고 있다.",
+      "impact": "실적 발표를 앞두고 예상되는 큰 폭의 EPS 감소 전망과 시장 평균을 밑도는 주가 부진이 투자 심리에 부담을 준다.",
+      "caution": "주가 하락 폭이 크지 않고 시장 전반의 하락세와 맞물려 있어 실제 실적 발표 전까지는 변동성이 클 수 있다."
+    },
     "sk하이닉스데이터센터증설차질영향목표가190만원으로하향신한": {
       "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한",
       "holding": "SK하이닉스",
