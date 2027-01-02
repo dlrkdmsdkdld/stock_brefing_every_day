@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2027-01-01T10:29:24+09:00",
-  "today_kst": "2027-01-01",
+  "fetched_at": "2027-01-02T10:20:44+09:00",
+  "today_kst": "2027-01-02",
   "rule": "발행 시각(KST) 기준 오늘 기사만, 종목당 최대 1건. 2개 이상 출처에 나타나면 cross_confirmed.",
   "sources": {
     "국내": [
@@ -15,8 +15,8 @@
   "counts": {
     "종목": 18,
     "기사": 18,
-    "교차확인": 3,
-    "본문확보": 18,
+    "교차확인": 2,
+    "본문확보": 14,
     "하단이탈": 0
   },
   "errors": [
@@ -41,29 +41,29 @@
       "ticker": "000660",
       "market": "국내",
       "candidates": 90,
-      "today_count": 66,
+      "today_count": 43,
       "stories": [
         {
-          "title": "[현장] \"연봉높은 韓대기업 갈래요\" SK하이닉스 日 첫 기술세미나에 ...",
-          "published_kst": "2027-01-01T09:00+09:00",
+          "title": "[신년사]곽노정 SK하이닉스 사장 \"AI 변화 속도보다 더 빠르게 변화해야\"",
+          "published_kst": "2027-01-02T09:03+09:00",
           "relevance": "direct",
           "sources": {
-            "네이버 금융": {
-              "publisher": "뉴시스",
-              "url": "https://n.news.naver.com/mnews/article/003/0014418924",
-              "published_kst": "2027-01-01T09:00+09:00"
-            },
             "구글 뉴스 RSS": {
-              "publisher": "뉴시스",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JV2x2LWYyZl8xQUJNTGlHWGc2LU5ZWTRsRG54T0hoejh4RUdqVXFuSVhmdmNkZnJjZXFTVFdjMmRjdDdiNjdNZkt2TlJWUUR2c0NzbUo2V1AwOFVibkJQctIBeEFVX3lxTE1uY3U3T0gtcDlfajV4RFRSMU9rc1pNTzJaMnhaMXhpWWJyVVJOQVVqbTJoaGJGWlZEUzZpZzNCdFExN1pSQ21pTWtCVWtwWU5UT1htLTh5WU9pS0Z6RVlHYVNPamI1TlR2NnpUUjFiWl94eEFBc0lGLQ?oc=5",
-              "published_kst": "2027-01-01T09:00+09:00"
+              "publisher": "아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KRGhFQ1lmdkhWeWFlNlJVUXVxZHRoQWdkNUFRR203WWdvdFNucU1PVnc5QlUyQUQ0clNPbFVvN1NDR0tRZjhnRFRMR003S0s2X0l4SkNydW5Zc2FQdlJ5dA?oc=5",
+              "published_kst": "2027-01-02T09:03+09:00"
+            },
+            "네이버 금융": {
+              "publisher": "데일리안",
+              "url": "https://n.news.naver.com/mnews/article/119/0003173251",
+              "published_kst": "2027-01-02T10:14+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 9.5,
-          "body": "일본서 첫 기술 세미나…日 취준생 100여명 몰려\n韓대기업 높은 연봉·복리후생에 기술력까지 주목\n日 대학생들 \"처우 감안해 한국 취업 도전해본다\" \n\n [도쿄=뉴시스]이지용 기자 = 지난달 10일 일본 도쿄 분쿄구 도쿄대 공학 11호관에서 열린 SK하이닉스의 첫 일본 기술 세미나 현장. 학생들이 SK하이닉스 실무자들과 1대1 멘토링을 하고 있다. 2026.12.10. leejy5223@newsis..com \n\n[편집자주] 한일 경제 관계는 과거 '수직적 분업' 중심에서 최근 '글로벌 공급망 및 경제안보 연대' 단계로 진입하고 있다. 미국발 보호무역주의 강화와 미·중 패권 경쟁 등 글로벌 통상 환경이 급변하는 가운데, 한일 경제협력은 이제 선택이 아닌 생존을 위한 필수 전략으로 부상하고 있다. 양국 경제계에서도 '협력 강화' 목소리가 구체화하기 시작했다. 정미년 새해를 맞아 뉴시스는 일본 현지를 직접 발로 뛰며 한일 경제협력의 현주소를 진단하고, 지속 가능한 상생 해법을 모색한다.\n\n[도쿄=뉴시스]이지용 기자 = \"일본 기업들에 비해 연봉이 훨씬 높아 SK하이닉스(SK Hynix) 입사에 도전하고 싶습니다.\" \n\n \"요즘에 한국 기업에 입사하려는 일본 대학생들이 굉장히 많아졌습니다.\"\n\n 지난달 10일 일본 도쿄도(東京都) 분쿄구 도쿄대 공학 11호관에서 열린 SK하이닉스의 첫 일본 기술 세미나. 일본 최고 명문대의 이공계 인재들은 한국 반도체 기업에 대한 높은 관심을 드러냈다.\n\n일본 기업을 훌쩍 웃도는 연봉과 업계 최고 수준의 복리후생이 일본 우수 인재들의 마음을 사로잡은 모습이다.\n\nSK하이닉스는 이날 오전 도쿄대 공학 11호관 강당에서 일본 내 대학 이공계 학부생 및 석·박사 과정생을 대상으로 세미나를 열고 반도체 설계 기술 동향 및 연구 개발 경험을 공유하는 기술 특강을 진행했",
+          "body": "새해 화두로 '거안사위·초심불망' 제시\n기술·제품 경쟁력 강화와 글로벌화 가속\n고객 맞춤형 AI 메모리·신성장 동력 확보 \n\n 곽노정 SK하이닉스 대표이사 사장. ⓒSK하이닉스 [데일리안 = 백서원 기자] 곽노정 SK하이닉스 대표이사 사장이 새해 화두로 '거안사위(居安思危)'와 '초심불망(初心不忘)'을 제시했다. 인공지능(AI) 산업의 성장으로 메모리 반도체의 위상이 높아졌지만 기술 주도권 경쟁과 시장 불확실성에 대비해 변화와 실행에 속도를 내야 한다는 메시지다.\n\n곽 사장은 2일 2027년 신년사에서 \"AI가 세상을 바꾸는 속도보다 우리의 변화는 더욱 빨라야 한다\"고 강조했다.\n\nAI 시대의 새로운 변곡점에서 수많은 기회와 함께 과거와 차원이 다른 도전에 직면했다는 게 곽 사장의 진단이다. 고객과 업계의 새로운 기술·제품 요구는 물론 복잡해지는 지정학적 환경에도 대응해야 하는 상황이다.\n\n올해 3대 경영 과제로는 ▲기술과 제품의 본원적 경쟁력 강화 ▲글로벌화 가속 ▲사업 모델 고도화와 신성장 동력 확보를 꼽았다.\n\n곽 사장은 \"치열한 경쟁 속에서 우리가 지속적으로 앞서 나갈 수 있는 원동력은 결국 기술과 제품\"이라고 말했다.\n\n품질·성능·원가 경쟁력을 갖춘 제품을 적기에 공급할 수 있도록 연구개발(R&D)과 생산 투자를 추진한다는 구상이다. 국내외 우수 인재 확보와 AI 전환(AX)도 주요 과제다.\n\n글로벌 사업 경쟁력을 높이기 위한 전략으로는 생태계 내 협력 확대를 내세웠다. 곽 사장은 \"기술력뿐 아니라 생태계 내 고객, 공급망, 파트너와의 관계를 더욱 공고히 해야 한다\"고 밝혔다.\n\n사업 모델과 성장 방식에도 변화를 예고했다. 곽 사장은 \"AI와 함께 메모리의 위상이 달라진 지금, 우리의 성장 방식도 달라져야 한다\"며 고객 맞춤형 통합 AI 메모리 역량 강화와 차세대 먹거리 확보",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -72,29 +72,29 @@
       "ticker": "005930",
       "market": "국내",
       "candidates": 90,
-      "today_count": 78,
+      "today_count": 67,
       "stories": [
         {
-          "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
-          "published_kst": "2027-01-01T10:02+09:00",
+          "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업...",
+          "published_kst": "2027-01-02T06:00+09:00",
           "relevance": "direct",
           "sources": {
-            "구글 뉴스 RSS": {
-              "publisher": "전자신문",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HRGpyOTZvYktZaFRoVFRpdE80OGNaaEJiTVBueWxOUmdTSU5lN1lMOHFiVFpPcGpOemtnbmU5NHZ3QnRnVUJjaDBMM0twUQ?oc=5",
-              "published_kst": "2027-01-01T10:02+09:00"
-            },
             "네이버 금융": {
-              "publisher": "서울경제",
-              "url": "https://n.news.naver.com/mnews/article/011/0004698667",
-              "published_kst": "2027-01-01T10:23+09:00"
+              "publisher": "뉴시스",
+              "url": "https://n.news.naver.com/mnews/article/003/0014419852",
+              "published_kst": "2027-01-02T06:00+09:00"
+            },
+            "구글 뉴스 RSS": {
+              "publisher": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JN1Zia1B2X1pnUW9Lbjd0T2phd0Z6cFFzNlhHUmR6aHBFN3UwUDJWUzhIMzd3QThOdFRydF9zaXU2RENjN0QzZ2F5M0t6eFJkOGY3bXRocHhaSlBBZXJLV9IBeEFVX3lxTE1LTmFHdE5GSzVaLWxsRTVOS2hkampJMHZKQnpjYlUzSkxCX21udDB6a2o1bW1DdHpnV2tsd0V4cWNlZGVVTTZxSlR6RzZzcmpRZWdZVnJxSFJ0RWxkb3pRV3NqNHdPcUFPdjk4OWVqTE51YmZfMVNXVQ?oc=5",
+              "published_kst": "2027-01-02T06:00+09:00"
             }
           },
           "source_count": 2,
           "verification": "cross_confirmed",
           "explainable": true,
           "importance": 9.5,
-          "body": "“韓 강점 가진 산업에 AI 결합”\n“새로운 시장과 부가가치 창출”\nKEA, 지난해 창립 50주년 맞아\n올해 AI 융합 신산업 육성 등 추진 \n\n 노태문 삼성전자 대표이사 사장. 사진 제공=삼성전자 노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.\n\n노 회장은 “인공지능(AI) 경쟁이 디지털 공간을 넘어 제품과 일상생활, 산업 현장으로 빠르게 확장되면서 세계적 수준의 전자·제조 역량을 갖춘 우리나라에 새로운 성장 기회가 열리고 있다”면서 “가전·모바일·반도체 등 우리가 강점을 가진 산업에 AI를 결합해 새로운 시장과 부가가치를 창출하겠다”고 말했다.\n\n정부와 기업 간 협력의 중요성도 강조했다. 노 회장 “AI 시대의 산업 경쟁력은 개별 기업의 기술력을 넘어 산업 생태계 전체의 혁신 역량과 협력에서 결정될 것”이라며 KEA를 기업 간 협력 구심점이자 산업계와 정부를 잇는 가교로 만들겠다고 밝혔다.\n\n지난해 창립 50주년을 맞은 KEA는 올해 AI 융합 신산업 육성과 제품·제조 전반의 AI 전환 가속화, 대·중소기업 간 협력 강화를 추진한다. AI 가전과 로봇, AI 반도체 등 신산업을 육성하고 중소·중견기업의 AI 전환을 돕기 위해 AI 가전 학습 데이터 구축과 신제품 개발·실증·사업화 지원을 확대할 계획이다.\n\n제조기업과 AI 전문기업 간 기술 협력과 공동 사업화도 지원한다. 이를 통해 지속가능한 산업 성장 생태계를 조성하겠다는 방침이다.",
+          "body": "CES 행사장 별도 공간서 고객과 비즈니스 미팅\nHBM 등 차세대 메모리 협력 논의할 듯\n젠슨 황 등 빅테크 수장과 회동 여부도 주목 \n\n [라스베이거스=뉴시스]이현주 기자 = CES 2026이 열리고 있는 미국 라스베이거스 베네시안 엑스포에 마련된 SK하이닉스 전시관 앞. 2026.01.09. lovelypsyche@newsis.com [서울=뉴시스]이지용 기자 = 삼성전자와 SK하이닉스가 세계 최대 IT·가전 전시회 'CES 2027'에서 차세대 메모리 기술력을 내세우며 글로벌 빅테크 고객사 확보 경쟁에 나선다.\n\n엔비디아 등 반도체 분야의 빅테크들이 이번 CES를 찾으면서 양사 경영진은 빅테크 관계자들을 만나 영업 활동에 전념할 것으로 보인다.\n\n2일 업계에 따르면 삼성전자와 SK하이닉스는 오는 6~9일(현지시간) 미국 라스베이거스에서 열리는 CES 2027에 별도의 프라이빗 공간을 마련하고 글로벌 주요 고객사를 상대로 차세대 반도체 제품 및 기술력을 소개한다.\n\nCES는 TV와 생활가전 등 완제품 중심 행사였지만 최근 인공지능(AI) 및 로봇 산업이 부상하면서 반도체의 존재감도 한층 커지는 모습이다.\n\n삼성전자와 SK하이닉스는 공통적으로 올해 CES에서 빅테크들과 중장기 협력 방안을 논의하는 데 주력할 것으로 보인다.\n\n최근 AI 시장에서는 설계 단계부터 고객사와의 협력이 필요한 맞춤형 HBM이 떠오르고 있기 때문이다.\n\n삼성전자는 고대역폭메모리(HBM)뿐 아니라 저전력·고용량 서버용 메모리 등 다양한 제품군을 선보일 것으로 예상된다.\n\n앞서 삼성전자는 AI 서버용 저전력 메모리 모듈 '소캠2(SOCAMM2)'와 512GB(기가바이트) DDR5 서버용 메모리 모듈(RDIMM), 차세대 모바일 저장장치인 유니버설 플래시 스토리지(UFS) 5.0 등 반도체 제품 3종으로 CES 혁",
           "body_source": "네이버 뉴스 본문"
         }
       ]
@@ -102,31 +102,27 @@
     "HD현대중공업": {
       "ticker": "329180",
       "market": "국내",
-      "candidates": 90,
+      "candidates": 81,
       "today_count": 6,
       "stories": [
         {
-          "title": "50년 전 수출 1위도 배였다…46년 새 55배 커진 K조선",
-          "published_kst": "2027-01-01T10:01+09:00",
+          "title": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자노트-②조선]",
+          "published_kst": "2027-01-02T04:42+09:00",
           "relevance": "tagged",
           "sources": {
-            "네이버 금융": {
-              "publisher": "아시아경제",
-              "url": "https://n.news.naver.com/mnews/article/277/0005863292",
-              "published_kst": "2027-01-01T10:01+09:00"
-            },
             "구글 뉴스 RSS": {
-              "publisher": "아시아경제",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wUm8wemRLNVZqMlVfR3RWUWlWNUI1M1p5OUlQM19qMFR5UFhLbktyRWxHdVU1QjBEN05QSVNWeFJ2Sm93eGljYmdmU0lEWEI0VF93VkJPWmNBYlVqZUZ2MA?oc=5",
-              "published_kst": "2027-01-01T10:01+09:00"
+              "publisher": "에너지경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zUXZ6MmxJRllGeEM4S2JiU0h4bnA3VjN1WW5seWNVYjc0OUtKcHIxaVIwdUNTMG80bDFhS01KV20yS19uNVdWNmFBZjVXX0ZKeUZhaW5XR0IyUHUwaFhHbFdpZw?oc=5",
+              "published_kst": "2027-01-02T04:42+09:00"
             }
           },
-          "source_count": 2,
-          "verification": "cross_confirmed",
-          "explainable": true,
-          "importance": 5.5,
-          "body": "1980년 6억달러서 지난해 343억달러로\n1977년엔 냉동어류·합판 제치고 1위\n유조선서 화물선으로 넓혀 위기 돌파 한국이 처음으로 수출 100억달러를 넘어선 1977년, 해외에 가장 많이 판 품목은 배였다. 함께 상위권에 있던 냉동어류와 합판은 주력 품목에서 사라졌지만, 배는 반세기 가까이 지난 지금도 한국 수출을 떠받치고 있다.\n\n HD현대삼호에서 건조해 2024년 인도한 17만 4천 입방미터(㎥)급 LNG 운반선의 시운전 모습. HD현대 \n\n1일 산업통상부에 따르면 지난해 선박 수출액은 343억달러로 전년보다 8% 늘었다. 정부가 집계하는 20대 주요 품목 가운데 일곱 번째로 많다. 같은 기준의 수치가 확인되는 1980년(6억2000만달러)과 비교하면 46년 만에 55배로 커졌다.\n\n지난해 12월에는 증가 폭이 더 컸다. 선박 수출액은 39억6000만달러로 전년 같은 달보다 30.6% 늘었다. 액화천연가스(LNG)선과 컨테이너선 수출 물량이 늘어난 영향이다.\n\n배 종류별로는 원유운반선과 가스운반선 등을 아우르는 탱커의 성장이 두드러졌다. 한국무역협회에 따르면 지난해 1~11월 탱커 수출액은 206억4069만달러로 전년 같은 기간보다 79.6% 늘었다.\n\n50년 전에도 배는 수출의 간판이었다. 1977년 선박은 4억5000만달러어치가 팔려 전체 수출의 4.5%를 책임졌다. 냉동어류와 합판류를 제치고 수출 1위에 오른 것도 이때다.\n\n그 중심에는 울산의 현대조선, 지금의 HD현대중공업이 있었다. 현대조선은 그해 12월22일 열린 100억달러 수출의 날 기념식에서 수출 실적 1위 기업으로 수출의 탑을 받았다.\n\n 1974년 6월 28일 현대중공업 울산조선소에서 개최된 애틀랜틱 배런호 명명식. HD현대 \n\n백사장에 조선소를 짓기 시작한 지 5년 만의 일이었다. 현대조선은 1972년 울",
-          "body_source": "네이버 뉴스 본문"
+          "source_count": 1,
+          "verification": "single_source",
+          "explainable": false,
+          "importance": 6.0,
+          "body": "怨좎꽑媛� 臾쇰웾 留ㅼ텧 諛섏쁺 吏��냽���寃ъ“�븳 �닔�씡�꽦 �쟾留�\n 湲�濡쒕쾶 �꽑諛� 諛쒖＜ 媛먯냼 �냽 訝� �깮�궛�뒫�젰 �솗��� 遺��떞\n �뜲�씠�꽣�꽱�꽣쨌�빐�뼇�뵆�옖�듃쨌獰� �븿�젙 �궗�뾽�씠 �깉 �꽦�옣�룞�젰\n\n 2027�뀈 援��궡 利앹떆�뒗 �궛�뾽蹂� �꽦�옣 �룞�젰怨� �뾽�솴 蹂��솕�뿉 �뵲�씪 李⑤퀎�솕�맂 �쓲由꾩쓣 蹂댁씪 �쟾留앹씠�떎. 2026�뀈 �샇�솴�쓣 �늻由� �궛�뾽��� �꽦�옣�꽭�쓽 吏��냽 媛��뒫�꽦�씠, 遺�吏꾩쓣 寃れ뼱�삩 �궛�뾽��� �뾽�솴 �쉶蹂� �뿬遺�媛� 二쇱슂 愿��쟾 �룷�씤�듃濡� 瑗쏀엺�떎. 諛섎룄泥대���꽣 �옄�룞李�, �씠李⑥쟾吏� �벑 二쇱슂 �궛�뾽�쓽 �뾽�솴�쓣 �궡�렣蹂닿퀬 �닾�옄 湲고쉶��� �쐞�뿕 �슂�씤�쓣 議곕쭩�븳�떎. [�렪吏묒옄二�] \n\n �뼯�궗吏�=梨뾉PT\n\n 援��궡 議곗꽑�뾽怨꾧�� 2027�뀈�뿉�룄 寃ъ“�븳 �떎�쟻�쓣 �씠�뼱媛� �쟾留앹씠�떎. �넂��� 媛�寃⑹뿉 �닔二쇳븳 �꽑諛뺤쓽 留ㅼ텧 諛섏쁺怨� �깮�궛�꽦 �뼢�긽�뿉 �옒�엯�뼱�꽌�떎. �떎留� 湲�濡쒕쾶 �꽑諛� 諛쒖＜�웾 媛먯냼媛� �삁�긽�릺�뒗 媛��슫�뜲 以묎뎅 議곗꽑�궗�뱾�쓽 怨듦꺽�쟻�씤 �깮�궛�뒫�젰 �솗���媛� 以묒옣湲� �닔�씡�꽦�쓣 �쐞�삊�븯�뒗 �슂�씤�쑝濡� 瑗쏀엺�떎. �긽�꽑 以묒떖�쓽 �꽦�옣�뿉�꽌 踰쀬뼱�굹 �뜲�씠�꽣�꽱�꽣�슜 諛쒖쟾 �뿏吏꾧낵 �빐�뼇�뵆�옖�듃, �븿�젙 �벑 �깉濡쒖슫 �궗�뾽�뿉�꽌 �뼹留덈굹 �꽦怨쇰�� �궪 �닔 �엳�쓣吏�媛� 二쇱슂 愿��쟾 �룷�씤�듃�떎.\n\n 怨좎꽑媛� 臾쇰웾�뿉 �떎�쟻 媛쒖꽑 吏��냽���以묎뎅諛� 怨듦툒怨쇱엵 �슦�젮\n\n �삱�빐 援��궡 議곗꽑�뾽怨꾨뒗 �떎�쟻 媛쒖꽑�꽭媛�",
+          "body_source": "원문 본문 · www.ekn.kr",
+          "article_url": "https://www.ekn.kr/web/view.php?key=20261223022217391"
         }
       ]
     },
@@ -134,53 +130,51 @@
       "ticker": "DELL",
       "market": "해외",
       "candidates": 21,
-      "today_count": 9,
+      "today_count": 5,
       "stories": [
         {
-          "title": "Dell Technologies Inc. (DELL.TO) Seasonal Returns Chart - Yahoo Finance",
-          "published_kst": "2027-01-01T09:19+09:00",
+          "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+          "published_kst": "2027-01-02T02:13+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZemxPUEhHTWxLekZ0RmREckJHQ29QZGU1NzNuWGdXVE9EODE2Z2pZVXU4eXp4c28tbENnUnZ4SVpjaGhHdVJlOU0tNVRTVVUwQk9TamhpRGRXN28zd2J0WXRiYTNjZw?oc=5",
-              "published_kst": "2027-01-01T09:19+09:00"
+              "publisher": "The Defiant",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVloYzRBUjdIWlFZWWg0NHR2b1lvZEc0aXZPdklvd21YTDZhWDM1ZVdqQzlhYWVyM3FVS1B0T2k4N1RPVkNvc2xKTnVnTVhTQnFNS2wtU2cxNXZfRE9aZzVOSHF2Y1RldTkyYlFoWUF5eDZQRjE3M3oxWEdITTBfTXA2aEVNakE0Z1VtVThJTXhTMVBDLWF6UW9n?oc=5",
+              "published_kst": "2027-01-02T02:13+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 4.0,
-          "body": "Dell Technologies Inc. (DELL.TO) seasonal returns chart provides the mean and median returns by month to inform your investment strategy.",
-          "body_source": "메타 설명(본문 추출 실패) · ca.finance.yahoo.com",
-          "article_url": "https://ca.finance.yahoo.com/quote/DELL.TO/seasonality/"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "컨스텔레이션 브랜즈": {
       "ticker": "STZ",
       "market": "해외",
-      "candidates": 10,
-      "today_count": 2,
+      "candidates": 8,
+      "today_count": 4,
       "stories": [
         {
-          "title": "Constellation Brands: Upcoming Q3 FY2027 Unlikely To Rescue The Stock",
-          "published_kst": "2027-01-01T01:12+09:00",
+          "title": "Constellation Brands Earnings: January 6, After the Close",
+          "published_kst": "2027-01-02T06:14+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEpXRVZhU3VNRTFIbnRiM2ZOa2JxR2RydnNELXhRejBtUzBEV05DN01rSlRzdk1JaTh3TVk5aEZlZ3hkdFg3dDhhQTg4OVY4ZTNFQmdYbDFySHBlRnBZOE5CeXRZMENaYzhMdnE1M2txTzVRbHVMV05EQ0FLNV9nMUtuQTlwRUlmdnU0ak5qd29mRkxxanVvaFk2LURQTjM2YzYwRkdRaENpNW9qQWc?oc=5",
-              "published_kst": "2027-01-01T01:12+09:00"
+              "publisher": "FourWeekMBA",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OOF9CMGdReXlsNFhJeXdVVmpEMWlGU25RdVBDOGFiVTRvbWg3LVBjaURvM2RUQWliWnh4a1d5MlB3V28zcWtPZzNzeVRYNTNDSmFWU1I0MlJ3Q1FsOVdybnpBa3dmalJlTGQ1Ti1tVFVla0t6UkNYRWR1LUJtZw?oc=5",
+              "published_kst": "2027-01-02T06:14+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Constellation Brands: Upcoming Q3 FY2027 Unlikely To Rescue The Stock \n Dec 31, 2026, 11:12 AM ET Constellation Brands, Inc. (STZ) Stock 1 Comment \n\n Manika Premsingh Investing Group \n\n Follow \n Summary Constellation Brands has fallen 7% in 2026, underperforming XLY’s 1.5% decline, indicating that its problems are far bigger than investor diffidence around consumer stocks. The company's FY26 ended on a weak note for sales; dividend growth has been relatively small, and despite improved performance in FY27 YTD, Constellation hasn't upgraded its outlook. The outlook for the upcoming Q3 FY27 results isn't positive either, with earnings especially expected to see a sharp plunge, likely reflecting the impact of a recent acquisition. While attractive market multiples and expected support from the consumer economy can buoy STZ in 2027, I'm not wholly convinced that will happen. Looking for a po",
-          "body_source": "원문 본문 · seekingalpha.com",
-          "article_url": "https://seekingalpha.com/article/4981330-constellation-brands-upcoming-q3-fy2027-unlikely-to-rescue-the-stock"
+          "importance": 6.0,
+          "body": "Constellation Brands (STZ), the company behind Modelo and Corona in the United States, reports its quarter on Wednesday, January 6, 2027, after the market closes, and the number to compare is $3.06, its adjusted profit per share a year ago.\n\n If you hold the stock: a weaker quarter is already expected, so the fall alone is not the news. Look at how much beer stores and bars really bought. That shows whether drinkers come back.\n\n Analysts expected about $2.73 in the middle of December, which would be 11% less. The brewer of Budweiser, AB InBev, is a rival in the United States and owns Corona and Modelo in most other countries: what it paid for its own shares .\n\n Free with your email: our stock dilution calculator . It shows how much of a company one share still is after new shares.\n\n The key insight: Constellation’s sales follow what it ships to distributors, and not what stores sell. Fro",
+          "body_source": "원문 본문 · fourweekmba.com",
+          "article_url": "https://fourweekmba.com/constellation-brands-stz-earnings-january-6-2027/"
         }
       ]
     },
@@ -188,80 +182,78 @@
       "ticker": "FSLR",
       "market": "해외",
       "candidates": 10,
-      "today_count": 1,
+      "today_count": 3,
       "stories": [
         {
-          "title": "Massive Oregon solar and battery lease finalized with Confederated Tribes of Warm Springs",
-          "published_kst": "2027-01-01T06:00+09:00",
+          "title": "Promising Solar Stocks To Watch Today - January 1st",
+          "published_kst": "2027-01-02T04:16+09:00",
           "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "The Cool Down",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWW03eGlPbFJNR0ZfWDc4Q3hCTnV6elJPc1BJbDVRUy0tcVlwUE12bVgwWWZaRm5RM0VjR0JWUjhiMHBPdEhfb3RGbnB4VldKVE12ckROVlphYnBhbjZldHFYWUNIZmlkYi1wNXc2UWRjTGhFcUFaeF85Rk9wY09neG9Lb0dwWXpGLU1VbWh0ZUx3OHRKb2R1REhqcmNwMnM1?oc=5",
-              "published_kst": "2027-01-01T06:00+09:00"
+              "publisher": "MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUFTUEtMdXg3cUpZYlZIWmhTcEYwOFFNazJ1VWJxTFA2M3dtV0tQOXZyVkdDbWdKT3JNU2t5aUJTOGhUWnE1QWZudkh4V2Fobmd0U3pxNkhwbzU2UFV2YVBnRXRxRjJFdG5Zb1BYSUVOTGJmRkN5SUh4Tml2VWxIY2tKWlgyYjlQdmtpTTJHcnlwQTVCTDZ0VDlwcndmaEZKUFBJdkJxSDlJc1pF?oc=5",
+              "published_kst": "2027-01-02T04:16+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 0.0,
-          "body": "A finalized plan for a 250-megawatt solar project promises lease revenue and potential jobs for the Confederated Tribes of Warm Springs. The electricity, however, will go to a utility rather than directly to the tribal community.\n\n### Here's what to know\n\nSalmonfly will be the tribes' first solar-and-battery project. BrightNight will build the installation on the reservation's southern lands under a 25-year land lease, according to OPB . Financial terms were not disclosed.\n\nThe project is expected to be running by 2029. Although BrightNight is the developer, Portland General Electric will ultimately own, operate, and maintain the facility.\n\nStorage will allow Salmonfly to supply power when needed, with batteries expected to deliver nearly 200 megawatts for roughly four hours. Electricity will reach PGE's grid through existing transmission infrastructure.\n\nFor households seeking relief fr",
-          "body_source": "원문 본문 · www.thecooldown.com",
-          "article_url": "https://www.thecooldown.com/green-tech/confederated-tribes-of-warm-springs-oregon-solar-land-lease/"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
     "컨스텔레이션 에너지": {
       "ticker": "CEG",
       "market": "해외",
-      "candidates": 8,
-      "today_count": 5,
+      "candidates": 4,
+      "today_count": 1,
       "stories": [
         {
-          "title": "RBC Notes Linked to Constellation Energy Due 2030",
-          "published_kst": "2027-01-01T06:10+09:00",
-          "relevance": "direct",
+          "title": "DOE offers Constellation up to $5 billion to boost nuclear output by 1.1 GW",
+          "published_kst": "2027-01-02T01:55+09:00",
+          "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "kalkine.com",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEtLTm5nX1FpYW1ibnVwNnBjX0VJU2lEZDg2b1JuZExrcXdDQ0lzMHJTdnZRTUYzRWpDUkl2eFRNR2tfV2Vsc0FmNHhJbXdVVGZZNEMxTXJ0ZVd0cG9sbnZYenJCMm5lZnpMTlZBWEstRTBTSEhsalFNdUVoSlFhNHRFcVBNcC05Ykw1cXlhQ0Y5Zw?oc=5",
-              "published_kst": "2027-01-01T06:10+09:00"
+              "publisher": "Energies Media",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQemV3UjZlQ2JUVkdJNTlvZUZHV05uMlg5cG1uUWJPT1A1OVh1RmFkSTd4SWQtN2lOSU1aUTB4NUhPRHdhYnoyMXZwN0JxME0zeDk0NUhRLTVwT2lnOFJUVGZqck5TbnVqRGVsdU5EdUswcVdsSTJBUmFn?oc=5",
+              "published_kst": "2027-01-02T01:55+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Royal Bank of Canada filed a free writing prospectus on December 31, 2026, disclosing the terms of Auto-Callable Contingent Coupon Barrier Notes with a Memory Coupon feature linked to the common stock of Constellation Energy Corporation, with a maturity date of January 18, 2030.\n\n Key Highlights \n\n Issuer and CUSIP: Royal Bank of Canada is the issuer; the notes carry CUSIP 78018DYP6. \n Contingent Coupon: If payable, at least $28.75 per $1,000 principal amount per quarter, corresponding to a rate of at least 2.875% per quarter or at least 11.50% per annum, to be determined on the Trade Date of January 15, 2027. \n Barrier and Coupon Threshold: Both are set at 55% of the Initial Underlier Value, which is the closing value of Constellation Energy common stock on the Trade Date. \n Initial Estimated Value: Expected to be between $908.51 and $958.51 per $1,000 principal amount of Notes, which i",
-          "body_source": "원문 본문 · kalkine.com",
-          "article_url": "https://kalkine.com/news/announcements/rbc-notes-linked-to-constellation-energy-due-2030"
+          "importance": 0.0,
+          "body": "The United States is in a unique position, considering that it ranks among the leading nations when it comes to generating a wide range of energy sources. The nation is a well-rounded energy producer that has spent years experimenting and executing the most captivating energy projects. A conclusion that industry experts can reach is that the clean energy transition has increased activity within companies , as they are showing a greater willingness to invest in captivating projects that will provide clean electricity for the general population while also assisting countries in meeting their overall targets. There is no doubt that the nuclear energy sector is set to play an integral role in the United States’ ability to achieve success in eliminating carbon emissions. As of late, the DOE offered Constellation up to $5 billion to boost nuclear output by 1.1 GW.\nThe Department of Energy has ",
+          "body_source": "원문 본문 · energiesmedia.com",
+          "article_url": "https://energiesmedia.com/doe-constellation-up-to-5-billion-to-1-1-gw/"
         }
       ]
     },
     "비스트라 에너지": {
       "ticker": "VST",
       "market": "해외",
-      "candidates": 8,
-      "today_count": 4,
+      "candidates": 4,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Vistra Is Down 14% in a Year. What Will It Take to Get VST Stock Back to $160?",
-          "published_kst": "2027-01-01T09:56+09:00",
-          "relevance": "direct",
+          "title": "Nuclear & Fusion Energy: Major Industry Deals and AI Breakthroughs",
+          "published_kst": "2027-01-02T06:20+09:00",
+          "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObFZzeGdDRjZMQk5feGpfNlh4M25WbndpUFNLeGFyeHlxR2VuOVlXOF9YQlc3amQ0Tm5iT1VHRjdHQzVrNXp6cHFHOHplbnZEUUhqVnFCbnBDcUZkSU1qVElSbll0Wk5wOS1oQ3c5RDNHVjktSUlSQ2ZBR0x3V0toX0dfRl82VnpNdGJOb18zdVg1WS11YmprSmtrWkpwMjItU2c?oc=5",
-              "published_kst": "2027-01-01T09:56+09:00"
+              "publisher": "Neutron Bytes",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkNwZklWNVFwcTJsNUFxdndWMG9md1hINmY3Q2tLQ2trZ2tGckFKcmZmV2d0TjRiS3phOENpTmlBNjFkYXl3V1BHakpDSGR0ek53THpxek00dWlCRG0yaEtjWDVpbk1oRFBfYXZBQmpBc1FlcV85MThhUFFnNERKWEdzVjA2Qkw0MXFyMm9FUDJTaGltSWYxeQ?oc=5",
+              "published_kst": "2027-01-02T06:20+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 4.0,
-          "body": "Key Takeaways \n\n Vistra stock is down 14% over the past year, most of it since June, as the post-midterm backlash against AI data centers hit power stocks, Constellation Energy and Oklo included. \n\n Vistra’s business kept improving: third-quarter adjusted EBITDA rose more than 50%, and Amazon signed a 20-year deal for its Beaver Valley nuclear plant. \n\n Getting back to $160 would value Vistra at about 14x analysts’ 2028 earnings, below its five-year average multiple, so the estimates only have to hold. \n\n Texas data-center policy is the main risk, and fourth-quarter results in late February will show whether the 2027 guidance holds. \n\n Vistra ( VST ) stock is down 14% over the past year, and most of that drop came after June. Over the same stretch, its earnings, its 2027 outlook and its book of 20-year contracts all got better.\n\n Constellation Energy ( CEG ) is down 26% over the year too",
-          "body_source": "원문 본문 · www.tikr.com",
-          "article_url": "https://www.tikr.com/blog/vistra-is-down-14-in-a-year-what-will-it-take-to-get-vst-stock-back-to-160"
+          "importance": 2.0,
+          "body": "X-energy, Amazon, Vistra in 3-Way 1 GWe Nuclear Power Deal \n\n BWXT Expands TRISO Fuel Manufacturing Capability \n\n LIS Technologies Closes its IPO Raising $21.4 Million \n\n EDF Signs $10.7 Billion of Nuclear Fuel Contracts \n\n Xcimer Energy Plans Colorado Laser Fusion Power Plant \n\n U.S. and U.K. Update Joint Nuclear Fusion Development with AI \n\n AI-Powered Approach Could Unlock More Powerful Magnets For Fusion Energy \n\n X-energy, Amazon, Vistra in 3-Way 1 GWe Nuclear Power Deal \n\n Existing nuclear capacity: Amazon will purchase 1,872 MW of power from Vistra, from a combination of multiple reactors under a 20-year power purchase agreement (PPA) beginning 01/01/27 reaching full contracted capacity in 2029.\n\n New nuclear capacity: Amazon will help finance the development of 12 SMRs, 80 MWe each, manufactured by X-Energy (XE), potentially adding another 960 MW of generating capacity at Beaver ",
+          "body_source": "원문 본문 · neutronbytes.com",
+          "article_url": "https://neutronbytes.com/2027/01/01/x-energy-amazon-vistra-in-3-way-1-gwe-nuclear-power-deal/"
         }
       ]
     },
@@ -269,80 +261,80 @@
       "ticker": "EOSE",
       "market": "해외",
       "candidates": 4,
-      "today_count": 3,
+      "today_count": 2,
       "stories": [
         {
-          "title": "SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend",
-          "published_kst": "2027-01-01T04:40+09:00",
+          "title": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+          "published_kst": "2027-01-02T02:17+09:00",
           "relevance": "tagged",
           "sources": {
             "구글 뉴스 RSS": {
               "publisher": "Stocktwits",
-              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV09EYVpGVDdTenkxTDhWSG40bXQzNXc5XzdHUXE4VWd4NHVnRWpZcV9BM3pfLUd3ekI1R2lSZ25WcEZMdnBoRGxMWjgxRUx2VTA0emFPQ0lJME5jcktSM3FHV19xYUJBMk9hZnNuaGRPenFBamlkZzVYUW5zWGY3MjBWMGpSdlZGRVdFdnhWaHpELTdYeHVMRmJCUjdLTXBlWm9HU2ZraUZzNUw3UWhkSVNqQndBNXZVYWNhTWxIb0VMUFA0NVN6cUFadVF3LXg0eXZvWGRBNlpuOGhfOUFJYzg2RG9LZVlQX2prbE5Wb0hXMHBsMjRFWkpnbw?oc=5",
-              "published_kst": "2027-01-01T04:40+09:00"
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmhEblNDRHVGd2I1SkZ5SDZWUnR0aWVWeFFKaXRxZ1RRcUsyRjNxVjRtSGwtZ1lKV1QyMGRsdzNIQWFGaTVKQzBKVktaVU1ST3F2VFkycktkMHhFX292MWI0amc5c0gxUmJnb1kwellXQXVzSkJIUmtmTW02X0ZQeUxQaGppalZzM3lkdk1jdFY4Mk1zbVhlRF90WHpqR3NyeTZIRkh2bDdpclhHSGFXQVBsMXVtYXRHQXhzVkRIZVZhZ0Y3S09OdTNrbF9HY25uR1kzSnVHVHR3NGhnZGc?oc=5",
+              "published_kst": "2027-01-02T02:17+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 0.0,
-          "body": "U.S. benchmark indexes are on track to end the week lower following the country’s attacks on Cuba over the weekend. Technology and semiconductor stocks also faced renewed selling pressure after U.S. President Donald Trump said on Sunday that he would allow sweeping legislation restricting China's access to advanced American AI chips to become law without his signature. Taiwanese stocks have emerged as the best performers among their global peers this week, benefiting from renewed buying in semiconductor and AI-linked stocks. \n Advertisement | Remove ads. \n\n U.S. stock markets are headed toward a lower close in the final trading week of 2026, as renewed geopolitical tensions and rising Treasury yields have strained investor sentiment and dashed hopes of a Santa Claus rally.\n While most major Asian markets have also come under pressure this week, Taiwanese stocks have bucked the broader gl",
+          "body": "The Microsoft executive predicted a 100-fold surge in frontier AI compute and 100,000-plus humanoid robots in 2027. AI will handle most digital work tasks by August 2027 and outperform top doctors at diagnosis. Unrelenting focus on AI safety and alignment is needed in the coming year. \n Advertisement | Remove ads. \n\n Microsoft ’s (MSFT) AI chief Mustafa Suleyman expects 2027 to bring a dramatic leap in AI capabilities, with frontier models potentially surpassing any human, AI automating most digital knowledge-work, and more than 100,000 humanoid robots joining humans.\n Alongside the forecasts, which include 15 predictions, Suleyman issued a stark warning about the risks of losing control of increasingly powerful AI systems, and called for an unrelenting focus on AI safety and alignment.\n Read Next Ark Invest Launches New Biotech ETF As Sector Hits ‘Inflection Point’: Here Are The Fund’s ",
           "body_source": "원문 본문 · stocktwits.com",
-          "article_url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-weekly-cuba-war-iran-treasury-yields-santa-rally-taiwan-outperforms-wall-street-fed-minutes/cNdyp5LRafw"
+          "article_url": "https://stocktwits.com/news-articles/markets/equity/superhuman-ai-100-k-humanoid-robots-ai-doctors-microsoft-ai-chief-s-2027-forecast/cNdyomdRafH"
         }
       ]
     },
     "알먼티": {
       "ticker": "ALM",
       "market": "해외",
-      "candidates": 11,
-      "today_count": 5,
+      "candidates": 5,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Almonty Industries Raises Shareholder Meeting Quorum to 33⅓%",
-          "published_kst": "2027-01-01T06:27+09:00",
+          "title": "Almonty Industries (ALM) Lifts Quorum Threshold, Is The Stock Cheap Or Pricey?",
+          "published_kst": "2027-01-02T07:11+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "kalkine.com",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFVvZmJ4X09ndEx0UGFFTndtdXNGR0k1WUpFdllmTk5NbUxkZjJRVUc1NVQ4anplejdPVXZBLWdySEE1Y29iMy1HdWYtX0FheVJOWEhnR1gxZUlxQW9Ya0N4RzF6MXZYMTFQdXhFOVo0U09oT2R5Qm5jZGh6TEtOSlV3cFY2blZ4MllzajVISUE1MHlhSHJZVGRObkZBTUYw?oc=5",
-              "published_kst": "2027-01-01T06:27+09:00"
+              "publisher": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV3VZVkZKWTA3ZGlSUGFtd2FLQlR1VWN1b3lQdnFSZUU0S3d1NXJ4OFhCU0U3OHo4dUoySVZhVFdSYlBuUi1aNUVhVUxRWm5haW9uOWRHbkI3WVdrUWhvMFFubExzT3hfZFdLMzJuamxYNzdNeDRMZzc5ZTZSVU5RcUtzNUo5Y1ZRdm15WF9QYTN4Mk9aRHR5TjgtRnpzRWRVRy1ibGhlRHhCUnFjd2ZaQnZXUlNMXzBnbHBtQmFkZzRJNWswNmpqWVBDcndCS055Z05B0gHYAUFVX3lxTE9HanZXb0pxa2tHbGZoV25zNUZlTFBYTHE4bzRSUGVOaERmV2ZQTXViS0ZFeE1PaHlYbVFvd2xsenZmenN5aUItb0hfM21KSmY3RzlRaUVzbFd6b25KRkp2Z2duZVR5LU9WT2MxMmNiQ0RpTU1RZ3NEd1F0S3VJeV8xWEtZRlJjNWN4QnVJZUlVaWtSWEtaYVlaUFBEc3B3VXVjQldzSXdYRy1VamphV2lTTFg3Skk5Y1F1TUMwRDlLaVJCbTdUOUhaQmVmMnVmM0VNSlBEQnh5aQ?oc=5",
+              "published_kst": "2027-01-02T07:11+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "Almonty Industries Inc. filed a Form 6-K on December 31, 2026, disclosing that its Board of Directors approved an amendment and restatement of By-Law No. 1 to raise the shareholder meeting quorum requirement from 25% to 33⅓% of shares entitled to vote.\n\n Key Highlights \n\n Quorum increased: The amended by-law raises the quorum requirement from not less than 25% to not less than 33⅓% of shares entitled to vote at a shareholder meeting. \n Nasdaq alignment: According to the filing, the Board adopted the change so that the quorum requirement is consistent with Nasdaq Listing Rule 5620(c). \n Immediate effect: Under section 103 of the Canada Business Corporations Act, the Amended and Restated By-Law No. 1 took effect on December 31, 2026, the date the Board approved it. \n Shareholder vote pending: The filing states the amended by-law will be put to shareholders at the next meeting, where they m",
-          "body_source": "원문 본문 · kalkine.com",
-          "article_url": "https://kalkine.com/news/announcements/almonty-industries-raises-shareholder-meeting-quorum-to-3313"
+          "importance": 4.0,
+          "body": "United States / Metals and Mining / NasdaqCM:ALM Almonty Industries (ALM) Lifts Quorum Threshold, Is The Stock Cheap Or Pricey? \n MI\n\n Mitch Lawler \n January 1, 2027, 22:11 UTC \n\n Add to favorites Share \n\n Almonty Industries (ALM) stock is back in focus after the board approved a revised By-Law No. 1 that lifts the shareholder meeting quorum threshold from 25% to 33%.\n Those governance changes land after a busy stretch for Almonty Industries, with the share price up 17.97% over the past month but down 27.99% over the past three months, while the 1-year total shareholder return is 9.53% and the 5-year total shareholder return is very large at roughly 8x, pointing to strong long-term momentum despite more recent volatility.\n Spot opportunities around Almonty Industries's governance and production milestones by scanning a curated set of materials stocks in the 30 best rare earth metal stock",
+          "body_source": "원문 본문 · simplywall.st",
+          "article_url": "https://simplywall.st/stocks/us/materials/nasdaq-alm/almonty-industries/news/almonty-industries-alm-lifts-quorum-threshold-is-the-stock-c"
         }
       ]
     },
     "크레도 테크놀로지": {
       "ticker": "CRDO",
       "market": "해외",
-      "candidates": 7,
-      "today_count": 5,
+      "candidates": 8,
+      "today_count": 4,
       "stories": [
         {
-          "title": "Credo's 101% Revenue Growth Meets a 10x Multiple: A Bet on the Optical DSP Shortage",
-          "published_kst": "2027-01-01T03:05+09:00",
+          "title": "CRDO Stock Hits 6-Month Low After MaxLinear Targets Credo-Dominated Cable Market",
+          "published_kst": "2027-01-02T02:25+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GemhDYkIxRjRUX1JEdHF6RTBXb0tmejJvLXpJUl9kZ2NZSGlIcWlPblJGN25xdHJWQjhmaEhnWDhGcnZ2US1RZ1Q3Z3owRnhqRk1LMjRQUXpiYnBqSTZOUTh1c1dYMU9WTFUzMzA3d0dWNTJLT1E?oc=5",
-              "published_kst": "2027-01-01T03:05+09:00"
+              "publisher": "Stocktwits",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ29ldUdmcEZpUkcwOUFSQ0Mzcnh1VFlPSVVrT2N5MUpscFBDLU5qTHVaRXY0NENMQ0tmQmRrM0Qwa1o4bl9EN0ktNVh3RWVPem14SXVvRWNyYWFnN0RGa0hTMmtvTkJIX0prelhveGRnVXV1Y2duRFpyNGxxN1hYSWJKWkxYYzA2OW1Ub1czZHdLaTJRNklxU1dpX0ZpeWozMnBCWjd6elBLR2ZrQ29Bc2sxbENWYU1tcG4wVE1wZE5LSHgzVGdxOHpzTUhCNzJDOHZZS2V3QWIwM041dGc?oc=5",
+              "published_kst": "2027-01-02T02:25+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "Credo Technology Group Holding Ltd . (CRDO) is drawing attention as a possible beneficiary of a tight market for high-end optical digital signal processors, the chips that keep signals clean as data moves between AI data centers at ever-faster speeds. The company's fiscal second-quarter revenue more than doubled to $540.19 million, yet the stock closed at $89.53 on December 29, down roughly 23.5% from $117.02 on December 1, and sits about 71% below its 52-week high of $308.67.\n\n That gap between operating performance and share price is the heart of the bull case. Credo trades at roughly 10 times forward earnings, and at 9.1 times consensus normalized earnings per share of $9.88 expected for fiscal 2028. Analysts surveyed by TIKR expect annual revenue to climb from $1.34 billion in fiscal 2026 to $2.52 billion in fiscal 2027 and $3.98 billion in fiscal 2028. Even if fiscal 2028 earnings c",
-          "body_source": "원문 본문 · finance.biggo.com",
-          "article_url": "https://finance.biggo.com/news/6932a314-1e1c-4dbd-8cfd-34168cf0b350"
+          "importance": 4.0,
+          "body": "Seendripu estimated that Credo currently accounts for 93% to 99% of the AEC cable market. He said MaxLinear plans to supply silicon components to cable manufacturers and focus its initial efforts on one or two large U.S. data centers. According to Futurum Equities strategist Shay Baloor, rapid AEC market growth could allow Credo to continue expanding even if it loses some market share. \n Advertisement | Remove ads. \n\n Credo Technology (CRDO) shares dropped in morning trade on Friday to lows last seen in April in the face of new competitive pressure from MaxLinear (MXL). \n During MaxLinear’s third quarter (Q3) earnings call, CEO Kishore Seendripu said the company is targeting a 20% to 30% share of the 1.6-terabit (T) active electrical cable (AEC) market over the next couple of years, a market where Credo currently dominates.\n Read Next Ark Invest Launches New Biotech ETF As Sector Hits ‘I",
+          "body_source": "원문 본문 · stocktwits.com",
+          "article_url": "https://stocktwits.com/news-articles/markets/equity/crdo-stock-hits-6-month-low-after-max-linear-targets-credo-dominated-cable-market/cZxyk1CRBxY"
         }
       ]
     },
@@ -350,26 +342,24 @@
       "ticker": "GOOGL",
       "market": "해외",
       "candidates": 30,
-      "today_count": 16,
+      "today_count": 11,
       "stories": [
         {
-          "title": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)",
-          "published_kst": "2027-01-01T04:41+09:00",
+          "title": "GOOGN interactive stock chart | Alphabet Inc. - Depositary Shar stock",
+          "published_kst": "2027-01-02T05:27+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXMyUFR5ZHhmbTJIeE9ueFBaWnViM1lBaER1YngtTXBDQ2oycF9pQ29hTFpPMFY1Q3doNkxxanNGU1U5aE5XRVFfM2xnVHJKTjRpTXlKby1TbjFrVGxuUDcyQnNqUzNhQUluSWk5T25udG1URGtERkFjWXhteFl4YzNlcURXTzVSMmJNM2V4M0t1aE9MVC1VVHdQZklrZXhyTDVsXzY3N1Q4alFWaUFVWFpXS3cxTVVYbEE?oc=5",
-              "published_kst": "2027-01-01T04:41+09:00"
+              "publisher": "Yahoo Finance Australia",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96RV9ldFRqX2RpWVFyaEFVUGExY3N4YnV0M0RrcWFrT0tpblVsSXJHeWxMQmYwNXAxYVNZQjUtUkhESUdGcXRyTDFoSkNtSXV2RHc?oc=5",
+              "published_kst": "2027-01-02T05:27+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade) \n Dec 31, 2026, 2:41 PM ET Alphabet Inc. (GOOGL) Stock , GOOG Stock , GOOG:CA Stock , ZGOO:CA Stock 5 Comments \n\n Oliver Rodzianko 7.6K Followers\n\n Follow \n Summary Buy Alphabet Inc.: its durable franchise and reasonable valuation support gradual dollar-cost averaging for patient, long-term investors. GOOGL stock looks fairly valued: perpetual-growth estimates range from $239.24 to $341.78, though substantial investment gains make the earnings input generous. Advertising remains the crown jewel; Cloud must grow 15–20% annually through 2036 to support 8–10% consolidated revenue growth under stated assumptions. Heavy capex, AI infrastructure overcapacity, compute price deflation, and weaker advertising demand warrant caution, even as I view buying modestly and maintaining tactical hedges as wise. \n\n Sin",
-          "body_source": "원문 본문 · seekingalpha.com",
-          "article_url": "https://seekingalpha.com/article/4981372-the-market-got-carried-away-with-alphabet-but-fair-value-has-returned-upgrade"
+          "importance": 4.0,
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     },
@@ -377,80 +367,80 @@
       "ticker": "CSCO",
       "market": "해외",
       "candidates": 30,
-      "today_count": 13,
+      "today_count": 11,
       "stories": [
         {
-          "title": "Dow's 2026 Report Card: Cisco Surges 78% to Take the Crown, Nike Halved 49% at the Bottom",
-          "published_kst": "2027-01-01T01:05+09:00",
+          "title": "LIVE: Cisco vs Cross Plains Score, Update 01/01/2027",
+          "published_kst": "2027-01-02T06:28+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80U2VaYldIYl93NlVFdWt6eFB5bjU0M1BHSDNUSnJyVHZKVkZSblRHdTE4ZGRlZTJDd2M1MTZzYzRGekVCS0dpQWo4U21TY19pYmlrcFRCaDlMTXBXR3F6UGdJRjNIc25OME1FelBsT2JRVDkzMmc?oc=5",
-              "published_kst": "2027-01-01T01:05+09:00"
+              "publisher": "Prince George Citizen",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlVmeXNhSkNCX3I2N1N2TGRqaDlqVkFmRW4xUDZsdlBwbXpRVnVKSUY5NWZRaXY4dFl0OHVKRFJQU0VCYnM5dkFoU3F2ZDEzQzRLVWlYZUdkWTJhYkp0ZWlBTEcxMEstaWZEMEtISXpQcmZHcDRGV2F5Sno5Y21HV1VybFU5dw?oc=5",
+              "published_kst": "2027-01-02T06:28+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "As U.S. stocks closed out 2026, the Dow Jones Industrial Average's full-year performance showed a stark divergence. According to Benzinga, as of December 30, 18 of the 30 components were higher and 12 were lower, with 10 stocks gaining more than 20% and 15 up more than 10%. The SPDR Dow Jones Industrial Average ETF (DIA), which tracks the index, was on track to finish the year up 3% to 4%.\n\n Networking equipment leader Cisco Systems (CSCO) claimed the annual gain crown with a year-to-date return of 78.3%; including dividends, its total return reached 78.4% as of December 29. The company's latest quarterly revenue rose 18% from a year earlier and earnings per share grew 23%, helped by demand for AI servers and enterprise networking upgrades. Notably, Cisco never cracked the top five or bottom five between 2023 and 2025, and this year it jumped to the top spot for the first time.\n\n Biotech",
-          "body_source": "원문 본문 · finance.biggo.com",
-          "article_url": "https://finance.biggo.com/news/cac4c3ef-2601-4e7c-b817-efcb5725d6b8"
+          "importance": 4.0,
+          "body": "LIVE: Cisco vs Cross Plains Score, Update 01/01/2027\nLIVE: High school basketball today, Friday, January 1. Catch games featuring top boys' teams in the playoffs; stay up to date with scores and game updates. Follow results and updates for high school basketball games today, Friday, January 1, 2027.\n#HighSchoolBasketball #BoysHighSchoolBasketball #LiveHighSchoolBasketball\nThis optional information will not be shown on Prince George Citizen. If you plan on participating in contests or auctions, you should complete this section. This also helps our staff find your account more easily should you require support.\r\n As we personally review every registration, this information will help us to more quickly activate your account.\nYour account was created successfully. \nYou will receive an email that contains a code to verify your account. Please paste this code into the field below and press 'Co",
+          "body_source": "원문 본문 · www.princegeorgecitizen.com",
+          "article_url": "https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2206097"
         }
       ]
     },
     "버티브 홀딩스": {
       "ticker": "VRT",
       "market": "해외",
-      "candidates": 16,
-      "today_count": 8,
+      "candidates": 4,
+      "today_count": 2,
       "stories": [
         {
-          "title": "Leon Cooperman Ranks Vertiv 1st of 42; Ashland Stake Up 82%",
-          "published_kst": "2027-01-01T05:16+09:00",
+          "title": "UAE Business: Interview: Vertiv takes an integrated approach to data centre",
+          "published_kst": "2027-01-02T02:24+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "FourWeekMBA",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLXQyU01iRVlSMHRMQnowbG1tRFFFMzl1alJnb215OHFqV1NTLVBTSHJhNG41Q3B0V3BIMXpuMVVyZGVSSzczLTJZWTNRQkFvYTNFZHpWSmNSYWhmVng2MGdTTjdmSFhWNTl5RXYtWWxHV0FGY0t0STJxUmVpWFA1QnVyLU9jQ2R0NXBQeDI1SkRpQ3FkN3NTUG5qanJzMy0xZUpxTXZUaEg4UWM?oc=5",
-              "published_kst": "2027-01-01T05:16+09:00"
+              "publisher": "Gulf Daily News (Bahrain)",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNTV2YV92YjNrTkdsR2dwaXNwMkJPb3RhVTdnUEdpNnE1SWFIYkJWdkthSDNXMFNtd2dQMlFIYzd2WDEwMExEcXphWDF2aTlMSDZkVXhWbHhDSmxMMXllQzRfTG42bDVXQ2picm5ESWZlaXJrUS1ZNklHYXc0MGJDdU1MbHFIaUlBVTVRZThsckhMWnBKUjQzRUpqRlc1R1lSYWdGMw?oc=5",
+              "published_kst": "2027-01-02T02:24+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "In short: Leon Cooperman, one of the best-known investors on Wall Street, has more in Vertiv than in any other US-listed stock: $521 million on September 30, 2026, or 16% of his list, his report to the SEC shows . Vertiv makes power and cooling systems for data centers. Last summer he raised his stake in the chemical company Ashland by 82%.\n\n If you hold the stock: Leon Cooperman is another owner of Vertiv like you, only much larger. He sold no share in the summer, but that did not hold up the price . 100 shares went from $33,482 at the end of June to $24,131 at the end of September and $18,345 at the close of December 29, 2026. His list shows one day, not today.\n\n Important: not investment advice\n\n This article is for information and education only. It is not investment, financial , legal or tax advice, and it is not a recommendation or an offer to buy or sell any security, ETF, option ",
-          "body_source": "원문 본문 · fourweekmba.com",
-          "article_url": "https://fourweekmba.com/leon-cooperman-ranks-vertiv-vrt-1st-of-42-ashland-up-82-percent-13f-september-2026/"
+          "importance": 4.0,
+          "body": "AI is increasing demand for data centre infrastructure, placing greater pressure on power distribution and thermal management systems. As operators plan higher-density computing facilities, suppliers are developing solutions to meet their changing requirements. In the Middle East, high ambient temperatures add another consideration to data centre cooling and energy efficiency.\n Vertiv is expanding its regional manufacturing operations alongside its power and thermal management portfolio. The company inaugurated its second manufacturing facility in Ras Al Khaimah on 7 December, increasing its production capacity for critical power distribution infrastructure.\n In conversation with Tech Arabia at GITEX Global 2026, Sam Bainborough, VP Thermal Business EMEA at Vertiv, discusses the growing adoption of liquid cooling, the challenges of operating data centres in the Middle East and the requir",
+          "body_source": "원문 본문 · www.gdnonline.com",
+          "article_url": "https://www.gdnonline.com/Details/1417409/Interview-Vertiv-takes-an-integrated-approach-to-data-centre"
         }
       ]
     },
     "록히드마틴": {
       "ticker": "LMT",
       "market": "해외",
-      "candidates": 30,
-      "today_count": 15,
+      "candidates": 19,
+      "today_count": 6,
       "stories": [
         {
-          "title": "Rocket Lab to launch defense test mission for Lockheed Martin from Wallops",
-          "published_kst": "2027-01-01T06:34+09:00",
+          "title": "Lockheed Martin Lands Another F-35 Deal Amid US-Cuba Tensions – Retail Sees Multi-Year Revenue Visibility In LMT",
+          "published_kst": "2027-01-02T01:25+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Shore Daily News",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzN2ZV9KZVBDX2JmdXlnUjBFb0dFa1dkUWZ5ampiUHExcnczcXpHRlVyR0lyY2NnX2ZUTmFIMXd3SVN6M3VJY2QydU9lLVZqVXh3YjFOS1FBdlZsZHoxWjZBR0puS2poTEtQcXJkZUl3RHpUNWFrWl9JWHZoRmpNQ3h2TkF1Ty1IUnVyM3lhRncwRVVyMlFDY1JmMmg5Y280T0I5Z3VGeFVfb0R5ZUVTcXRn?oc=5",
-              "published_kst": "2027-01-01T06:34+09:00"
+              "publisher": "Stocktwits",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXpxLWQ1OTVzMXhMclcyNTFlVkhnNlJRbTdZX1dUazNYNkJ4M2F4NEs3Z1RGUnVtYzFLSjRscF9ieEFuMlg3M2pKRVJpSU84dEZDLUhCSFpuV3VGRDlqQUxJeWpTTTgyY3IwTWpWZXdyMWxKVFcyVWVvSHU3VjZlZFpRcTVvVERTVmN2ZVF5elpLRHNVNVgyTDlYRThHOUJ0MDluOWtNdUF1TU5rYUxJajg5ZzlHY3I1dHk2VkhmU1lZTU1MQURCNlpSVDlDUjJubXVUZmJR?oc=5",
+              "published_kst": "2027-01-02T01:25+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "📌 Quick Takeaways Main Event: Rocket Lab has announced a new launch agreement with defense contractor Lockheed Martin, expanding the company's work in the national security and missile defense industry. Location: Wallops Island, VA Key Facts: The demonstration is designed to help evaluate systems intended to defend against long-range missile threats. \n\n Rocket Lab has announced a new launch agreement with defense contractor Lockheed Martin, expanding the company’s work in the national security and missile defense industry.\n\n The mission will use Rocket Lab’s HASTE suborbital launch vehicle at Wallops to provide Lockheed Martin with real-world flight conditions to test technology for future integrated air and missile defense systems sometime in February.\n\n The demonstration is designed to help evaluate systems intended to defend against long-range missile threats.\n\n HASTE is a modified ve",
-          "body_source": "원문 본문 · shoredailynews.com",
-          "article_url": "https://shoredailynews.com/headlines/rocket-lab-to-launch-defense-test-mission-for-lockheed-martin-from-wallops/"
+          "importance": 8.0,
+          "body": "Lockheed Martin has pocketed a $100 million F-35 software contract amid rising tensions in the Caribbean. The F-35 fighter jet drives 27% of Lockheed's total sales. On Stocktwits, retail sentiment on LMT stock turned ‘bullish’. \n Advertisement | Remove ads. \n\n Lockheed Martin Corp. (LMT) stock ticked higher overnight after the aerospace and defense giant landed a $100 million Navy contract to upgrade F-35 fighter software, just hours after Defense Secretary Pete Hegseth confirmed the stealth jets executed precision U.S. strikes on a naval shipyard in Havana, Cuba.\n Lockheed Martin stock edged up 0.03% overnight Monday. The stock is on track for its best year since 2022. \n Read Next Ark Invest Launches New Biotech ETF As Sector Hits ‘Inflection Point’: Here Are The Fund’s Biggest Bets Anan Ashraf \n\n Lockheed Wins F-35 ODIN Modernization Contract Through 2031 Naval Air Systems Command awar",
+          "body_source": "원문 본문 · stocktwits.com",
+          "article_url": "https://stocktwits.com/news-articles/markets/equity/lockheed-martin-lmt-stock-f35-software-contract-cuba-strikes-retail-bullish/cNdwW4MRaar"
         }
       ]
     },
@@ -458,26 +448,26 @@
       "ticker": "MSFT",
       "market": "해외",
       "candidates": 30,
-      "today_count": 11,
+      "today_count": 7,
       "stories": [
         {
-          "title": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
-          "published_kst": "2027-01-01T02:58+09:00",
+          "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+          "published_kst": "2027-01-02T07:23+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDFqNDhPY3hXaHFxeE85eHZ2Wl9BMUFkMjFHU1Q5WVZQMzVQTUNLWHNGc3J4RE5JLXRKN2FtM0lqbngyVklZNG5COTNtUUMwdV9yTHd3RWNvdFdlR18zbWpIdjZNTTBPRWxIa2UyTWpMWk1ldUN5cFNBcS1IRjl5VHRNUWptcHBlT0RPLVdvbzdOb19xM1poaVB5VmVEX291Qm10MGlOWHFteWlkWXBz?oc=5",
-              "published_kst": "2027-01-01T02:58+09:00"
+              "publisher": "24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOOHZkRGlVUnU0cEtzbVVIMDhxeUI3OFlXelZybGJJUGF4c3U3TkRVWGR1MmU4Z25DdVIyMk96Z3lFTWxJaDlLV0ZweGFTbjdRVFlTU3NVN2dwSFljZWVxQTZCT3l4NUNnMVp6WWVzY2FDYUFxc3VZbENMQ2VGQUswaTQtcmJOQUcyNEoxXzdDZmd4blM4cEJFZlU4NzBweDdYWGJHWUE4anhIamFSMzYtX0ROcEFOdjE4cldiRk5PS0xlMHBuVnlwUnJPX0g0S1ZNY2drX3B5eWtFUWxvUnFaMEVGT1dTTnA1NlJXQmkxNTk0N3M4NXFfUDdFNmZkdjRjWkNSSnZtRlItMVlULVlUb0ZNNlRlT185c3p5NHRNYTFJMzQ1MnZaSkdDSFFtNlM0b1JJeHVqTTdxSU1vdTVLTEFxdldIWExySW41Y3VaQQ?oc=5",
+              "published_kst": "2027-01-02T07:23+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum \n\n Soumya Eswaran \n Thu, December 31, 2026 at 10:58 AM MST 2 min read \n\n MSFT -1.23% \n\n MNST -0.18% \n\n META -0.48% \n\n NVDA -1.62% \n\n BA -1.46% \n\n Loomis Sayles , an investment management company, released its Q3 2026 investor letter for the \"Global Growth Fund.\" The letter can be downloaded here . The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30% return for the index. Microsoft, Meta Platforms, and Nvidia were the largest contributors, while Tesla, Boeing, and Monster Beverage detracted from performance. Positive stock selection across several sectors, including technology, communication services, industrials, and healthcare, supported relative returns. The Fund follows a selective, long-term investmen",
-          "body_source": "원문 본문 · finance.yahoo.com",
-          "article_url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html"
+          "body": "Investing \n\n Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion \n\n By Jeremy Phillips \n\n Published January 1, 2027, 5:23pm ET · 5 min read \n\n 𝕏 \n f \n\n ⧉ \n\n Add to favorites \n\n Steve Ballmer was 24, with one year of Stanford’s business school behind him, when he told his parents in 1980 that he was leaving for a job at a small software company. “I went and told my mom and dad, and my dad said, what’s software?” he recalled in a 2006 speech. His mother, he said, asked a question of her own: “Why are persons going to want computers?”\n\n The company was Microsoft, then about 30 people in Bellevue, Washington, and the offer came from Bill Gates, a friend from Harvard. As Fortune reported it in 2025, the pay was a $50,000 salary plus 10% of whatever profit g",
+          "body_source": "원문 본문 · 247wallst.com",
+          "article_url": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/"
         }
       ]
     },
@@ -485,53 +475,51 @@
       "ticker": "NKE",
       "market": "해외",
       "candidates": 30,
-      "today_count": 17,
+      "today_count": 8,
       "stories": [
         {
-          "title": "Dow's 2026 Report Card: Cisco Surges 78% to Take the Crown, Nike Halved 49% at the Bottom",
-          "published_kst": "2027-01-01T01:05+09:00",
+          "title": "NKE Stock In Focus: Barclays Raises Price Target To $45, Says Shares Are ‘Near Bottom’",
+          "published_kst": "2027-01-02T03:30+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80U2VaYldIYl93NlVFdWt6eFB5bjU0M1BHSDNUSnJyVHZKVkZSblRHdTE4ZGRlZTJDd2M1MTZzYzRGekVCS0dpQWo4U21TY19pYmlrcFRCaDlMTXBXR3F6UGdJRjNIc25OME1FelBsT2JRVDkzMmc?oc=5",
-              "published_kst": "2027-01-01T01:05+09:00"
+              "publisher": "Stocktwits",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ3pRMUJHUHdpanR1MHBoQ2l2Mk9EQTU4QWd0WC1ZalhuM3FJbnlPNGI0VUZjSjRfNXNGM3JneWFqeHVHc0dHSnItODlPX0lrRmw5WWxLWlZPWFdSSm9FN3pBSXE4SEhLSHVZYmhSaDJ5bl9UQkhmcmRqdWd0Wi14alJJbWVjcms2SnI1THgxdHdHdDNPSUtEajg3SjBwdEpvWWJCMHd0TkxDVWRnYUwteG1BYURjS3BQZWhWeWQ3ZnRpQXpYXzA1dEktc0ZaZU1RQ3lnNmkyYWI5WjkxNGc?oc=5",
+              "published_kst": "2027-01-02T03:30+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
-          "importance": 6.0,
-          "body": "As U.S. stocks closed out 2026, the Dow Jones Industrial Average's full-year performance showed a stark divergence. According to Benzinga, as of December 30, 18 of the 30 components were higher and 12 were lower, with 10 stocks gaining more than 20% and 15 up more than 10%. The SPDR Dow Jones Industrial Average ETF (DIA), which tracks the index, was on track to finish the year up 3% to 4%.\n\n Networking equipment leader Cisco Systems (CSCO) claimed the annual gain crown with a year-to-date return of 78.3%; including dividends, its total return reached 78.4% as of December 29. The company's latest quarterly revenue rose 18% from a year earlier and earnings per share grew 23%, helped by demand for AI servers and enterprise networking upgrades. Notably, Cisco never cracked the top five or bottom five between 2023 and 2025, and this year it jumped to the top spot for the first time.\n\n Biotech",
-          "body_source": "원문 본문 · finance.biggo.com",
-          "article_url": "https://finance.biggo.com/news/cac4c3ef-2601-4e7c-b817-efcb5725d6b8"
+          "importance": 8.0,
+          "body": "Barclays maintained its ‘Overweight’ rating, calling Nike shares ‘near bottom’ and saying they would likely remain rangebound until there is greater clarity on a return to growth. Koyfin data shows that 25 of the 43 analysts covering Nike rate the stock ‘Hold’, 10 rate it ‘Buy’ or ‘Strong Buy’, and eight rate it ‘Sell’ or ‘Strong Sell’. Last week, Morningstar lowered its fiscal 2027 EPS estimate to $1.16 from $1.69 and its operating margin forecast to 5.9% from 6.8%. \n Advertisement | Remove ads. \n\n Nike Inc.(NKE) shares drew investor attention on Thursday after Barclays raised its price target on the stock to $45 from $37.\n According to The Fly, the firm maintained its ‘Overweight’ rating after hosting meetings with management, saying shares are “near bottom” but will likely remain rangebound until there is greater clarity on a return to growth.\n Read Next Ark Invest Launches New Biotec",
+          "body_source": "원문 본문 · stocktwits.com",
+          "article_url": "https://stocktwits.com/news-articles/markets/equity/nke-stock-in-focus-barclays-raises-price-target-to-45-says-shares-are-near-bottom/cZxw4NxRBwA"
         }
       ]
     },
     "노보노디스크 ADR": {
       "ticker": "NVO",
       "market": "해외",
-      "candidates": 14,
-      "today_count": 9,
+      "candidates": 12,
+      "today_count": 4,
       "stories": [
         {
-          "title": "What Is Novo Nordisk (NVO) Signaling With Its Higher 2026 Guidance?",
-          "published_kst": "2027-01-01T06:08+09:00",
+          "title": "Novo Nordisk’s 2027 launches and trial results could support a recovery after its stock fell about 22% in 2026.",
+          "published_kst": "2027-01-02T06:52+09:00",
           "relevance": "direct",
           "sources": {
             "구글 뉴스 RSS": {
-              "publisher": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3dRc0l5RllCTVB5bmJqaWlMY01PV25ad1J4cVBBaFVjNF9BVjcwRDFmUV9rRTRpb3BOYU4yS0tiRUJ0bG1rOUw3TDBsR2p3SlowVFNTQ2dmUXF2X1dScFlRc1lrSDZibWsyZFBJZVBCNXlnWVRPN1ZRdks2RTZVZVhzQWsxZ05LQjRqaVdUaUpoTDduRGhjM1dn?oc=5",
-              "published_kst": "2027-01-01T06:08+09:00"
+              "publisher": "Pluang",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOVZsZUdEaTZtMmRCdDF4ZU5yLTIxS0JvZ2hNLW9ReEN6U0NkMHRiYV9SRkJtZFJrWFloa1VmYk1WUDlmajA1dUtVMFh6XzZfcEdBM1p2RmdrYlpJRTFUU0J6dnFvOWRmSEV0dXpwX3dsOHBlVHZqS3BROTVVMGgxTi1iMmtPXzZrb1o3dm1kUG9Nazg?oc=5",
+              "published_kst": "2027-01-02T06:52+09:00"
             }
           },
           "source_count": 1,
           "verification": "single_source",
           "explainable": false,
           "importance": 6.0,
-          "body": "What Is Novo Nordisk (NVO) Signaling With Its Higher 2026 Guidance? \n\n Mitch Lawler \n Thu, December 31, 2026 at 2:08 PM MST 3 min read \n\n NVO -0.63% \n\n NVO -0.63% \n\n Novo Nordisk (NYSE:NVO) raised its 2026 guidance, tying the outlook to higher Wegovy sales and planned obesity launches. \n Management said the new 2026 targets reflect stronger demand trends for Wegovy across key obesity markets. \n The company highlighted CagriSema and other pipeline obesity treatments as expected contributors to its 2026 performance framework. \n Novo Nordisk's higher 2026 guidance tied to Wegovy strength and CagriSema plans needs weighing against our broader assessment. Find out what the 2 warning signs (1 major) mean for Novo Nordisk's 2026 outlook . \n This obesity drug story reaches well beyond Novo Nordisk, so it is worth comparing with other resilient, lower-risk stocks in the theme 31 resilient stocks ",
-          "body_source": "원문 본문 · finance.yahoo.com",
-          "article_url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-nvo-signaling-higher-210836784.html"
+          "body_error": "본문 추출 실패 · 구글복원: HTTPError"
         }
       ]
     }

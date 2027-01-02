@@ -1,17 +1,129 @@
 {
-  "generated_at": "2027-01-01T10:30:34+09:00",
+  "generated_at": "2027-01-02T10:21:33+09:00",
   "analyst": "기사 본문을 읽고 작성. 키워드 감성분석이 아니며 투자 자문이 아님.",
   "model": "예비/gemini-flash-lite-latest",
   "usage": {
-    "input_tokens": 6428,
-    "output_tokens": 3860
+    "input_tokens": 6042,
+    "output_tokens": 2805
   },
   "skipped": {
-    "본문없음": 0,
+    "본문없음": 4,
     "응답누락": [],
     "호출실패": []
   },
   "verdicts": {
+    "신년사곽노정sk하이닉스사장ai변화속도보다더빠르게변화해야": {
+      "title": "[신년사]곽노정 SK하이닉스 사장 \"AI 변화 속도보다 더 빠르게 변화해야\"",
+      "holding": "SK하이닉스",
+      "stance": "약한 호재",
+      "summary": "곽노정 SK하이닉스 사장은 2027년 신년사에서 인공지능(AI) 변화 속도보다 빠른 혁신을 강조하며, 3대 과제로 기술 및 제품 경쟁력 강화, 글로벌화 가속, 신성장 동력 확보를 제시했다. 고성능·맞춤형 AI 메모리 역량을 다지고 생태계 협력을 넓혀 지속 가능한 성장을 이루겠다는 구상이다.",
+      "impact": "최고경영자가 직접 나서 기술 리더십과 AI 메모리 중심의 사업 고도화를 강력하게 추진하겠다는 의지를 밝혀 중장기 성장 동력에 대한 기대감을 높인다.",
+      "caution": "구체적인 실적 수치보다는 경영 전략과 방향성을 제시한 신년사 성격의 기사다."
+    },
+    "삼성전자sk하이닉스연초부터라스베이거스서반도체물밑영업": {
+      "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업...",
+      "holding": "삼성전자",
+      "stance": "약한 호재",
+      "summary": "삼성전자와 SK하이닉스가 2027년 1월 미국 라스베이거스에서 열리는 CES 2027 행사장에서 별도의 프라이빗 공간을 마련하고 글로벌 빅테크 고객사들과 물밑 영업 및 미팅을 진행한다. 양사는 HBM 등 차세대 메모리와 AI 서버용 반도체 협력을 논의하며 고객사 확보에 주력할 예정이다.",
+      "impact": "CES 기간 동안 엔비디아 등 주요 빅테크 수장들과의 회동 및 차세대 HBM 협의 가능성이 높아지며 수주 기대감이 확대된다.",
+      "caution": "구체적인 계약 체결이 본문에 확정되어 기재된 것은 아니며 영업 및 미팅 예정 단계다."
+    },
+    "실적은올라도수주는내리막상선밖에서성장동력찾는다2027투자노트조선": {
+      "title": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자노트-②조선]",
+      "holding": "HD현대중공업",
+      "stance": "약한 악재",
+      "summary": "2027년 국내 조선업계는 고선가 물량 반영으로 실적 개선세가 이어질 전망이나, 글로벌 선박 발주량 감소와 중국 조선사들의 공격적인 생산능력 확대로 중장기 수익성에 대한 우려가 상존한다. 이에 따라 상선 중심의 성장에서 벗어나 데이터센터용 발전 엔진 및 해양플랜트, 함정 등 신사업에서의 성과가 중요한 과제로 꼽힌다.",
+      "impact": "발주 감소와 경쟁 심화라는 대외적 리스크가 존재하여 조선주 전반의 수주 모멘텀이 둔화될 수 있음을 시사한다.",
+      "caution": "HD현대중공업 개별 기업의 확정된 실적이나 수주 공시가 아니라 조선 섹터 전반을 다룬 투자 전망 리포트다."
+    },
+    "constellationbrandsearningsjanuary6aftertheclose": {
+      "title": "Constellation Brands Earnings: January 6, After the Close",
+      "holding": "컨스텔레이션 브랜즈",
+      "stance": "중립",
+      "summary": "모델로와 코로나를 유통하는 컨스텔레이션 브랜즈(STZ)가 2027년 1월 6일 장 마감 후 실적을 발표할 예정인 가운데, 전년 동기 조정 주당순이익인 3.06달러 및 애널리스트 예상치인 2.73달러 대비 실적 결과가 주목받고 있다. 이미 약한 분실적이 예상되어 주가 하락 자체보다는 실제 맥주 판매량과 유통사 출하량이 반등의 지표가 될 전망이다.",
+      "impact": "실적 발표를 앞두고 시장 컨센서스가 하향 조정된 상태로, 실제 수요 회복 여부에 따라 주가 방향성이 결정될 것이다.",
+      "caution": "아직 실적이 발표되지 않은 시점의 전망 기사이며, 보유 종목 관점에서 실적 발표 전후의 변동성에 유의해야 한다."
+    },
+    "doeoffersconstellationupto5billiontoboostnuclearoutputby11gw": {
+      "title": "DOE offers Constellation up to $5 billion to boost nuclear output by 1.1 GW",
+      "holding": "컨스텔레이션 에너지",
+      "stance": "호재",
+      "summary": "미국 에너지부(DOE)가 원자력 발전 출력을 1.1 GW 확대하기 위해 컨스텔레이션 에너지에 최대 5억 달러의 자금 지원을 제안했다. 이는 탄소 배출 감축 목표 달성을 위해 원자력 에너지 부문이 핵심적인 역할을 수행하도록 지원하는 차원에서 이루어졌다.",
+      "impact": "정부로부터 대규모 자금을 지원받아 원자력 발전 용량을 확장함으로써 기업의 청정에너지 사업 경쟁력과 장기적 수익 창출력이 강화된다.",
+      "caution": "지원 제안 단계이며 최종 계약 조건이나 집행 일정의 세부 내용은 추가 확인이 필요하다."
+    },
+    "nuclearfusionenergymajorindustrydealsandaibreakthroughs": {
+      "title": "Nuclear & Fusion Energy: Major Industry Deals and AI Breakthroughs",
+      "holding": "비스트라 에너지",
+      "stance": "호재",
+      "summary": "아마존은 비스트라(Vistra)의 여러 원자로에서 총 1,872 MW의 전력을 구매하는 20년 계약을 체결했으며, 계약은 2027년 1월 1일부터 시작되어 2029년에 완전 계약 용량에 도달할 예정이다. 또한 X-에너지의 소형모듈원자로(SMR) 개발을 지원하여 추가로 960 MW의 발전 용량을 확보할 잠재력을 갖추게 된다.",
+      "impact": "아마존과의 대규모 장기 전력 공급 계약을 통해 안정적이고 지속 가능한 매출 기반을 확보하며, AI 데이터센터 전력 수요 증가에 따른 수혜가 직접적으로 반영된다.",
+      "caution": "계약 이행이 2029년까지 단계적으로 진행되므로 단기 실적보다는 장기 성장 모멘텀에 가깝다."
+    },
+    "superhumanai100khumanoidrobotsaidoctorsmicrosoftaichiefs2027forecast": {
+      "title": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+      "holding": "이오스 에너지",
+      "stance": "중립",
+      "summary": "마이크로소프트의 AI 책임자 무스타파 술레이만은 2027년 프론티어 AI 연산 능력이 100배 급증하고 10만 개 이상의 휴머노이드 로봇이 도입되며 AI가 디지털 지식 노동의 대부분을 자동화할 것이라는 전망을 내놓았다. 이와 함께 강력한 AI 시스템에 대한 통제력 상실 위험을 경고하며 AI 안전성과 정렬의 중요성을 강조했다.",
+      "impact": "보유 종목인 이오스 에너지와 직접적인 사업 제휴나 계약 내용이 언급되지 않고 거시적인 AI 산업 전망을 다룬 기사다.",
+      "caution": "보유 종목이 본문에 직접 언급되지 않았으며 타사의 AI 산업 예측 내용이므로 중립으로 분류함."
+    },
+    "almontyindustriesalmliftsquorumthresholdisthestockcheaporpricey": {
+      "title": "Almonty Industries (ALM) Lifts Quorum Threshold, Is The Stock Cheap Or Pricey?",
+      "holding": "알먼티",
+      "stance": "중립",
+      "summary": "알먼티 인더스트리(ALM)는 이사회 승인을 거쳐 주주총회 의결정족수 기준을 기존 25%에서 33%로 상향 조정했다. 최근 한 달간 주가는 17.97% 상승했으나 3개월 동안은 27.99% 하락하는 등 단기 변동성을 겪고 있다.",
+      "impact": "지배구조 관련 정관 변경 사항으로 주주총회 의결 요건에 영향을 미치나, 단기적인 기업 실적이나 핵심 사업 성과와는 직접적인 연관성이 낮다.",
+      "caution": "지배구조 변경 및 주가 변동 내역을 다룬 단순 기업 공시 성격의 기사다."
+    },
+    "crdostockhits6monthlowaftermaxlineartargetscredodominatedcablemarket": {
+      "title": "CRDO Stock Hits 6-Month Low After MaxLinear Targets Credo-Dominated Cable Market",
+      "holding": "크레도 테크놀로지",
+      "stance": "약한 악재",
+      "summary": "맥스리니어(MaxLinear)가 크레도(Credo)가 지배하고 있는 1.6테라비트 AEC 케이블 시장에 진입해 향후 20%~30%의 점유율을 목표로 하겠다고 밝히면서, 크레도 주가가 6개월 내 최저가로 하락했다. 크레도는 현재 AEC 케이블 시장의 93%에서 99%를 차지하고 있으나 경쟁 압력에 직면했다.",
+      "impact": "경쟁사인 맥스리니어의 시장 진입과 점유율 확보 목표로 인해 크레도의 독점력 약화 우려가 커지며 주가 하락 및 투자 심리 악화로 이어졌다.",
+      "caution": "전문가들은 AEC 시장 자체가 빠르게 성장하고 있어 크레도가 일부 점유율을 잃더라도 계속해서 성장할 여지가 있다고 평가했다."
+    },
+    "liveciscovscrossplainsscoreupdate01012027": {
+      "title": "LIVE: Cisco vs Cross Plains Score, Update 01/01/2027",
+      "holding": "시스코 시스템즈",
+      "stance": "중립",
+      "summary": "기사는 2027년 1월 1일 고등학교 농구 경기(Cisco 대 Cross Plains)의 라이브 스코어 업데이트 및 회원가입 안내를 다루고 있다.",
+      "impact": "보유 종목인 시스코 시스템즈와는 전혀 무관한 고등학교 농구 경기 및 웹사이트 가입 안내 내용이다.",
+      "caution": "본문은 스포츠 경기 및 사이트 안내문일 뿐 시스코 시스템즈 기업 내용이 없다."
+    },
+    "uaebusinessinterviewvertivtakesanintegratedapproachtodatacentre": {
+      "title": "UAE Business: Interview: Vertiv takes an integrated approach to data centre",
+      "holding": "버티브 홀딩스",
+      "stance": "호재",
+      "summary": "버티브(Vertiv)는 AI로 인한 데이터 센터 인프라 수요 증가에 대응하기 위해 12월 7일 아랍에미리트 Ras Al Khaimah에 두 번째 제조 시설을 준공하고 전력 및 열 관리 포트폴리오를 확장했다. EMEA 지역 수석 부사장 Sam Bainborough는 액체 냉각 도입 확대와 중동 지역의 데이터 센터 운영 과제에 대해 언급했다.",
+      "impact": "중동 지역 제조 시설 확대를 통해 전력 및 열 관리 인프라 생산 능력을 증대함으로써, AI 데이터 센터 시장 성장에 따른 실적 성장에 긍정적인 영향을 미친다.",
+      "caution": ""
+    },
+    "lockheedmartinlandsanotherf35dealamiduscubatensionsretailseesmultiyearrevenuevisibilityinlmt": {
+      "title": "Lockheed Martin Lands Another F-35 Deal Amid US-Cuba Tensions – Retail Sees Multi-Year Revenue Visibility In LMT",
+      "holding": "록히드마틴",
+      "stance": "호재",
+      "summary": "록히드마틴(Lockheed Martin)은 미 해군으로부터 F-35 전투기 소프트웨어 및 ODIN 현대화를 포함한 1억 달러 규모의 계약을 체결했다. 이 소식과 함께 쿠바 하바나의 해군 조선소에 대한 F-35 정밀 타격 사실이 전해지며 주가가 소폭 상승했다.",
+      "impact": "방산 계약 체결과 주력 기종인 F-35의 실전 활용은 다년간의 매출 가시성을 높이고 방산 부문의 실적 호조 기대를 강화하여 주가에 호재로 작용한다.",
+      "caution": ""
+    },
+    "steveballmerwas24in1980whenhetoldhisparentshewasleavingstanfordforasoftwarecompanyhisfatheraskedwhatsoftwarewashismicrosoftstakeisnowworthabout150billion": {
+      "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+      "holding": "마이크로소프트",
+      "stance": "중립",
+      "summary": "본문은 마이크로소프트의 초기 멤버인 스티브 발머가 1980년에 스탠퍼드대를 떠나 빌 게이츠의 마이크로소프트에 합류하게 된 일화와 그의 지분 가치에 대해 다루고 있다.",
+      "impact": "과거 창립 초기 역사와 인물에 대한 회고 내용으로, 현재 마이크로소프트의 단기 실적이나 주가에 직접적인 재무적 영향을 미치지 않는다.",
+      "caution": "과거 일화를 다룬 인물 스토리 기사로 기업의 현재 펀더멘털 변화와는 거리가 있다."
+    },
+    "nkestockinfocusbarclaysraisespricetargetto45sayssharesarenearbottom": {
+      "title": "NKE Stock In Focus: Barclays Raises Price Target To $45, Says Shares Are ‘Near Bottom’",
+      "holding": "나이키 B",
+      "stance": "약한 호재",
+      "summary": "바클레이즈(Barclays)는 나이키(Nike)에 대해 '비중 확대(Overweight)' 등급을 유지하며 목표주가를 기존 37달러에서 45달러로 상향 조정했고, 주가가 '바닥 근처'라고 평가했다. 다만 모닝스타는 2027 회계연도 주당순이익(EPS) 추정치를 1.16달러로 낮추는 등 엇갈린 전망도 존재한다.",
+      "impact": "주요 투자은행의 목표주가 상향과 바닥 통과 진단은 투자 심리를 개선하여 주가 하방 압력을 완화하는 요인으로 작용한다.",
+      "caution": "일부 기관은 여전히 실적 추정치를 하향 조정하고 있어 성장에 대한 확실한 가시성이 보이기 전까지는 주가가 박스권에 머물 수 있다."
+    },
     "현장연봉높은대기업갈래요sk하이닉스첫기술세미나에": {
       "title": "[현장] \"연봉높은 韓대기업 갈래요\" SK하이닉스 日 첫 기술세미나에 ...",
       "holding": "SK하이닉스",
